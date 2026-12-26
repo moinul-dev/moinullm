@@ -1,0 +1,13 @@
+{
+  "source": "Bangla Wikipedia (wikimedia/wikipedia 20231101.bn)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Bangla Wikipedia contributors (bn.wikipedia.org)",
+  "articles": 4171,
+  "raw_mb": 35.83,
+  "clean_mb": 31.28,
+  "tokens": 8174769,
+  "train_tokens": 7977893,
+  "val_tokens": 196876,
+  "vocab": 12000,
+  "dedupe": "paragraph-level and article-level MD5 dedupe; paragraphs <60 chars or <45% Bangla script dropped"
+}

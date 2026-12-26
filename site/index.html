@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoinulLM — A Tiny Bangla Language Model Trained From Scratch</title>
+<meta name="description" content="MoinulLM is a tiny Bangla language model trained from scratch on Bangla Wikipedia, with honest live numbers: parameters, training step, loss curve and real sample outputs. Built by Moinul Islam.">
+<link rel="canonical" href="https://moinullm.pages.dev/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0f3d2e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MoinulLM">
+<meta property="og:title" content="MoinulLM — A Tiny Bangla Language Model Trained From Scratch">
+<meta property="og:description" content="A tiny Bangla language model, trained from scratch — with honest numbers. Live loss curve, real outputs, no inflated claims.">
+<meta property="og:url" content="https://moinullm.pages.dev/">
+<meta property="og:image" content="https://moinullm.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MoinulLM — a tiny Bangla language model trained from scratch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MoinulLM — A Tiny Bangla Language Model Trained From Scratch">
+<meta name="twitter:description" content="A tiny Bangla language model, trained from scratch — with honest numbers.">
+<meta name="twitter:image" content="https://moinullm.pages.dev/og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MoinulLM",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "url": "https://moinullm.pages.dev/",
+  "description": "A tiny Bangla language model trained from scratch on Bangla Wikipedia, with honest live training numbers and real sample outputs.",
+  "author": { "@type": "Person", "name": "Moinul Islam", "url": "https://moinul-studio.pages.dev" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<style>
+:root{
+  --paper:#fdf6e7; --paper-2:#fffaf0; --card:#fffdf7;
+  --ink:#1d2b23; --muted:#5c6b60; --line:#e7dcc3;
+  --green:#0f3d2e; --green-2:#166534; --green-soft:#e3efe2;
+  --amber:#d97706; --amber-2:#f59e0b; --amber-soft:#fdf0d3;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(60,45,10,.08), 0 2px 8px rgba(60,45,10,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(900px 480px at 85% -80px, rgba(245,158,11,.16), transparent 60%),
+    radial-gradient(800px 520px at -10% 240px, rgba(22,101,52,.10), transparent 60%),
+    var(--paper);
+  color:var(--ink);
+  font-family:ui-sans-system,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans Bengali","Noto Sans",sans-serif;
+  line-height:1.6; -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+::selection{background:var(--amber-soft)}
+a{color:var(--green-2);text-decoration-color:rgba(217,119,6,.55);text-underline-offset:3px}
+a:hover{color:var(--amber)}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+@media (max-width:560px){.wrap{width:calc(100% - 32px)}}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(253,246,231,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand img{width:40px;height:40px;display:block}
+.brand b{font-size:1.22rem;letter-spacing:-.02em}
+.brand small{display:block;font-size:.72rem;color:var(--muted);line-height:1.15;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.nav a.link{font-weight:650;font-size:.95rem;text-decoration:none;color:var(--ink);padding:8px 4px}
+.nav a.link:hover{color:var(--amber)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fdf6e7;border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:700;white-space:nowrap}
+.pill .dot{width:9px;height:9px;border-radius:50%;background:var(--amber-2);flex:none}
+.pill[data-status="training"] .dot{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+@media (prefers-reduced-motion:reduce){.pill .dot{animation:none}html{scroll-behavior:auto}}
+
+/* hero */
+.hero{padding:64px 0 34px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:var(--amber-soft);border:1px solid #f0dcab;color:#8a5205;
+  font-size:.8rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+h1{font-family:Georgia,"Times New Roman","Noto Sans Bengali",serif;font-size:clamp(2.6rem,7.5vw,4.6rem);line-height:1.04;letter-spacing:-.02em;margin:20px 0 14px;color:var(--green)}
+h1 .accent{color:var(--amber);font-style:italic}
+.lede{font-size:clamp(1.08rem,2.6vw,1.35rem);color:#33443a;max-width:44rem;margin:0 0 8px}
+.lede b{color:var(--green)}
+.sub{color:var(--muted);max-width:44rem;margin:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:750;border-radius:999px;padding:13px 22px;font-size:.98rem;border:2px solid var(--green);transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--green);color:#fdf6e7}
+.btn.primary:hover{background:var(--green-2);color:#fff}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn.ghost:hover{background:var(--green-soft);color:var(--green)}
+.placeholder-note{display:none;margin-top:22px;background:#fff4d6;border:1.5px dashed var(--amber);color:#7a4a03;border-radius:14px;padding:13px 17px;font-weight:650;max-width:46rem}
+.placeholder-note.show{display:block}
+.load-error{display:none;margin-top:22px;background:#fdecec;border:1.5px solid #e5a3a3;color:#7c1d1d;border-radius:14px;padding:13px 17px;font-weight:650;max-width:46rem}
+.load-error.show{display:block}
+
+/* stat chips */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:34px 0 16px}
+@media (max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 15px;box-shadow:var(--shadow);min-width:0}
+.stat .label{font-size:.74rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.stat .value{font-size:clamp(1.55rem,4.5vw,2.15rem);font-weight:850;letter-spacing:-.03em;color:var(--green);line-height:1.15;margin-top:4px;overflow-wrap:anywhere}
+.stat .value .unit{font-size:.95rem;color:var(--amber);font-weight:800}
+.stat .hint{font-size:.86rem;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
+.progress-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+.progress-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+.progress-top b{color:var(--green)}
+.bar{height:14px;background:var(--green-soft);border-radius:999px;overflow:hidden;margin-top:11px;border:1px solid #cfe0cb}
+.bar > div{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,var(--green-2),var(--amber-2));transition:width .8s ease}
+.progress-meta{display:flex;gap:8px 26px;flex-wrap:wrap;margin-top:12px;font-size:.9rem;color:var(--muted)}
+.progress-meta b{color:var(--ink)}
+
+/* sections */
+section{padding:44px 0 8px}
+.sec-head{max-width:46rem;margin-bottom:22px}
+.sec-kicker{font-size:.78rem;font-weight:850;letter-spacing:.11em;text-transform:uppercase;color:var(--amber)}
+h2{font-family:Georgia,"Times New Roman","Noto Sans Bengali",serif;font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.14;letter-spacing:-.015em;color:var(--green);margin:8px 0 10px}
+.sec-head p{color:var(--muted);margin:0;font-size:1.03rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+
+/* pipeline */
+.pipeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media (max-width:980px){.pipeline{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.pipeline{grid-template-columns:minmax(0,1fr)}}
+.step-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 18px;min-width:0}
+.step-num{width:36px;height:36px;border-radius:12px;background:var(--green);color:#fdf6e7;display:grid;place-items:center;font-weight:850;font-size:.95rem;margin-bottom:13px}
+.step-card:nth-child(even) .step-num{background:var(--amber)}
+.step-card h3{margin:0 0 6px;font-size:1.06rem;color:var(--green)}
+.step-card p{margin:0;color:var(--muted);font-size:.93rem}
+.step-card .num{margin-top:13px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:.88rem;color:var(--muted);overflow-wrap:anywhere}
+.step-card .num b{color:var(--green);font-size:1rem}
+
+/* chart */
+.chart-card{padding:20px 20px 12px}
+.chart-wrap{width:100%;overflow:hidden}
+.chart-wrap svg{display:block;width:100%;height:auto;max-width:100%}
+.chart-legend{display:flex;gap:8px 24px;flex-wrap:wrap;color:var(--muted);font-size:.9rem;padding:6px 2px 10px}
+.chart-legend b{color:var(--green)}
+
+/* samples */
+.samples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.samples{grid-template-columns:minmax(0,1fr)}}
+.sample{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;min-width:0;display:flex;flex-direction:column}
+.sample-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:13px}
+.badge{font-size:.74rem;font-weight:850;letter-spacing:.07em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.badge.latest{background:var(--amber-soft);color:#8a5205}
+.sample .step-label{color:var(--muted);font-size:.88rem;font-weight:650}
+.prompt{font-size:.88rem;color:var(--muted);margin-bottom:8px}
+.prompt code{font-family:inherit;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:2px 9px;color:var(--green);font-weight:700;overflow-wrap:anywhere}
+.sample-text{font-size:1.13rem;line-height:1.85;color:var(--ink);margin:0;overflow-wrap:anywhere;word-break:break-word;white-space:pre-wrap}
+.honest-note{margin-top:18px;background:var(--green);color:#e9f2e4;border-radius:var(--radius);padding:20px 22px}
+.honest-note b{color:#fbbf24}
+.honest-note p{margin:0}
+
+/* is / is not */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.two .card h3{margin:0 0 14px;font-size:1.18rem;color:var(--green)}
+.two .card.isnot h3{color:#9a5a05}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.checklist li{display:flex;gap:11px;color:#33443a}
+.checklist .mark{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:900;margin-top:1px}
+.is .mark{background:var(--green-soft);color:var(--green-2)}
+.isnot .mark{background:var(--amber-soft);color:var(--amber)}
+
+/* spec + license */
+.spec-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:820px){.spec-grid{grid-template-columns:minmax(0,1fr)}}
+table.spec{width:100%;border-collapse:collapse;font-size:.97rem}
+table.spec th,table.spec td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+table.spec tr:last-child th,table.spec tr:last-child td{border-bottom:none}
+table.spec th{color:var(--muted);font-weight:650;width:46%}
+table.spec td{font-weight:750;color:var(--green)}
+.license p{color:#33443a;margin:0 0 12px}
+.license p:last-child{margin-bottom:0}
+.license .small{font-size:.9rem;color:var(--muted)}
+
+/* links / footer */
+.links-card{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(120deg,var(--green),#175c40);color:#fdf6e7;border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+.links-card h2{color:#fdf6e7;margin:0 0 6px}
+.links-card p{margin:0;color:#cfe3d2;max-width:34rem}
+.links-card .cta{margin:0 0 0 auto}
+.links-card .btn{border-color:#fdf6e7}
+.links-card .btn.primary{background:var(--amber-2);border-color:var(--amber-2);color:#3a2403}
+.links-card .btn.primary:hover{background:#fbbf24}
+.links-card .btn.ghost{color:#fdf6e7}
+.links-card .btn.ghost:hover{background:rgba(253,246,231,.14);color:#fff}
+@media (max-width:760px){.links-card .cta{margin-left:0}}
+footer{padding:44px 0 40px;color:var(--muted);font-size:.93rem}
+.footer-inner{border-top:1px solid var(--line);padding-top:22px;display:flex;gap:10px 26px;flex-wrap:wrap;justify-content:space-between}
+footer b{color:var(--green)}
+.loading{color:var(--muted);font-style:italic}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="./" aria-label="MoinulLM home">
+      <img src="favicon.svg" alt="" width="40" height="40">
+      <span><b>MoinulLM</b><small>Tiny Bangla LM</small></span>
+    </a>
+    <a class="link" href="#how">How it learns</a>
+    <a class="link" href="#outputs">Real outputs</a>
+    <a class="link" href="#honesty">Honest numbers</a>
+    <span class="pill" id="status-pill" data-status=""><span class="dot" aria-hidden="true"></span><span id="status-text">Loading status…</span></span>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="wrap hero">
+    <span class="eyebrow">Trained from scratch · No shortcuts</span>
+    <h1>MoinulLM — a tiny Bangla language model, <span class="accent">with honest numbers.</span></h1>
+    <p class="lede">A small transformer that learns Bangla one token at a time, trained from random weights on Bangla Wikipedia. <b>Every number on this page comes live from the training run itself</b> — nothing is rounded up for marketing.</p>
+    <p class="sub">Watch the loss go down, read the raw sample outputs, and judge for yourself how far a tiny model trained for free can get.</p>
+
+    <div class="cta">
+      <a class="btn primary" href="#outputs">Read real outputs ↓</a>
+      <a class="btn ghost" href="https://github.com/moinul-dev/moinullm" rel="noopener">View code on GitHub</a>
+    </div>
+
+    <div class="placeholder-note" id="placeholder-note" role="note">
+      ⚠ Sample placeholder data — the values below are examples. Real training numbers will replace them automatically when the training run publishes its status file.
+    </div>
+    <div class="load-error" id="load-error" role="alert">
+      Could not load <code>status.json</code>, so live numbers are unavailable right now. Please try refreshing in a moment.
+    </div>
+
+    <div class="stats" aria-label="Live training statistics">
+      <div class="stat">
+        <div class="label">Parameters</div>
+        <div class="value" id="stat-params">—</div>
+        <div class="hint" id="stat-params-hint">model size</div>
+      </div>
+      <div class="stat">
+        <div class="label">Training step</div>
+        <div class="value" id="stat-step">—</div>
+        <div class="hint" id="stat-step-hint">of the planned run</div>
+      </div>
+      <div class="stat">
+        <div class="label">Loss now</div>
+        <div class="value" id="stat-loss">—</div>
+        <div class="hint" id="stat-loss-hint">lower is better</div>
+      </div>
+      <div class="stat">
+        <div class="label">Speed</div>
+        <div class="value" id="stat-tps">—</div>
+        <div class="hint">tokens per second</div>
+      </div>
+    </div>
+
+    <div class="progress-card">
+      <div class="progress-top">
+        <span>Training progress <b id="progress-pct">—</b></span>
+        <span id="progress-steps">—</span>
+      </div>
+      <div class="bar" role="progressbar" aria-label="Training progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-wrap">
+        <div id="progress-bar"></div>
+      </div>
+      <div class="progress-meta">
+        <span>Tokens trained <b id="meta-tokens-trained">—</b></span>
+        <span>Time training <b id="meta-elapsed">—</b></span>
+        <span>Loss change <b id="meta-loss-change">—</b></span>
+        <span>Updated <b id="meta-updated">—</b></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT LEARNS -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">The pipeline</div>
+        <h2>How it learns</h2>
+        <p>Five plain steps. No pretrained weights, no borrowed model — the same basic recipe the big labs use, shrunk down to a size one person can train for free.</p>
+      </div>
+      <div class="pipeline">
+        <article class="step-card">
+          <div class="step-num">1</div>
+          <h3>Data</h3>
+          <p>Bangla Wikipedia articles are downloaded as the raw reading material — real Bangla written by real people.</p>
+          <div class="num"><b id="pipe-articles">—</b> articles · <b id="pipe-raw">—</b> raw</div>
+        </article>
+        <article class="step-card">
+          <div class="step-num">2</div>
+          <h3>Clean &amp; dedupe</h3>
+          <p>Markup, duplicates and junk lines are stripped out so the model spends its tiny brain on actual language.</p>
+          <div class="num"><b id="pipe-clean">—</b> after cleaning</div>
+        </article>
+        <article class="step-card">
+          <div class="step-num">3</div>
+          <h3>Tokenizer</h3>
+          <p>The text is chopped into small pieces called tokens. The model only ever sees numbers, never letters directly.</p>
+          <div class="num"><b id="pipe-vocab">—</b> token vocabulary · <b id="pipe-tokens">—</b> tokens total</div>
+        </article>
+        <article class="step-card">
+          <div class="step-num">4</div>
+          <h3>Transformer</h3>
+          <p>A small transformer guesses the next token, checks how wrong it was (the loss), and nudges its weights. Repeat.</p>
+          <div class="num"><b id="pipe-layers">—</b> layers · <b id="pipe-dmodel">—</b> width · <b id="pipe-context">—</b> token memory</div>
+        </article>
+        <article class="step-card">
+          <div class="step-num">5</div>
+          <h3>Samples</h3>
+          <p>Every so often the model is asked to continue a Bangla prompt, so we can watch gibberish slowly turn into language.</p>
+          <div class="num"><b id="pipe-samples">—</b> sample outputs below</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOSS CURVE -->
+  <section id="loss">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Proof of learning</div>
+        <h2>The loss curve</h2>
+        <p>Loss measures how surprised the model is by the next token. A falling curve means it is genuinely learning Bangla patterns — this chart is drawn directly from the training log.</p>
+      </div>
+      <div class="card chart-card">
+        <div class="chart-wrap" id="chart-wrap"><p class="loading">Loading the training log…</p></div>
+        <div class="chart-legend">
+          <span>Started at <b id="legend-loss-start">—</b></span>
+          <span>Now at <b id="legend-loss-now">—</b></span>
+          <span>Drop so far <b id="legend-loss-drop">—</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REAL OUTPUTS -->
+  <section id="outputs">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">No cherry-picking</div>
+        <h2>Real outputs</h2>
+        <p>Raw continuations from the model itself, labelled by training step — early attempts next to the latest ones, exactly as generated.</p>
+      </div>
+      <div class="samples" id="samples"><p class="loading">Loading sample outputs…</p></div>
+      <div class="honest-note">
+        <p><b>Honest note:</b> this is Bangla-like text from a very small model — it is <b>not ChatGPT</b>. It can produce fluent-looking sentences whose facts are completely unreliable. Read it as a learning experiment, never as a source of truth.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT THIS IS / IS NOT -->
+  <section id="honesty">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Honest numbers</div>
+        <h2>What this is — and what it is not</h2>
+        <p>Small models are easy to oversell. Here is the plain truth, in both directions.</p>
+      </div>
+      <div class="two">
+        <div class="card is">
+          <h3>✓ What this is</h3>
+          <ul class="checklist">
+            <li><span class="mark">✓</span><span>A real transformer with <b id="is-params">—</b> parameters, trained from random weights — not a wrapper around someone else's API.</span></li>
+            <li><span class="mark">✓</span><span>Trained on a CPU, for free. No GPU cluster, no cloud bill, no secret funding.</span></li>
+            <li><span class="mark">✓</span><span>A learning project and a proof: that one person can build the full pipeline — data, tokenizer, training, samples — end to end.</span></li>
+            <li><span class="mark">✓</span><span>Open about its data, its size and its mistakes. The loss curve and raw samples above are the receipts.</span></li>
+          </ul>
+        </div>
+        <div class="card isnot">
+          <h3>✕ What this is not</h3>
+          <ul class="checklist">
+            <li><span class="mark">✕</span><span>Not a rival to billion-parameter models — at <b id="isnot-params">—</b> parameters it is roughly <b id="isnot-ratio">—</b> smaller than even a modest one-billion-parameter model.</span></li>
+            <li><span class="mark">✕</span><span>Not a chatbot and not a knowledge source. Its facts are unreliable, however confident the Bangla looks.</span></li>
+            <li><span class="mark">✕</span><span>Not a product for secret sale, and not "AGI in Bangla". Anyone claiming that at this size is selling something.</span></li>
+            <li><span class="mark">✕</span><span>Not finished magic — it improves only as far as its data, size and training time honestly allow.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPEC + DATA -->
+  <section id="spec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Under the hood</div>
+        <h2>Model &amp; data</h2>
+        <p>The full specification, straight from the same status file that drives every number above.</p>
+      </div>
+      <div class="spec-grid">
+        <div class="card">
+          <table class="spec" aria-label="Model specification">
+            <tr><th scope="row">Model</th><td id="spec-name">—</td></tr>
+            <tr><th scope="row">Parameters</th><td id="spec-params">—</td></tr>
+            <tr><th scope="row">Vocabulary size</th><td id="spec-vocab">—</td></tr>
+            <tr><th scope="row">Transformer layers</th><td id="spec-layers">—</td></tr>
+            <tr><th scope="row">Model width (d_model)</th><td id="spec-dmodel">—</td></tr>
+            <tr><th scope="row">Context length</th><td id="spec-context">—</td></tr>
+            <tr><th scope="row">Training status</th><td id="spec-status">—</td></tr>
+            <tr><th scope="row">Tokens trained</th><td id="spec-tokens-trained">—</td></tr>
+          </table>
+        </div>
+        <div class="card license">
+          <h3 style="margin:0 0 14px;color:var(--green);font-size:1.18rem">Data &amp; license</h3>
+          <p>Training data: <b id="data-source">—</b> — <span id="data-articles">—</span> articles, <span id="data-raw">—</span> raw, <span id="data-clean">—</span> after cleaning, <span id="data-tokens">—</span> tokens.</p>
+          <p>Wikipedia text is available under the <b id="data-license">—</b> license. Attribution: the training text comes from <b>Bangla Wikipedia</b> and its volunteer contributors — thank you. Any redistribution of that text must keep the same license and credit.</p>
+          <p class="small">MoinulLM itself is an independent learning project by Moinul Islam and is not affiliated with or endorsed by the Wikimedia Foundation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINKS -->
+  <section id="links" style="padding-bottom:20px">
+    <div class="wrap">
+      <div class="links-card">
+        <div>
+          <h2>See the code, follow the builder</h2>
+          <p>The training code lives on GitHub, and more of Moinul's websites, apps and tools live on his portfolio.</p>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/moinul-dev/moinullm" rel="noopener">GitHub — moinullm</a>
+          <a class="btn ghost" href="https://moinul-studio.pages.dev" rel="noopener">Moinul Studio portfolio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>Built by <b>Moinul Islam</b> · MoinulLM — a tiny Bangla language model trained from scratch.</span>
+    <span>Data: Bangla Wikipedia contributors, <span id="footer-license">CC BY-SA</span>.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  function set(id, text){ var el = $(id); if(el) el.textContent = text; }
+  function num(n){ return (typeof n === "number" && isFinite(n)) ? n.toLocaleString("en-US") : "—"; }
+  function compact(n){
+    if(typeof n !== "number" || !isFinite(n)) return "—";
+    if(Math.abs(n) >= 1e9) return trim(n/1e9) + "B";
+    if(Math.abs(n) >= 1e6) return trim(n/1e6) + "M";
+    if(Math.abs(n) >= 1e3) return trim(n/1e3) + "K";
+    return String(Math.round(n));
+  }
+  function trim(x){ return (Math.round(x*10)/10).toString().replace(/\.0$/,""); }
+  function mb(n){
+    if(typeof n !== "number" || !isFinite(n) || n <= 0) return "—";
+    if(n >= 1024) return trim(n/1024) + " GB";
+    return trim(n) + " MB";
+  }
+  function duration(sec){
+    if(typeof sec !== "number" || !isFinite(sec) || sec < 0) return "—";
+    var d = Math.floor(sec/86400), h = Math.floor(sec%86400/3600),
+        m = Math.floor(sec%3600/60), s = Math.floor(sec%60);
+    if(d > 0) return d + "d " + h + "h";
+    if(h > 0) return h + "h " + m + "m";
+    if(m > 0) return m + "m " + s + "s";
+    return s + "s";
+  }
+  function lossFmt(n){ return (typeof n === "number" && isFinite(n) && n > 0) ? n.toFixed(2) : "—"; }
+
+  function drawChart(history){
+    var wrap = $("chart-wrap");
+    var pts = (history || []).filter(function(p){
+      return p && typeof p.step === "number" && typeof p.loss === "number" && isFinite(p.loss);
+    }).slice().sort(function(a,b){ return a.step - b.step; });
+    if(pts.length < 2){
+      wrap.innerHTML = '<p class="loading">Not enough training history yet to draw the curve — check back after more steps.</p>';
+      return;
+    }
+    var narrow = (wrap.clientWidth || 880) < 560;
+    var W = narrow ? 470 : 880, H = narrow ? 330 : 380;
+    var L = narrow ? 50 : 64, R = narrow ? 16 : 24, T = 26, B = 52;
+    var tickFont = narrow ? 14 : 13, axisFont = narrow ? 15 : 14, lastFont = narrow ? 15 : 15;
+    var iw = W - L - R, ih = H - T - B;
+    var xMin = pts[0].step, xMax = pts[pts.length-1].step;
+    var yMin = Math.min.apply(null, pts.map(function(p){return p.loss;}));
+    var yMax = Math.max.apply(null, pts.map(function(p){return p.loss;}));
+    var yPad = Math.max((yMax - yMin) * 0.12, 0.1);
+    yMin = Math.max(0, yMin - yPad); yMax = yMax + yPad;
+    if(xMax === xMin) xMax = xMin + 1;
+    function X(s){ return L + (s - xMin) / (xMax - xMin) * iw; }
+    function Y(v){ return T + (yMax - v) / (yMax - yMin) * ih; }
+    var NS = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", "Loss curve from step " + num(xMin) + " to step " + num(xMax) +
+      ", falling from " + pts[0].loss.toFixed(2) + " to " + pts[pts.length-1].loss.toFixed(2));
+    function el(name, attrs, text){
+      var e = document.createElementNS(NS, name);
+      for(var k in attrs) e.setAttribute(k, attrs[k]);
+      if(text != null) e.textContent = text;
+      svg.appendChild(e); return e;
+    }
+    /* gridlines + y labels */
+    for(var i = 0; i <= 4; i++){
+      var v = yMin + (yMax - yMin) * i / 4, y = Y(v);
+      el("line", {x1:L, x2:W-R, y1:y, y2:y, stroke:"#e7dcc3", "stroke-width":1});
+      el("text", {x:L-10, y:y+4, "text-anchor":"end", "font-size":tickFont, fill:"#5c6b60"}, v.toFixed(1));
+    }
+    /* x labels */
+    var xTicks = narrow ? 2 : 4;
+    for(var j = 0; j <= xTicks; j++){
+      var s = Math.round(xMin + (xMax - xMin) * j / xTicks), x = X(s);
+      el("text", {x:x, y:H-B+24, "text-anchor":"middle", "font-size":tickFont, fill:"#5c6b60"}, num(s));
+    }
+    /* axes */
+    el("line", {x1:L, x2:L, y1:T, y2:H-B, stroke:"#cbbd97", "stroke-width":1.5});
+    el("line", {x1:L, x2:W-R, y1:H-B, y2:H-B, stroke:"#cbbd97", "stroke-width":1.5});
+    el("text", {x:L+iw/2, y:H-6, "text-anchor":"middle", "font-size":axisFont, "font-weight":700, fill:"#0f3d2e"}, "Training step");
+    var ylab = el("text", {x:18, y:T+ih/2, "text-anchor":"middle", "font-size":axisFont, "font-weight":700, fill:"#0f3d2e",
+      transform:"rotate(-90 18 " + (T+ih/2) + ")"}, "Loss (lower is better)");
+    /* area + line */
+    var line = pts.map(function(p){ return X(p.step).toFixed(1) + "," + Y(p.loss).toFixed(1); }).join(" ");
+    el("polygon", {points: X(xMin).toFixed(1) + "," + (H-B) + " " + line + " " + X(xMax).toFixed(1) + "," + (H-B),
+      fill:"rgba(22,101,52,.12)", stroke:"none"});
+    el("polyline", {points:line, fill:"none", stroke:"#166534", "stroke-width":3,
+      "stroke-linejoin":"round", "stroke-linecap":"round"});
+    /* first + last points */
+    var first = pts[0], last = pts[pts.length-1];
+    el("circle", {cx:X(first.step), cy:Y(first.loss), r:5, fill:"#fdf6e7", stroke:"#d97706", "stroke-width":3});
+    el("circle", {cx:X(last.step), cy:Y(last.loss), r:6, fill:"#d97706", stroke:"#fffdf7", "stroke-width":2.5});
+    var anchor = X(last.step) > W - 150 ? "end" : "start";
+    var dx = anchor === "end" ? -12 : 12;
+    el("text", {x:X(last.step)+dx, y:Math.max(T+14, Y(last.loss)-12), "text-anchor":anchor,
+      "font-size":lastFont, "font-weight":800, fill:"#0f3d2e"},
+      "step " + num(last.step) + " · loss " + last.loss.toFixed(2));
+    wrap.innerHTML = "";
+    wrap.appendChild(svg);
+  }
+
+  function renderSamples(samples){
+    var box = $("samples");
+    var list = (samples || []).filter(function(s){ return s && typeof s.text === "string" && s.text.trim(); })
+      .slice().sort(function(a,b){ return (a.step||0) - (b.step||0); });
+    if(!list.length){
+      box.innerHTML = '<p class="loading">No sample outputs published yet — they will appear here as training progresses.</p>';
+      return;
+    }
+    box.innerHTML = "";
+    list.forEach(function(s, i){
+      var card = document.createElement("article");
+      card.className = "sample";
+      var isLatest = i === list.length - 1 && list.length > 1;
+      var isEarly = i === 0 && list.length > 1;
+      var badge = isLatest ? "Latest" : (isEarly ? "Early" : "Sample");
+      var top = document.createElement("div"); top.className = "sample-top";
+      var b = document.createElement("span");
+      b.className = "badge" + (isLatest ? " latest" : ""); b.textContent = badge;
+      var st = document.createElement("span"); st.className = "step-label";
+      st.textContent = "Step " + num(s.step);
+      top.appendChild(b); top.appendChild(st);
+      card.appendChild(top);
+      if(s.prompt){
+        var p = document.createElement("div"); p.className = "prompt";
+        p.appendChild(document.createTextNode("Prompt: "));
+        var code = document.createElement("code"); code.textContent = s.prompt;
+        p.appendChild(code); card.appendChild(p);
+      }
+      var t = document.createElement("p"); t.className = "sample-text"; t.lang = "bn";
+      t.textContent = s.text;
+      card.appendChild(t);
+      box.appendChild(card);
+    });
+  }
+
+  function render(d){
+    var model = d.model || {}, data = d.data || {}, tr = d.training || {};
+    if(d._placeholder) $("placeholder-note").classList.add("show");
+
+    var statusLabel = {training:"Training now", paused:"❚❚ Paused", done:"✓ Training done"}[tr.status] || (tr.status || "Status unknown");
+    set("status-text", statusLabel);
+    $("status-pill").setAttribute("data-status", tr.status || "");
+
+    /* hero stats */
+    var paramsEl = $("stat-params");
+    paramsEl.innerHTML = "";
+    paramsEl.appendChild(document.createTextNode(compact(model.params)));
+    set("stat-params-hint", num(model.params) + " parameters total");
+    set("stat-step", num(tr.step));
+    set("stat-step-hint", tr.target_steps ? "of " + num(tr.target_steps) + " planned steps" : "steps so far");
+    set("stat-loss", lossFmt(tr.loss_now));
+    set("stat-loss-hint", tr.loss_start ? "started at " + lossFmt(tr.loss_start) + " · lower is better" : "lower is better");
+    var tpsEl = $("stat-tps");
+    tpsEl.innerHTML = "";
+    tpsEl.appendChild(document.createTextNode(num(Math.round(tr.tokens_per_sec || 0))));
+    var unit = document.createElement("span"); unit.className = "unit"; unit.textContent = " tok/s";
+    tpsEl.appendChild(unit);
+
+    /* progress */
+    var pct = (tr.target_steps > 0) ? Math.min(100, Math.max(0, tr.step / tr.target_steps * 100)) : 0;
+    set("progress-pct", trim(pct) + "%");
+    set("progress-steps", "Step " + num(tr.step) + (tr.target_steps ? " of " + num(tr.target_steps) : ""));
+    $("progress-bar").style.width = pct + "%";
+    $("progress-bar-wrap").setAttribute("aria-valuenow", String(Math.round(pct)));
+    set("meta-tokens-trained", compact(tr.tokens_trained));
+    set("meta-elapsed", duration(tr.elapsed_sec));
+    if(tr.loss_start > 0 && tr.loss_now > 0){
+      var drop = (1 - tr.loss_now / tr.loss_start) * 100;
+      set("meta-loss-change", lossFmt(tr.loss_start) + " → " + lossFmt(tr.loss_now) + " (−" + trim(drop) + "%)");
+      set("legend-loss-drop", "−" + trim(drop) + "%");
+    }
+    set("legend-loss-start", lossFmt(tr.loss_start));
+    set("legend-loss-now", lossFmt(tr.loss_now));
+    if(tr.updated_at){
+      var dt = new Date(tr.updated_at);
+      set("meta-updated", isNaN(dt) ? tr.updated_at :
+        dt.toLocaleString("en-GB", {day:"numeric", month:"short", year:"numeric", hour:"2-digit", minute:"2-digit"}));
+    }
+
+    /* pipeline */
+    set("pipe-articles", num(data.articles));
+    set("pipe-raw", mb(data.raw_mb));
+    set("pipe-clean", mb(data.clean_mb));
+    set("pipe-vocab", num(model.vocab));
+    set("pipe-tokens", compact(data.tokens));
+    set("pipe-layers", num(model.layers));
+    set("pipe-dmodel", num(model.d_model));
+    set("pipe-context", num(model.context));
+    set("pipe-samples", num((d.samples || []).length));
+
+    /* honesty */
+    set("is-params", compact(model.params));
+    set("isnot-params", compact(model.params));
+    if(model.params > 0) set("isnot-ratio", "about " + Math.round(1e9 / model.params) + "×");
+
+    /* spec + data */
+    set("spec-name", model.name || "MoinulLM");
+    set("spec-params", num(model.params) + " (" + compact(model.params) + ")");
+    set("spec-vocab", num(model.vocab) + " tokens");
+    set("spec-layers", num(model.layers));
+    set("spec-dmodel", num(model.d_model));
+    set("spec-context", num(model.context) + " tokens");
+    set("spec-status", statusLabel.replace(/^[❚✓]\s*/, ""));
+    set("spec-tokens-trained", num(tr.tokens_trained));
+    set("data-source", data.source || "Bangla Wikipedia");
+    set("data-articles", num(data.articles));
+    set("data-raw", mb(data.raw_mb));
+    set("data-clean", mb(data.clean_mb));
+    set("data-tokens", compact(data.tokens));
+    set("data-license", data.license || "CC BY-SA 4.0");
+    set("footer-license", data.license || "CC BY-SA 4.0");
+
+    lastHistory = d.history;
+    drawChart(d.history);
+    renderSamples(d.samples);
+  }
+
+  var lastHistory = null, resizeTimer = null;
+  window.addEventListener("resize", function(){
+    if(!lastHistory) return;
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function(){ drawChart(lastHistory); }, 200);
+  });
+  fetch("status.json", {cache:"no-store"})
+    .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(render)
+    .catch(function(){
+      $("load-error").classList.add("show");
+      set("status-text", "Status unavailable");
+      $("chart-wrap").innerHTML = '<p class="loading">Training history unavailable right now.</p>';
+      $("samples").innerHTML = '<p class="loading">Sample outputs unavailable right now.</p>';
+    });
+})();
+</script>
+</body>
+</html>

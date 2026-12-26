@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+checkpoints/*.pt
+data/clean.txt
+data/train.bin
+data/val.bin
+site/qa-*.png
+*.tmp
+train.log
