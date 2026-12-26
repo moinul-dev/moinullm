@@ -11,10 +11,10 @@ A tiny Bangla language model trained **from scratch** by Moinul Islam — with h
 
 ## Training result so far
 
-- **Bangla pretraining: 10,000 steps** on a free CPU ($0 cost), 40,960,000 tokens trained.
+- **Bangla pretraining: 10,000 steps** on free Kaggle Tesla T4 GPU ($0 cost), 40,960,000 tokens trained.
 - **Loss: 9.478 → 1.070** (validation loss 1.980 (best 1.801 at step 4,000)). Full curve and per-step samples are in `site/status.json` and on the demo site.
 - **Multilingual stage:** English Wikipedia slice (CC BY-SA 4.0) mixed with Bangla replay, 400 steps. Per-language validation loss: bn 2.729 → 2.698, en 8.076 → 5.548 (CPU English stage).
-- **QA fine-tuning:** 1,675 authored question–answer pairs (Bangla + English/Hindi/Urdu/Arabic, incl. representative simple Class 1–11 Math/English/Science — not the full syllabus, numeric answers may be wrong), 1,850 steps. Held-out QA test (84 scored questions never seen in training, greedy decoding): **6/84** answers contained the expected answer (bn 5/54, en 0/10, banglish 1/20). Error loop: 4/84 → 5/84 → 6/84 across two correction rounds, then plateau. QA fine-tune base was the CPU checkpoint; GPU checkpoint is secured for re-basing. Failures published in eval/failures.md.
+- **QA fine-tuning:** 1,675 authored question–answer pairs (Bangla + English + Banglish (Hindi/Urdu/Arabic dropped in pivot), incl. representative simple Class 1–11 Math/English/Science — not the full syllabus, numeric answers may be wrong), 1,850 steps. Held-out QA test (84 scored questions never seen in training, greedy decoding): **6/84** answers contained the expected answer (bn 5/54, en 0/10, banglish 1/20). Error loop: 4/84 → 5/84 → 6/84 across two correction rounds, then plateau. QA fine-tune base was the CPU checkpoint; GPU checkpoint is secured for re-basing. Failures published in eval/failures.md.
 - Exact parameter count: **13,579,392**.
 - Full details: [MODEL_CARD.md](MODEL_CARD.md) · [PITCH.md](PITCH.md)
 
@@ -46,7 +46,7 @@ Demo: https://moinullm.pages.dev · Portfolio: https://moinul-studio.pages.dev
 Built by Moinul Islam.
 ## Versioning & roadmap
 
-- **v1.0 (built):** 13.6M-parameter model trained from scratch on free CPU
+- **v1.0 (built):** 13.6M-parameter model trained from scratch (CPU origin, final run free Kaggle GPU)
   for $0 — proof of engineering and honest offline-capable Edge AI for
   low-end phones.
 - **v2.0 (roadmap after funding, not built):** GPU fine-tuning of an

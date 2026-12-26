@@ -76,7 +76,7 @@ Moinul Islam (founder, ML & product) + [teammate names to be added for
 team competitions]. Competition checklist: promo/COMPETITION_CHECKLIST.md
 ## Versioning & roadmap
 
-- **v1.0 (built):** 13.6M-parameter model trained from scratch on free CPU
+- **v1.0 (built):** 13.6M-parameter model trained from scratch (CPU origin, final run free Kaggle GPU)
   for $0 — proof of engineering and honest offline-capable Edge AI for
   low-end phones.
 - **v2.0 (roadmap after funding, not built):** GPU fine-tuning of an

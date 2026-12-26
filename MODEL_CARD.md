@@ -34,7 +34,7 @@ at $0 training cost.
    slices (CC BY-SA 4.0) mixed with Bangla replay, 400 steps.
    Per-language validation loss: bn 2.729 → 2.698, en 8.076 → 5.548 (CPU English stage).
 3. **QA fine-tuning** — 1,675 authored question–answer pairs
-   (Bangla + English/Hindi/Urdu/Arabic, including representative simple
+   (Bangla + English + Banglish (Hindi/Urdu/Arabic dropped in pivot), including representative simple
    Class 1–11 Math/English/Science questions — not the full syllabus;
    general-knowledge facts in our own words plus generated problems —
    no copyrighted or scraped QA text), 1,850 steps.
@@ -110,7 +110,7 @@ small enough in principle for cheap phones without internet. This is a
 design goal with real size numbers; no offline app has shipped yet.
 ## Versioning & roadmap
 
-- **v1.0 (built):** 13.6M-parameter model trained from scratch on free CPU
+- **v1.0 (built):** 13.6M-parameter model trained from scratch (CPU origin, final run free Kaggle GPU)
   for $0 — proof of engineering and honest offline-capable Edge AI for
   low-end phones.
 - **v2.0 (roadmap after funding, not built):** GPU fine-tuning of an
