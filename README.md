@@ -1,4 +1,6 @@
-# MoinulLM
+# Vorniq
+
+**The Bangla-first study model: ask in Banglish, get answers in your language — with Bhuler Lab (find my mistake) and Ghorer Lab (home experiments). Built for Bangladesh's curriculum, usable worldwide.**
 
 A tiny Bangla language model trained **from scratch** by Moinul Islam — with honest numbers.
 
@@ -9,9 +11,12 @@ A tiny Bangla language model trained **from scratch** by Moinul Islam — with h
 
 ## Training result so far
 
-- **800 steps** on a free CPU (~54 minutes, ~1,023 tokens/sec, $0 cost), 3,276,800 tokens trained.
-- **Loss: 9.478 → 3.352** (validation loss 3.380). Full curve and per-step samples are in `site/status.json` and on the demo site.
+- **Bangla pretraining: 10,000 steps** on a free CPU ($0 cost), 40,960,000 tokens trained.
+- **Loss: 9.478 → 1.070** (validation loss 1.980 (best 1.801 at step 4,000)). Full curve and per-step samples are in `site/status.json` and on the demo site.
+- **Multilingual stage:** English Wikipedia slice (CC BY-SA 4.0) mixed with Bangla replay, 400 steps. Per-language validation loss: bn 2.729 → 2.698, en 8.076 → 5.548 (CPU English stage).
+- **QA fine-tuning:** 1,675 authored question–answer pairs (Bangla + English/Hindi/Urdu/Arabic, incl. representative simple Class 1–11 Math/English/Science — not the full syllabus, numeric answers may be wrong), 1,850 steps. Held-out QA test (84 scored questions never seen in training, greedy decoding): **6/84** answers contained the expected answer (bn 5/54, en 0/10, banglish 1/20). Error loop: 4/84 → 5/84 → 6/84 across two correction rounds, then plateau. QA fine-tune base was the CPU checkpoint; GPU checkpoint is secured for re-basing. Failures published in eval/failures.md.
 - Exact parameter count: **13,579,392**.
+- Full details: [MODEL_CARD.md](MODEL_CARD.md) · [PITCH.md](PITCH.md)
 
 ## Honest expectations
 
@@ -23,10 +28,15 @@ This is a learning/proof project, not a product and not something for sale. At ~
 pip install torch --index-url https://download.pytorch.org/whl/cpu
 pip install tokenizers numpy
 
-python prepare_data.py          # download + clean data, train tokenizer
-python train.py --steps 800     # fresh bounded training run (CPU)
-python train.py --steps 3000 --resume   # continue from checkpoints/latest.pt
-python generate.py "বাংলা"       # generate from the latest checkpoint
+python prepare_data.py          # download + clean Bangla data, train tokenizer
+python train.py --steps 3000    # Bangla pretraining (CPU, resumable)
+python prepare_multilingual.py  # EN/HI/UR/AR Wikipedia slices
+python train_multilingual.py    # multilingual stage
+python qa_data.py               # build QA dataset
+python finetune_qa.py           # QA fine-tuning
+python eval_qa.py               # held-out QA evaluation
+python generate.py "বাংলা"       # raw continuation
+python generate.py --qa "বাংলাদেশের রাজধানী কী?"   # ask a question
 ```
 
 Checkpoints (`checkpoints/*.pt`, ~160 MB with optimizer state) and raw data are not committed to git; run `prepare_data.py` + `train.py` to reproduce. The demo website lives in `site/` and reads `site/status.json`.
@@ -34,3 +44,14 @@ Checkpoints (`checkpoints/*.pt`, ~160 MB with optimizer state) and raw data are 
 Demo: https://moinullm.pages.dev · Portfolio: https://moinul-studio.pages.dev
 
 Built by Moinul Islam.
+## Versioning & roadmap
+
+- **v1.0 (built):** 13.6M-parameter model trained from scratch on free CPU
+  for $0 — proof of engineering and honest offline-capable Edge AI for
+  low-end phones.
+- **v2.0 (roadmap after funding, not built):** GPU fine-tuning of an
+  open-weight 7B/8B model (e.g. Llama/Qwen/Gemma class) on the Ghorer Lab
+  dataset. Open-weight licence terms must be checked per model before any
+  commercial use; nothing here claims v2.0 exists or is licensed yet.
+
+**Founder:** Md. Moinul Islam (Noakhali, Bangladesh).

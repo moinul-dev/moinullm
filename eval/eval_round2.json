@@ -1,0 +1,1120 @@
+{
+  "checkpoint": "checkpoints/qa4_best.pt",
+  "keyword_hits": 6,
+  "scored_questions": 84,
+  "by_category": {
+    "paraphrase": {
+      "hit": 0,
+      "total": 10
+    },
+    "arith": {
+      "hit": 0,
+      "total": 8
+    },
+    "unseen": {
+      "hit": 1,
+      "total": 11
+    },
+    "open": {
+      "hit": 0,
+      "total": 1
+    },
+    "multilingual": {
+      "hit": 0,
+      "total": 4
+    },
+    "edu-math": {
+      "hit": 3,
+      "total": 9
+    },
+    "edu-english": {
+      "hit": 0,
+      "total": 5
+    },
+    "edu-science": {
+      "hit": 0,
+      "total": 4
+    },
+    "edu-physics": {
+      "hit": 0,
+      "total": 2
+    },
+    "edu-chemistry": {
+      "hit": 0,
+      "total": 1
+    },
+    "edu-biology": {
+      "hit": 0,
+      "total": 1
+    },
+    "banglish": {
+      "hit": 0,
+      "total": 10
+    },
+    "mirror": {
+      "hit": 0,
+      "total": 3
+    },
+    "switch": {
+      "hit": 0,
+      "total": 4
+    },
+    "bhuler-lab": {
+      "hit": 1,
+      "total": 2
+    },
+    "ghorer-lab": {
+      "hit": 1,
+      "total": 8
+    },
+    "keno-hoy": {
+      "hit": 0,
+      "total": 2
+    }
+  },
+  "results": [
+    {
+      "q": "বলো তো, বাংলাদেশের রাজধানী কোনটা?",
+      "answer": "সেই প্রায় ১৩-কাসে কাছের তাকে জায়রি থাকে।",
+      "expect": [
+        "ঢাকা"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "বাংলাদেশের টাকার নাম কী?",
+      "answer": "বাংলাদেশের রাজধানী ঢাকা।",
+      "expect": [
+        "টাকা"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "দোয়েল কোন দেশের জাতীয় পাখি?",
+      "answer": "বাতের পানিতে মাধেয়ে দিয়ে পানি বেড়ে যায়।\nধাপ ২: বাপ ২: শেঙে",
+      "expect": [
+        "বাংলাদেশ"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "H2O কীসের সংকেত?",
+      "answer": "F = ma = IR =সিটি একটি = ½m₽ × ১০ = ½ × ৭ = V² = �� J।",
+      "expect": [
+        "পানি"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "কোন গ্রহকে লাল গ্রহ বলে?",
+      "answer": "আমির নির্দ্যার পরিবর্তন।",
+      "expect": [
+        "মঙ্গল"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "জাপানের রাজধানী কোথায়?",
+      "answer": "স্বেন-এর রাজধানী মান্ড-৩।",
+      "expect": [
+        "টোকিও"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "লন্ডন কোন দেশের রাজধানী?",
+      "answer": "কোনো আর পায়লির সবচেয়ে বড়ই।",
+      "expect": [
+        "যুক্তরাজ্য",
+        "ইংল্যান্ড",
+        "ব্রিটেন"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "তোমাকে কে তৈরি করল?",
+      "answer": "আমার্চিতের সম্পর্কেরোণ করলে পারে।",
+      "expect": [
+        "মইনুল"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "তুমি কি মানুষের মতো ভাবতে পারো?",
+      "answer": "আমি MoinulLM, যা বাতাস বলে।\nধাপ ২: ভাতে ১০০: ৭: ৭: ৭: ৭: ৭: ২: ৭: ৭: ৭: ৭",
+      "expect": [
+        "না"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "সপ্তাহে মোট কয়টা দিন থাকে?",
+      "answer": "ভারতে ১০০-এর দিন।",
+      "expect": [
+        "৭",
+        "সাত"
+      ],
+      "cat": "paraphrase",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "৪৭ + ৩৮ = কত?",
+      "answer": "৩৮ + ৩৮ = ৮৬।",
+      "expect": [
+        "৮৫"
+      ],
+      "cat": "arith",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "৯৬ - ৪১ = কত?",
+      "answer": "৬১ - ২৬ = ৩৩।",
+      "expect": [
+        "৫৫"
+      ],
+      "cat": "arith",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "১৩ × ৭ = কত?",
+      "answer": "৯ × ৫ = ১০৮।",
+      "expect": [
+        "৯১"
+      ],
+      "cat": "arith",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "৮৪ ÷ ৭ = কত?",
+      "answer": "৫৬ ÷ ৭ = ৬।",
+      "expect": [
+        "১২"
+      ],
+      "cat": "arith",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "২৮ + ৫৭ = কত?",
+      "answer": "১৯ + ৩৮ = ১০৪।",
+      "expect": [
+        "৮৫"
+      ],
+      "cat": "arith",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "১২ × ১২ = কত?",
+      "answer": "১৪ × ৫ = ৮৪।",
+      "expect": [
+        "১৪৪"
+      ],
+      "cat": "arith",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "পাঁচ আর নয় যোগ করলে কত হয়?",
+      "answer": "যে সাতে যোগ করলে হয় ২।",
+      "expect": [
+        "১৪"
+      ],
+      "cat": "arith",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "৭৫ - ২৯ = কত?",
+      "answer": "৩৮ - ১৯ = ৩০।",
+      "expect": [
+        "৪৬"
+      ],
+      "cat": "arith",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "বাংলাদেশের প্রথম রাষ্ট্রপতি কে ছিলেন?",
+      "answer": "বাংলাদেশের বিভাগ করা হয়।",
+      "expect": [
+        "শেখ মুজিবুর রহমান"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "ঢাকা বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত হয়?",
+      "answer": "ত্রিভুজের বিভুজুন নিশ্বের মাধ্যমেকে মূল ও কাছের জন্য বিদেশ",
+      "expect": [
+        "১৯২১"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "আইনস্টাইন কীসের জন্য বিখ্যাত?",
+      "answer": "মিলা বাষ্ট গ্রাপ ২ট।",
+      "expect": [
+        "আপেক্ষিকতা"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "কম্পিউটারের জনক কে?",
+      "answer": "আমার নাম MoinulLM।",
+      "expect": [
+        "চার্লস ব্যাবেজ"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "অলিম্পিক গেমস কত বছর পরপর হয়?",
+      "answer": "ত্রিভুজিনি।",
+      "expect": [
+        "৪",
+        "চার"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "বিশ্বের সবচেয়ে লম্বা নদী কোনটি?",
+      "answer": "ধাপ ১: গরম চি থেকে তাপে প্রায়গাম বির্ধ রাখো।\nধাপ ২: বেশি চেয়ে",
+      "expect": [
+        "নীল"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "মানুষের শরীরে কয়টি চোখ থাকে?",
+      "answer": "দুই প্রতিফলিতের মেক্ল রাখায় যায়।\nধাপ ২: আয়নির সমান ও তাপ নেই",
+      "expect": [
+        "২",
+        "দুই"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": true
+    },
+    {
+      "q": "গরু কী খায়?",
+      "answer": "আমাদের তিনি প্রশ্ন পারি।",
+      "expect": [
+        "ঘাস"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "আজকের তারিখ কত?",
+      "answer": "MoinulLM.",
+      "expect": [
+        "জানি না",
+        "জানা নেই"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "আমার নাম কী?",
+      "answer": "নামাজিক একক।",
+      "expect": [
+        "জানি না",
+        "জানা নেই"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "তুমি কি গান গাইতে পারো?",
+      "answer": "আমি বাংলাদেশের অন্যতম প্রধান ও ক্যান্ডান্যেরিয়ার নির্ধারণ।",
+      "expect": [
+        "না"
+      ],
+      "cat": "unseen",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "বাংলায় একটি কবিতা লেখো।",
+      "answer": "ধাপ ১: বাংলাদেশের প্রতিবাসের স্থের সবচেয়ে গ্লাস্টিত হয়।",
+      "expect": [],
+      "cat": "open",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "What is the capital city of Bangladesh?",
+      "answer": "Amar is H2 1: He washaka is aye.",
+      "expect": [
+        "Dhaka"
+      ],
+      "cat": "multilingual",
+      "band": null,
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "Who created you?",
+      "answer": "Noeko, adbklaer not question. Mybuntionwe, like jhaka.",
+      "expect": [
+        "Moinul"
+      ],
+      "cat": "multilingual",
+      "band": null,
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "What is 14 + 9?",
+      "answer": "9 = 12 = 12.",
+      "expect": [
+        "23"
+      ],
+      "cat": "multilingual",
+      "band": null,
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "Which planet is known as the red planet?",
+      "answer": "Jo bupte theke MoinulLM.",
+      "expect": [
+        "Mars"
+      ],
+      "cat": "multilingual",
+      "band": null,
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "বর্গক্ষেত্রের কয়টি বাহু থাকে?",
+      "answer": "ত্রিভুজের ত্রিনিভুজের জন্য বিভাগানিয়ার পরিবর্তনায় দিকান।",
+      "expect": [
+        "৪",
+        "চার"
+      ],
+      "cat": "edu-math",
+      "band": "c1-5",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "এক লিটারে কত মিলিলিটার?",
+      "answer": "এক মিটারে ১০০-এর রাজধানী ঢাকেও।",
+      "expect": [
+        "১০০০"
+      ],
+      "cat": "edu-math",
+      "band": "c1-5",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "What is the plural of 'cat'?",
+      "answer": "The plural of 'book' is 'books' is 'books'.",
+      "expect": [
+        "cats"
+      ],
+      "cat": "edu-english",
+      "band": "c1-5",
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "What is the opposite of 'big'?",
+      "answer": "The opposite of 'hot' is 'cold'.",
+      "expect": [
+        "small"
+      ],
+      "cat": "edu-english",
+      "band": "c1-5",
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "সূর্য কোন দিকে অস্ত যায়?",
+      "answer": "বাতাসের তের তের তেরোর তৈরো যোগে পারি করেন তার প্রাক্ত্রেক ক",
+      "expect": [
+        "পশ্চিম"
+      ],
+      "cat": "edu-science",
+      "band": "c1-5",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "২০০-এর ২৫% কত?",
+      "answer": "২০০-এর ২০% = ২০০।",
+      "expect": [
+        "৫০"
+      ],
+      "cat": "edu-math",
+      "band": "c6-8",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "দৈর্ঘ্য ১২ মি ও প্রস্থ ৫ মি হলে আয়তক্ষেত্রের ক্ষেত্রফল কত?",
+      "answer": "ক্ষেত্রফল = ৬ × ১৫ = ৩৬০ বর্গমিটার।",
+      "expect": [
+        "৬০"
+      ],
+      "cat": "edu-math",
+      "band": "c6-8",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": true
+    },
+    {
+      "q": "x + ১৭ = ৪২ হলে x = কত?",
+      "answer": "x = ৩৮ − ১৫ = ১৪।",
+      "expect": [
+        "২৫"
+      ],
+      "cat": "edu-math",
+      "band": "c6-8",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "What is the past tense of 'eat'?",
+      "answer": "The 'children' is 'col' is 'cold'.",
+      "expect": [
+        "ate"
+      ],
+      "cat": "edu-english",
+      "band": "c6-8",
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "What is the comparative of 'tall'?",
+      "answer": "The comparative of 'big' is 'bigger'.",
+      "expect": [
+        "taller"
+      ],
+      "cat": "edu-english",
+      "band": "c6-8",
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "তরল পদার্থের আকার কি নির্দিষ্ট?",
+      "answer": "নিজ্য়ামিয়ায়া কোষে শক্তির পরিবর্তন করে।",
+      "expect": [
+        "না"
+      ],
+      "cat": "edu-science",
+      "band": "c6-8",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "সমকোণী ত্রিভুজের লম্ব ৩ ও ভূমি ৪ হলে অতিভুজ কত?",
+      "answer": "² +কুরুজ।",
+      "expect": [
+        "৫"
+      ],
+      "cat": "edu-math",
+      "band": "c9-10",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "log₁₀(1000) = কত?",
+      "answer": "l� × ২ = ৩ + ৩।",
+      "expect": [
+        "3",
+        "৩"
+      ],
+      "cat": "edu-math",
+      "band": "c9-10",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": true
+    },
+    {
+      "q": "Change to passive: 'She reads a book.'",
+      "answer": "A letter was rainok was an 'bigger' is 'Iig hobe 7 hoy' is 'red rainer 'red om some, I will or 'if-",
+      "expect": [
+        "read"
+      ],
+      "cat": "edu-english",
+      "band": "c9-10",
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "প্রবাহ ৩ A ও রোধ ৬ Ω হলে বিভব কত?",
+      "answer": "V = IR = ৪ × ৫ = ১২ V।",
+      "expect": [
+        "১৮"
+      ],
+      "cat": "edu-science",
+      "band": "c9-10",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "বেগ ১৫ m/s ও সময় ৪ s হলে অতিক্রান্ত দূরত্ব কত?",
+      "answer": "দূরত্ব = বেগ × সময় = ১২ × ১০ = ২৪০ m।",
+      "expect": [
+        "৬০"
+      ],
+      "cat": "edu-science",
+      "band": "c9-10",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "ভর ৫ kg ও ত্বরণ ৪ m/s² হলে বল কত?",
+      "answer": "F = ma = ২ × ৫ = ৩০ N।",
+      "expect": [
+        "২০"
+      ],
+      "cat": "edu-physics",
+      "band": "c11",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "ভর ৪ kg ও বেগ ৩ m/s হলে গতিশক্তি কত?",
+      "answer": "গতিশক্তি = ½mv² = ½ × ১০ × ২² = ১২ J।",
+      "expect": [
+        "১৮"
+      ],
+      "cat": "edu-physics",
+      "band": "c11",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "d/dx (x^৫) = কত?",
+      "answer": "d/dx (x^৩) = ৩x^৩।",
+      "expect": [
+        "৫x"
+      ],
+      "cat": "edu-math",
+      "band": "c11",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "∫ 2x dx = কত?",
+      "answer": "x = dx² + 7 = x²।",
+      "expect": [
+        "x²"
+      ],
+      "cat": "edu-math",
+      "band": "c11",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": true
+    },
+    {
+      "q": "pH = ৯ হলে দ্রবণটি অম্লীয় না ক্ষারীয়?",
+      "answer": "pH ৭-এর কম, তাই দ্রবণটি অম্লীয়।",
+      "expect": [
+        "ক্ষারীয়"
+      ],
+      "cat": "edu-chemistry",
+      "band": "c11",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "কোষের শক্তিঘর কোনটি?",
+      "answer": "নীলের প্রতিবাধিক সংখ্যা বলে।",
+      "expect": [
+        "মাইটোকন্ড্রিয়া"
+      ],
+      "cat": "edu-biology",
+      "band": "c11",
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "bangladesher jatiyo pakhi ki?",
+      "answer": "Step 1: chastic er choto koro gojte ekho joliye tap koro.\nStep 2: sobon: dile oxyofay er",
+      "expect": [
+        "দোয়েল"
+      ],
+      "cat": "banglish",
+      "band": "c1-5",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "pani futte koto tapmatra lage?",
+      "answer": "Step 1: batির বিপর্শিত্যার নির্ধের দিক সংখ্যা বলে।",
+      "expect": [
+        "১০০"
+      ],
+      "cat": "banglish",
+      "band": "c6-8",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "choturvujer koyta bahu thake?",
+      "answer": "পানি বাহায়।",
+      "expect": [
+        "৪",
+        "চার"
+      ],
+      "cat": "banglish",
+      "band": "c1-5",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "x + 9 = 20 hole x koto?",
+      "answer": "Step 1: duipash theke 7 bad dei.\nStep 2: x = 15 - 7 = 8.",
+      "expect": [
+        "১১"
+      ],
+      "cat": "banglish",
+      "band": "c6-8",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "bol kake bole?",
+      "answer": "Ami ek পানিতের রাজধানী ঢান।",
+      "expect": [
+        "বল"
+      ],
+      "cat": "banglish",
+      "band": "c6-8",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "tumi ki chatgpt?",
+      "answer": "িনে সংখেন-তে মালী মান-৩ দিলে সেত্র।",
+      "expect": [
+        "না"
+      ],
+      "cat": "banglish",
+      "band": "c1-5",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "probaho 2 A r rodh 5 ohm hole bibhob koto?",
+      "answer": "Step 1: gorer alo, pani cholo dhabe panir ghabe dhabe gach thake.\nStep 3: panay vager",
+      "expect": [
+        "১০"
+      ],
+      "cat": "banglish",
+      "band": "c9-10",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "kosher shoktighor konটি?",
+      "answer": "Step 1: gori ques hob hobon er hobe.\nStep 2: go (acy) dile rong lober hobok kor lobay) d",
+      "expect": [
+        "মাইটোকন্ড্রিয়া"
+      ],
+      "cat": "banglish",
+      "band": "c11",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "bijaron kake bole?",
+      "answer": "Step 1: 7 x x x 83 ar - 7 = 12 - 7 = 12 - 7 = 12.",
+      "expect": [
+        "ইলেকট্রন"
+      ],
+      "cat": "banglish",
+      "band": "c11",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "d/dx x cube koto?",
+      "answer": "Step 1: pani bash o ekta alo bes okta alo bare.",
+      "expect": [
+        "3x",
+        "৩x"
+      ],
+      "cat": "banglish",
+      "band": "c11",
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "bangladesher jatiyo pakhi ki?",
+      "answer": "Step 1: chastic er choto koro gojte ekho joliye tap koro.\nStep 2: sobon: dile oxyofay er",
+      "expect": [
+        "doyel"
+      ],
+      "cat": "mirror",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "ek bochore koy mash?",
+      "answer": "Step 1: khle bori bashoro borte tir na e jile, lalabe.\nStep 2: kore er shobuje.\nKaron",
+      "expect": [
+        "12"
+      ],
+      "cat": "mirror",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "Japan er rajdhani ki? answer in English",
+      "answer": "A lage.",
+      "expect": [
+        "Tokyo"
+      ],
+      "cat": "switch",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "বাংলাদেশের জাতীয় ফুলের নাম বলো।",
+      "answer": "সেই বাংলাদেশের জাতীয় স্বিধ রাখেনাদা থেকে।",
+      "expect": [
+        "শাপলা"
+      ],
+      "cat": "mirror",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "bangladesher rajdhani konta? bangla script e uttor dao",
+      "answer": "Step 1: Bangladesh chakna jaddo.\nStep 2: gorle korte pani volabar boliye.",
+      "expect": [
+        "ঢাকা"
+      ],
+      "cat": "switch",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "সূর্য কী? answer in English",
+      "answer": "d� × ২ = ১০ + 3।",
+      "expect": [
+        "star"
+      ],
+      "cat": "switch",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "What is the Sun? Banglay bolo.",
+      "answer": "বাংলাদেশের রাজধানী ঢাকা।",
+      "expect": [
+        "নক্ষত্র"
+      ],
+      "cat": "switch",
+      "band": null,
+      "lang": "en",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "ami likhechi: 2 + 3 x 3 = 15. vul kothay?",
+      "answer": "Vul ta gun e. Shotkora mane 100 er moddhe.\n100 er 10% = 10.",
+      "expect": [
+        "11"
+      ],
+      "cat": "bhuler-lab",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "আমি লিখেছি: ২০-এর ৫০% = ১০০। ভুল কোথায়?",
+      "answer": "ভুলটা প্রথম ধাপে। আগে গুণ করতে হয়: ২ × ৩ = ৩।\nতারপর ১০ − ৬ = ৩।",
+      "expect": [
+        "১০"
+      ],
+      "cat": "bhuler-lab",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": true
+    },
+    {
+      "q": "bashay density kivabe dekhbo?",
+      "answer": "Step 1: ekta alo dhore bare.\nStep 2: sei ronsate rono, alo bare.\nStep 3: kor dota bare-",
+      "expect": [
+        "dim",
+        "ডিম",
+        "lobon",
+        "লবণ"
+      ],
+      "cat": "ghorer-lab",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "বাসায় প্রতিসরণ কীভাবে দেখব?",
+      "answer": "ধাপ ১: গরম চা বা কাষার ও গরম চাপ ১: সালে বাতাস ঠান্ডা হয়।\nধাপ ২: লাগ",
+      "expect": [
+        "চামচ",
+        "গ্লাস"
+      ],
+      "cat": "ghorer-lab",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "nauka panite dube jay na keno?",
+      "answer": "Step 1: panite shoibal er chakna holiye.\nStep 2: ek",
+      "expect": [
+        "plobota",
+        "প্লবতা",
+        "archimedes",
+        "আর্কিমিডিস"
+      ],
+      "cat": "keno-hoy",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "বর্ষাকালে নদীর পাড় ভাঙে কেন?",
+      "answer": "ধাপ ১: পানিতে শাখে বাতাসায় দাও।\nধাপ ২: পানির গাছ দ্রুত বা",
+      "expect": [
+        "স্রোত"
+      ],
+      "cat": "keno-hoy",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "bashay holud diye ki test kora jay?",
+      "answer": "Step 1: kolsir choto chidoha di pani sok songk bare.\nStep 2: t\nStep 3ো আর sobde, tai tapk",
+      "expect": [
+        "acid",
+        "অম্ল",
+        "indicator",
+        "নির্দেশক"
+      ],
+      "cat": "ghorer-lab",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "কলসির পানি ঠান্ডা থাকে কোন কারণে?",
+      "answer": "ধাপ ১: পানির গ্লাসে চিলু থাকে।\nধাপ ২: তাপ ২: পানির থেকে তাপে",
+      "expect": [
+        "বাষ্প"
+      ],
+      "cat": "ghorer-lab",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "rickshaw prothome chalate jor lage keno?",
+      "answer": "Step 1: dhake vul tir go ghabar panir bare.\nStep 2: sei dhoro bolte tap nap deye.",
+      "expect": [
+        "jaddo",
+        "জাড্য",
+        "inertia"
+      ],
+      "cat": "ghorer-lab",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "লোহা ভিজলে লালচে হয় কেন?",
+      "answer": "ধাপ ১: রাতে বাতাস ঠানিতে আসে।\nধাপ ২: সরা পানির্তাসেরক স্থের আল",
+      "expect": [
+        "অক্সিজেন",
+        "জারণ"
+      ],
+      "cat": "ghorer-lab",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    },
+    {
+      "q": "bashay dim vasano jay kivabe?",
+      "answer": "Step 1: lrogen oxy.\nStep 2: ghorom lobon bare.\nStep 2: tanir tani vhorashota ox kas",
+      "expect": [
+        "lobon",
+        "লবণ"
+      ],
+      "cat": "ghorer-lab",
+      "band": null,
+      "lang": "banglish",
+      "expect_text": "",
+      "keyword_hit": true
+    },
+    {
+      "q": "মোমবাতি গ্লাসে ঢাকলে নিভে যায় কেন?",
+      "answer": "ধাপ ১: আগুনে বাষ্টির মায়র চাপ নামা।\nধাপ ২: লোখে ২: ৭, ৭, ৭, ৭,",
+      "expect": [
+        "অক্সিজেন"
+      ],
+      "cat": "ghorer-lab",
+      "band": null,
+      "lang": "bn",
+      "expect_text": "",
+      "keyword_hit": false
+    }
+  ]
+}

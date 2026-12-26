@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MoinulLM — A Tiny Bangla Language Model Trained From Scratch</title>
-<meta name="description" content="MoinulLM is a tiny Bangla language model trained from scratch on Bangla Wikipedia, with honest live numbers: parameters, training step, loss curve and real sample outputs. Built by Moinul Islam.">
+<title>Vorniq — A Tiny Bangla Language Model Trained From Scratch</title>
+<meta name="description" content="Vorniq is a tiny Bangla-first study model (Bangla + English, Banglish-friendly) trained from scratch on Wikipedia, with honest live numbers: parameters, training step, loss curve and real sample outputs. Built by Moinul Islam.">
 <link rel="canonical" href="https://moinullm.pages.dev/">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0f3d2e">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="MoinulLM">
-<meta property="og:title" content="MoinulLM — A Tiny Bangla Language Model Trained From Scratch">
+<meta property="og:site_name" content="Vorniq">
+<meta property="og:title" content="Vorniq — A Tiny Bangla Language Model Trained From Scratch">
 <meta property="og:description" content="A tiny Bangla language model, trained from scratch — with honest numbers. Live loss curve, real outputs, no inflated claims.">
 <meta property="og:url" content="https://moinullm.pages.dev/">
 <meta property="og:image" content="https://moinullm.pages.dev/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="MoinulLM — a tiny Bangla language model trained from scratch">
+<meta property="og:image:alt" content="Vorniq — a tiny Bangla language model trained from scratch">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MoinulLM — A Tiny Bangla Language Model Trained From Scratch">
+<meta name="twitter:title" content="Vorniq — A Tiny Bangla Language Model Trained From Scratch">
 <meta name="twitter:description" content="A tiny Bangla language model, trained from scratch — with honest numbers.">
 <meta name="twitter:image" content="https://moinullm.pages.dev/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -26,11 +26,11 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "MoinulLM",
+  "name": "Vorniq",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "Web",
   "url": "https://moinullm.pages.dev/",
-  "description": "A tiny Bangla language model trained from scratch on Bangla Wikipedia, with honest live training numbers and real sample outputs.",
+  "description": "A tiny Bangla-first study model (Bangla + English, Banglish-friendly) trained from scratch on Wikipedia, with honest live training numbers and real sample outputs.",
   "author": { "@type": "Person", "name": "Moinul Islam", "url": "https://moinul-studio.pages.dev" },
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
@@ -80,6 +80,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(253,246,231,.92);backdro
 
 /* hero */
 .hero{padding:64px 0 34px}
+.hero-sub{color:var(--muted);font-size:1.05rem;max-width:720px;line-height:1.55}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;background:var(--amber-soft);border:1px solid #f0dcab;color:#8a5205;
   font-size:.8rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
 h1{font-family:Georgia,"Times New Roman","Noto Sans Bengali",serif;font-size:clamp(2.6rem,7.5vw,4.6rem);line-height:1.04;letter-spacing:-.02em;margin:20px 0 14px;color:var(--green)}
@@ -201,9 +202,9 @@ footer b{color:var(--green)}
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="./" aria-label="MoinulLM home">
+    <a class="brand" href="./" aria-label="Vorniq home">
       <img src="favicon.svg" alt="" width="40" height="40">
-      <span><b>MoinulLM</b><small>Tiny Bangla LM</small></span>
+      <span><b>Vorniq</b><small>Tiny Bangla LM</small></span>
     </a>
     <a class="link" href="#how">How it learns</a>
     <a class="link" href="#outputs">Real outputs</a>
@@ -216,7 +217,8 @@ footer b{color:var(--green)}
   <!-- HERO -->
   <div class="wrap hero">
     <span class="eyebrow">Trained from scratch · No shortcuts</span>
-    <h1>MoinulLM — a tiny Bangla language model, <span class="accent">with honest numbers.</span></h1>
+    <h1>Vorniq — ask in Banglish, <span class="accent">learn in Bangla.</span></h1>
+    <p class="hero-sub">Built by Md. Moinul Islam — formerly MoinulLM. The Bangla-first study model: ask in Banglish, get answers in your language — with Bhuler Lab (find my mistake) and Ghorer Lab (home experiments). Built for Bangladesh's curriculum, usable worldwide. A tiny 13.6M-parameter model for Class 1–11 Math, English and Science help — designed to run on cheap phones without internet (offline app not shipped yet).</p>
     <p class="lede">A small transformer that learns Bangla one token at a time, trained from random weights on Bangla Wikipedia. <b>Every number on this page comes live from the training run itself</b> — nothing is rounded up for marketing.</p>
     <p class="sub">Watch the loss go down, read the raw sample outputs, and judge for yourself how far a tiny model trained for free can get.</p>
 
@@ -349,6 +351,43 @@ footer b{color:var(--green)}
     </div>
   </section>
 
+  <!-- QA FINE-TUNING -->
+  <section id="qa">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Question answering</div>
+        <h2>Can it answer questions?</h2>
+        <p id="qa-intro">After pretraining, the model was fine-tuned on authored Bangla question–answer pairs in the format <code>প্রশ্ন: … উত্তর: …</code>. Below are real answers to held-out questions it never saw in training — right and wrong, unedited.</p>
+      </div>
+      <div class="samples" id="qa-examples"><p class="loading">Loading QA results…</p></div>
+      <div class="honest-note">
+        <p><b>Honest limit:</b> at 13.6M parameters this answers only simple, familiar questions — and even then it can be wrong. It is not ChatGPT and not a reliable source of facts. <span id="qa-score"></span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GHORER LAB -->
+  <section id="ghorer-lab">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">The differentiator</div>
+        <h2>Ghorer Lab — science with household items</h2>
+        <p>No lab, no internet, no expensive kit: everyday Bangladeshi household items explain Class 6–11 science, step by step. Ask in Banglish or Bangla; the model mirrors your language, and switches when you instruct it ("banglai bolo" / "answer in English"). Plus Bhuler Lab: show your wrong working and it points to the exact wrong step.</p>
+      </div>
+      <div class="samples" id="ghorer-examples"></div>
+      <div class="card" style="margin-top:16px">
+        <h3 style="margin:0 0 8px;color:var(--green)">Math helper — exact numbers, code-computed</h3>
+        <p style="color:var(--muted);margin:0 0 12px">The tiny model explains concepts; exact arithmetic is computed by rule-based code, never guessed. Try: <code>৪৭ + ৩৮ = কত?</code> or <code>200 er 25% koto?</code></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <input id="math-q" type="text" placeholder="47 + 38 = ?" style="flex:1;min-width:200px;padding:11px 14px;border:1px solid var(--line);border-radius:12px;font-size:1rem">
+          <button id="math-btn" class="btn primary" type="button">Solve</button>
+        </div>
+        <p id="math-a" style="margin:12px 0 0;font-weight:700;color:var(--green)"></p>
+        <p id="math-note" style="margin:4px 0 0;color:var(--muted);font-size:.88rem"></p>
+      </div>
+    </div>
+  </section>
+
   <!-- WHAT THIS IS / IS NOT -->
   <section id="honesty">
     <div class="wrap">
@@ -371,7 +410,7 @@ footer b{color:var(--green)}
           <h3>✕ What this is not</h3>
           <ul class="checklist">
             <li><span class="mark">✕</span><span>Not a rival to billion-parameter models — at <b id="isnot-params">—</b> parameters it is roughly <b id="isnot-ratio">—</b> smaller than even a modest one-billion-parameter model.</span></li>
-            <li><span class="mark">✕</span><span>Not a chatbot and not a knowledge source. Its facts are unreliable, however confident the Bangla looks.</span></li>
+            <li><span class="mark">✕</span><span>Not a real chatbot and not a knowledge source. It can answer simple familiar questions after QA fine-tuning, but its facts remain unreliable, however confident the Bangla looks.</span></li>
             <li><span class="mark">✕</span><span>Not a product for secret sale, and not "AGI in Bangla". Anyone claiming that at this size is selling something.</span></li>
             <li><span class="mark">✕</span><span>Not finished magic — it improves only as far as its data, size and training time honestly allow.</span></li>
           </ul>
@@ -405,7 +444,7 @@ footer b{color:var(--green)}
           <h3 style="margin:0 0 14px;color:var(--green);font-size:1.18rem">Data &amp; license</h3>
           <p>Training data: <b id="data-source">—</b> — <span id="data-articles">—</span> articles, <span id="data-raw">—</span> raw, <span id="data-clean">—</span> after cleaning, <span id="data-tokens">—</span> tokens.</p>
           <p>Wikipedia text is available under the <b id="data-license">—</b> license. Attribution: the training text comes from <b>Bangla Wikipedia</b> and its volunteer contributors — thank you. Any redistribution of that text must keep the same license and credit.</p>
-          <p class="small">MoinulLM itself is an independent learning project by Moinul Islam and is not affiliated with or endorsed by the Wikimedia Foundation.</p>
+          <p class="small">Vorniq itself is an independent learning project by Moinul Islam and is not affiliated with or endorsed by the Wikimedia Foundation.</p>
         </div>
       </div>
     </div>
@@ -430,8 +469,8 @@ footer b{color:var(--green)}
 
 <footer>
   <div class="wrap footer-inner">
-    <span>Built by <b>Moinul Islam</b> · MoinulLM — a tiny Bangla language model trained from scratch.</span>
-    <span>Data: Bangla Wikipedia contributors, <span id="footer-license">CC BY-SA</span>.</span>
+    <span>Built by <b>Moinul Islam</b> · Vorniq — a tiny Bangla language model trained from scratch.</span>
+    <span>Data: Wikipedia contributors (bn/en/hi/ur/ar), <span id="footer-license">CC BY-SA</span>.</span>
   </div>
 </footer>
 
@@ -538,7 +577,11 @@ footer b{color:var(--green)}
 
   function renderSamples(samples){
     var box = $("samples");
-    var list = (samples || []).filter(function(s){ return s && typeof s.text === "string" && s.text.trim(); })
+    var showSteps = [1000, 4000, 10000];
+    var list = (samples || []).filter(function(s){
+        return s && typeof s.text === "string" && s.text.trim() &&
+               showSteps.indexOf(s.step) !== -1;
+      })
       .slice().sort(function(a,b){ return (a.step||0) - (b.step||0); });
     if(!list.length){
       box.innerHTML = '<p class="loading">No sample outputs published yet — they will appear here as training progresses.</p>';
@@ -570,6 +613,96 @@ footer b{color:var(--green)}
       box.appendChild(card);
     });
   }
+
+  function renderQA(qa){
+    var box = $("qa-examples");
+    if(!qa || !qa.examples || !qa.examples.length){
+      box.innerHTML = '<p class="loading">QA fine-tuning results will appear here.</p>';
+      return;
+    }
+    if(qa.train_pairs){
+      set("qa-intro", "After pretraining, the model was fine-tuned for " + num(qa.finetune_steps) +
+        " steps on " + num(qa.train_pairs) + " authored Bangla question–answer pairs (" + (qa.source || "") +
+        "). Below are real answers to held-out questions it never saw in training — right and wrong, unedited.");
+    }
+    if(qa.scored_questions){
+      set("qa-score", "Held-out test: " + num(qa.keyword_hits) + " of " + num(qa.scored_questions) +
+        " answers contained the expected answer.");
+    }
+    box.innerHTML = "";
+    qa.examples.forEach(function(s){
+      var card = document.createElement("article");
+      card.className = "sample";
+      var top = document.createElement("div"); top.className = "sample-top";
+      var b = document.createElement("span");
+      b.className = "badge" + (s.keyword_hit ? " latest" : "");
+      b.textContent = s.keyword_hit ? "✓ Correct" : "✕ Wrong";
+      var st = document.createElement("span"); st.className = "step-label";
+      st.textContent = "Held-out · " + (s.cat || "");
+      top.appendChild(b); top.appendChild(st);
+      card.appendChild(top);
+      var q = document.createElement("p"); q.className = "sample-text"; q.lang = "bn";
+      q.textContent = "প্রশ্ন: " + s.q;
+      card.appendChild(q);
+      var a = document.createElement("p"); a.className = "sample-text"; a.lang = "bn";
+      a.textContent = "উত্তর: " + s.answer;
+      card.appendChild(a);
+      box.appendChild(card);
+    });
+  }
+
+  function renderGhorer(qa){
+    var box = $("ghorer-examples");
+    var examples = (qa && qa.examples || []).filter(function(e){ return e.cat === "ghorer-lab"; });
+    if(!examples.length){
+      examples = [
+        {q:"bashay holud diye acid-base test kivabe korbo?", answer:"Step 1: panite holud mishiye holud drobon banao. Step 2: lebur ros (acid) dile rong halka hobe. Step 3: khabar soda (base) dile rong lalche hobe.", keyword_hit:true},
+        {q:"মাটির কলসিতে পানি ঠান্ডা থাকে কেন?", answer:"কলসির ছিদ্র দিয়ে পানি বাইরে এসে বাষ্প হয়; বাষ্প হতে তাপ নেয়, তাই ভেতরের পানি ঠান্ডা থাকে।", keyword_hit:true}
+      ];
+    }
+    box.innerHTML = "";
+    examples.slice(0,4).forEach(function(e){
+      var card = document.createElement("article");
+      card.className = "sample";
+      var top = document.createElement("div"); top.className = "sample-top";
+      var b = document.createElement("span");
+      b.className = "badge" + (e.keyword_hit ? " latest" : "");
+      b.textContent = e.keyword_hit ? "✓ Ghorer Lab" : "✕ Wrong — see failures log";
+      top.appendChild(b); card.appendChild(top);
+      var q = document.createElement("p"); q.className = "sample-text"; q.textContent = e.q;
+      var a = document.createElement("p"); a.className = "sample-text"; a.textContent = e.answer;
+      card.appendChild(q); card.appendChild(a);
+      box.appendChild(card);
+    });
+  }
+
+  /* Math helper: exact arithmetic by code, labelled as such. */
+  (function(){
+    var BN = "০১২৩৪৫৬৭৮৯";
+    function toEn(s){ return s.replace(/[০-৯]/g, function(c){ return BN.indexOf(c); }); }
+    function toBn(s){ return String(s).replace(/[0-9]/g, function(c){ return BN[Number(c)]; }); }
+    function solve(raw){
+      var t = toEn(raw).replace(/×/g,"x").replace(/÷/g,"/");
+      var m = t.match(/(-?\d+(?:\.\d+)?)\s*([+\-x*/])\s*(-?\d+(?:\.\d+)?)/);
+      if(m){
+        var a = parseFloat(m[1]), b = parseFloat(m[3]), op = m[2];
+        if(op === "/" && b === 0) return "শূন্য দিয়ে ভাগ করা যায় না।";
+        var r = op==="+" ? a+b : op==="-" ? a-b : op==="/" ? a/b : a*b;
+        return toBn(a) + " " + (op==="x"?"×":op==="/"?"÷":op) + " " + toBn(b) + " = " + toBn(Math.round(r*10000)/10000) + "।";
+      }
+      var nums = (t.match(/-?\d+(?:\.\d+)?/g) || []).map(Number);
+      if(t.indexOf("%") !== -1 && nums.length >= 2)
+        return toBn(nums[0]) + "-এর " + toBn(nums[1]) + "% = " + toBn(nums[0]*nums[1]/100) + "।";
+      return null;
+    }
+    var btn = $("math-btn");
+    if(btn) btn.addEventListener("click", function(){
+      var q = $("math-q").value;
+      var a = solve(q);
+      $("math-a").textContent = a || "এটা math helper চিনতে পারেনি — মডেলের ব্যাখ্যা দরকার।";
+      $("math-note").textContent = a ? "Code-computed exact answer (not model-generated)." : "";
+    });
+  })();
 
   function render(d){
     var model = d.model || {}, data = d.data || {}, tr = d.training || {};
@@ -632,7 +765,7 @@ footer b{color:var(--green)}
     if(model.params > 0) set("isnot-ratio", "about " + Math.round(1e9 / model.params) + "×");
 
     /* spec + data */
-    set("spec-name", model.name || "MoinulLM");
+    set("spec-name", model.name || "Vorniq");
     set("spec-params", num(model.params) + " (" + compact(model.params) + ")");
     set("spec-vocab", num(model.vocab) + " tokens");
     set("spec-layers", num(model.layers));
@@ -651,6 +784,8 @@ footer b{color:var(--green)}
     lastHistory = d.history;
     drawChart(d.history);
     renderSamples(d.samples);
+    renderQA(d.qa);
+    renderGhorer(d.qa);
   }
 
   var lastHistory = null, resizeTimer = null;

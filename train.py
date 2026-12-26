@@ -91,6 +91,10 @@ def main():
     ap.add_argument("--steps", type=int, default=800, help="total target steps (including resumed)")
     ap.add_argument("--batch", type=int, default=16)
     ap.add_argument("--lr", type=float, default=2e-3)
+    ap.add_argument("--resume-lr", type=float, default=5e-4,
+                    help="peak LR when resuming (gentle cosine decay to 10%%); "
+                         "the first 800-step run ended at lr=2e-4, so resuming "
+                         "at the fresh-run schedule would jump LR ~8.6x")
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--sample-every", type=int, default=200)
     ap.add_argument("--save-every", type=int, default=100)
@@ -133,22 +137,30 @@ def main():
 
     gen = torch.Generator().manual_seed(42 + state["step"])
     warmup = 50
+    resume_from = state["step"] if args.resume else 0
     elapsed_base = state["elapsed"]
     run_start = time.time()
     tokens_this_run = 0
     recent = []
+    best_val = state["val_loss"] if state["val_loss"] is not None else float("inf")
+    best_step = state["step"]
 
     def lr_at(step):
+        if resume_from:
+            # Gentle restart: cosine from --resume-lr down to 10% of it over
+            # the remaining steps. No warmup, no big LR jump.
+            prog = min(1.0, (step - resume_from) / max(1, args.steps - resume_from))
+            return args.resume_lr * (0.1 + 0.9 * 0.5 * (1 + math.cos(math.pi * prog)))
         if step < warmup:
             return args.lr * (step + 1) / warmup
         prog = min(1.0, (step - warmup) / max(1, args.steps - warmup))
         return args.lr * (0.1 + 0.9 * 0.5 * (1 + math.cos(math.pi * prog)))
 
-    def save():
+    def save(path=None):
         torch.save({"model": model.state_dict(), "optimizer": opt.state_dict(),
                     **{k: state[k] for k in ("step", "loss_start", "loss_now",
                        "val_loss", "tokens_trained", "elapsed", "history", "samples")}},
-                   ckpt_path)
+                   path or ckpt_path)
 
     model.train()
     while state["step"] < args.steps:
@@ -184,7 +196,12 @@ def main():
         if state["step"] % args.sample_every == 0 or state["step"] == args.steps:
             state["samples"].extend(make_samples(model, tok, state["step"]))
             state["val_loss"] = round(val_loss(model, val_data, ctx), 4)
-            print(f"  samples+val at {state['step']}: val_loss={state['val_loss']}", flush=True)
+            print(f"  samples+val at {state['step']}: val_loss={state['val_loss']} "
+                  f"lr={lr_at(state['step']):.2e}", flush=True)
+            if state["val_loss"] < best_val:
+                best_val, best_step = state["val_loss"], state["step"]
+                save(os.path.join(ROOT, "checkpoints", "best.pt"))
+                print(f"  new best val {best_val} at step {best_step} -> best.pt", flush=True)
             write_status(status_path, state, "training")
         if state["step"] % args.save_every == 0 or state["step"] == args.steps:
             save()
@@ -193,7 +210,8 @@ def main():
     save()
     write_status(status_path, state, "paused")
     print(f"DONE step={state['step']} loss {state['loss_start']} -> {state['loss_now']} "
-          f"val={state['val_loss']} tok/s={state['tokens_per_sec']:.0f} params={params:,}", flush=True)
+          f"val={state['val_loss']} best_val={best_val}@{best_step} "
+          f"tok/s={state['tokens_per_sec']:.0f} params={params:,}", flush=True)
 
 
 if __name__ == "__main__":
