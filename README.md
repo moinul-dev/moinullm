@@ -14,7 +14,7 @@ A tiny Bangla language model trained **from scratch** by Moinul Islam — with h
 - **Bangla pretraining: 10,000 steps** on free Kaggle Tesla T4 GPU ($0 cost), 40,960,000 tokens trained.
 - **Loss: 9.478 → 1.070** (validation loss 1.980 (best 1.801 at step 4,000)). Full curve and per-step samples are in `site/status.json` and on the demo site.
 - **Multilingual stage:** English Wikipedia slice (CC BY-SA 4.0) mixed with Bangla replay, 400 steps. Per-language validation loss: bn 2.729 → 2.698, en 8.076 → 5.548 (CPU English stage).
-- **QA fine-tuning:** 1,675 authored question–answer pairs (Bangla + English + Banglish (Hindi/Urdu/Arabic dropped in pivot), incl. representative simple Class 1–11 Math/English/Science — not the full syllabus, numeric answers may be wrong), 1,850 steps. Held-out QA test (84 scored questions never seen in training, greedy decoding): **6/84** answers contained the expected answer (bn 5/54, en 0/10, banglish 1/20). Error loop: 4/84 → 5/84 → 6/84 across two correction rounds, then plateau. QA fine-tune base was the CPU checkpoint; GPU checkpoint is secured for re-basing. Failures published in eval/failures.md.
+- **QA fine-tuning:** 1,675 authored question–answer pairs (Bangla + English + Banglish (Hindi/Urdu/Arabic dropped in pivot), incl. representative simple Class 1–11 Math/English/Science — not the full syllabus, numeric answers may be wrong), 1,850 steps. Held-out QA test (84 scored questions never seen in training, greedy decoding): **23/84** with the chosen v2 checkpoint (combined best across five test sets: expand/user 16/20, phrasing 12/22, world 4/12, fresh-v2 13/30; combined 68/168 vs 51/168 for the previous live checkpoint; held-out 84 alone peaked at 24/84 in another round). v2 added 5,529 authored pairs (Banglish/mixed/typo/fragment 2,011, world GK en/bn 1,600, arithmetic drill 1,918), merged train 8,300, alternating v2/augment-replay rounds. See eval/rounds.md. Failures published in eval/failures.md. Still a tiny 13.6M proof model — answers are often wrong, especially arithmetic (use the code math helper) and unseen facts.
 - Exact parameter count: **13,579,392**.
 - Full details: [MODEL_CARD.md](MODEL_CARD.md) · [PITCH.md](PITCH.md)
 
@@ -41,7 +41,7 @@ python generate.py --qa "বাংলাদেশের রাজধানী �
 
 Checkpoints (`checkpoints/*.pt`, ~160 MB with optimizer state) and raw data are not committed to git; run `prepare_data.py` + `train.py` to reproduce. The demo website lives in `site/` and reads `site/status.json`.
 
-Demo: https://moinullm.pages.dev · Portfolio: https://moinul-studio.pages.dev
+Demo: https://vorniq.moinulstudio.xyz · Portfolio: https://moinulstudio.xyz
 
 Built by Moinul Islam.
 ## Versioning & roadmap
