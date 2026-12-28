@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf7ea">
 <title>Vorniq — Chat with a tiny Bangla AI</title>
 <meta name="description" content="Chat with Vorniq, a tiny 13.6M Bangla language model running entirely in your browser. Real generated answers — sometimes wrong, always honest.">
 <link rel="canonical" href="https://vorniq.moinulstudio.xyz/demo">
@@ -178,6 +179,12 @@ html[data-theme=light] .recent .t,html[data-theme=light] .side-info .row span:la
 html[data-theme=light] #topbar,html[data-theme=light] .topbar{background:#f3ecd8!important;color:#22301f!important;border-bottom:1px solid #c9d2bd}
 html[data-theme=light] #topbar *,html[data-theme=light] .topbar *{color:#22301f!important}
 html[data-theme=light] .theme-toggle{background:#fffdf4;color:#1e4634;border-color:#1e4634}
+/* audit: contrast + tap targets */
+html[data-theme=light]{--faint:#55634f}
+html[data-theme=light] .card .k.en{color:#6d4fc2}
+.side-foot a{display:inline-block;padding:6px 2px}
+#ask-btn{color:#04202b}
+html[data-theme=dark] #ask-btn{background:#7fc79b;color:#04202b}
 </style>
 <script>(function(){try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
 </head>
@@ -244,7 +251,7 @@ html[data-theme=light] .theme-toggle{background:#fffdf4;color:#1e4634;border-col
   <div id="composer-wrap">
     <div class="composer-col">
       <form id="ask-form">
-        <textarea id="q" rows="1" placeholder="Message Vorniq…" autocomplete="off"></textarea>
+        <textarea id="q" aria-label="Message Vorniq" rows="1" placeholder="Message Vorniq…" autocomplete="off"></textarea>
         <button id="ask-btn" type="submit" aria-label="Send">↑</button>
       </form>
       <p id="status"></p>
