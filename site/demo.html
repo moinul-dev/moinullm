@@ -167,7 +167,19 @@
     /* mobile-view fix 2026-12-28: drawer never covers whole chat */
     #sidebar{width:min(280px,85vw);flex:0 0 auto}
   }
+
+.theme-toggle{position:fixed;right:16px;bottom:176px;z-index:90;background:#1B2438;color:#F59E0B;border:2px dashed #F59E0B;
+border-radius:3px;font:700 13px ui-monospace,monospace;padding:9px 13px;cursor:pointer}
+html[data-theme=light]{--bg:#fbf7ea;--side:#f3ecd8;--panel:#fffdf4;--panel2:#f0e8d2;--line:#c9d2bd;
+--text:#22301f;--muted:#5c6b58;--faint:#6d7a66;--cyan:#256b4a;--emerald:#1e7a4a;--amber:#b35c09;--danger:#b3402a}
+html[data-theme=light] body{background:#fbf7ea;color:#22301f}
+html[data-theme=light] .side-info{background:#fffdf4}
+html[data-theme=light] .recent .t,html[data-theme=light] .side-info .row span:last-child{color:#33443a}
+html[data-theme=light] #topbar,html[data-theme=light] .topbar{background:#f3ecd8!important;color:#22301f!important;border-bottom:1px solid #c9d2bd}
+html[data-theme=light] #topbar *,html[data-theme=light] .topbar *{color:#22301f!important}
+html[data-theme=light] .theme-toggle{background:#fffdf4;color:#1e4634;border-color:#1e4634}
 </style>
+<script>(function(){try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
 </head>
 <body>
 
@@ -555,5 +567,7 @@ document.getElementById("overlay").addEventListener("click", () =>
 
 renderRecents();
 </script>
+<button type="button" class="theme-toggle" aria-label="Switch colour theme" title="Light / dark">◐ <span>Dark</span></button>
+<script>(function(){var b=document.querySelector('.theme-toggle');function s(){var d=document.documentElement.dataset.theme==='dark';b.querySelector('span').textContent=d?'Light':'Dark';b.setAttribute('aria-pressed',d?'true':'false');}s();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('theme',d);}catch(e){}s();});})();</script>
 </body>
 </html>

@@ -5,23 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vorniq — A Tiny Bangla Language Model Trained From Scratch</title>
 <meta name="description" content="Vorniq is a tiny Bangla-first study model trained from scratch on Wikipedia — honest live numbers, loss curve and real sample outputs. By Moinul Islam.">
-<link rel="canonical" href="https://moinullm.pages.dev/">
+<link rel="canonical" href="https://vorniq.moinulstudio.xyz/">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0f3d2e">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vorniq">
 <meta property="og:title" content="Vorniq — A Tiny Bangla Language Model Trained From Scratch">
 <meta property="og:description" content="A tiny Bangla language model, trained from scratch — with honest numbers. Live loss curve, real outputs, no inflated claims.">
-<meta property="og:url" content="https://moinullm.pages.dev/">
-<meta property="og:image" content="https://moinullm.pages.dev/og-image.png">
+<meta property="og:url" content="https://vorniq.moinulstudio.xyz/">
+<meta property="og:image" content="https://vorniq.moinulstudio.xyz/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vorniq — a tiny Bangla language model trained from scratch">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vorniq — A Tiny Bangla Language Model Trained From Scratch">
 <meta name="twitter:description" content="A tiny Bangla language model, trained from scratch — with honest numbers.">
-<meta name="twitter:image" content="https://moinullm.pages.dev/og-image.png">
+<meta name="twitter:image" content="https://vorniq.moinulstudio.xyz/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@400;600;700&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -29,9 +30,9 @@
   "name": "Vorniq",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "Web",
-  "url": "https://moinullm.pages.dev/",
+  "url": "https://vorniq.moinulstudio.xyz/",
   "description": "A tiny Bangla-first study model (Bangla + English, Banglish-friendly) trained from scratch on Wikipedia, with honest live training numbers and real sample outputs.",
-  "author": { "@type": "Person", "name": "Moinul Islam", "url": "https://moinul-studio.pages.dev" },
+  "author": { "@type": "Person", "name": "Moinul Islam", "url": "https://moinulstudio.xyz" },
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
 </script>
@@ -48,10 +49,7 @@
 html{scroll-behavior:smooth}
 html,body{margin:0;padding:0}
 body{
-  background:
-    radial-gradient(900px 480px at 85% -80px, rgba(245,158,11,.16), transparent 60%),
-    radial-gradient(800px 520px at -10% 240px, rgba(22,101,52,.10), transparent 60%),
-    var(--paper);
+  background:var(--paper);
   color:var(--ink);
   font-family:ui-sans-system,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans Bengali","Noto Sans",sans-serif;
   line-height:1.6; -webkit-font-smoothing:antialiased;
@@ -72,11 +70,11 @@ header{position:sticky;top:0;z-index:20;background:rgba(253,246,231,.92);backdro
 .brand small{display:block;font-size:.72rem;color:var(--muted);line-height:1.15;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
 .nav a.link{font-weight:650;font-size:.95rem;text-decoration:none;color:var(--ink);padding:8px 4px}
 .nav a.link:hover{color:var(--amber)}
-.pill{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fdf6e7;border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:700;white-space:nowrap}
-.pill .dot{width:9px;height:9px;border-radius:50%;background:var(--amber-2);flex:none}
-.pill[data-status="training"] .dot{animation:pulse 1.6s ease-in-out infinite}
+.status-stamp{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fdf6e7;border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:700;white-space:nowrap}
+.status-stamp .dot{width:9px;height:9px;border-radius:50%;background:var(--amber-2);flex:none}
+.status-stamp[data-status="training"] .dot{animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
-@media (prefers-reduced-motion:reduce){.pill .dot{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.status-stamp .dot{animation:none}html{scroll-behavior:auto}}
 
 /* hero */
 .hero{padding:64px 0 34px}
@@ -112,7 +110,7 @@ h1 .accent{color:var(--amber);font-style:italic}
 .progress-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
 .progress-top b{color:var(--green)}
 .bar{height:14px;background:var(--green-soft);border-radius:999px;overflow:hidden;margin-top:11px;border:1px solid #cfe0cb}
-.bar > div{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,var(--green-2),var(--amber-2));transition:width .8s ease}
+.bar > div{height:100%;width:0%;border-radius:999px;background:var(--green-2);transition:width .8s ease}
 .progress-meta{display:flex;gap:8px 26px;flex-wrap:wrap;margin-top:12px;font-size:.9rem;color:var(--muted)}
 .progress-meta b{color:var(--ink)}
 
@@ -148,8 +146,8 @@ h2{font-family:Georgia,"Times New Roman","Noto Sans Bengali",serif;font-size:cla
 @media (max-width:760px){.samples{grid-template-columns:minmax(0,1fr)}}
 .sample{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;min-width:0;display:flex;flex-direction:column}
 .sample-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:13px}
-.badge{font-size:.74rem;font-weight:850;letter-spacing:.07em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:var(--green-soft);color:var(--green)}
-.badge.latest{background:var(--amber-soft);color:#8a5205}
+.spec-tag{font-size:.74rem;font-weight:850;letter-spacing:.07em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.spec-tag.latest{background:var(--amber-soft);color:#8a5205}
 .sample .step-label{color:var(--muted);font-size:.88rem;font-weight:650}
 .prompt{font-size:.88rem;color:var(--muted);margin-bottom:8px}
 .prompt code{font-family:inherit;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:2px 9px;color:var(--green);font-weight:700;overflow-wrap:anywhere}
@@ -182,7 +180,7 @@ table.spec td{font-weight:750;color:var(--green)}
 .license .small{font-size:.9rem;color:var(--muted)}
 
 /* links / footer */
-.links-card{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(120deg,var(--green),#175c40);color:#fdf6e7;border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+.links-card{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:var(--green);color:#fdf6e7;border-radius:22px;padding:30px;box-shadow:var(--shadow)}
 .links-card h2{color:#fdf6e7;margin:0 0 6px}
 .links-card p{margin:0;color:#cfe3d2;max-width:34rem}
 .links-card .cta{margin:0 0 0 auto}
@@ -196,7 +194,76 @@ footer{padding:44px 0 40px;color:var(--muted);font-size:.93rem}
 .footer-inner{border-top:1px solid var(--line);padding-top:22px;display:flex;gap:10px 26px;flex-wrap:wrap;justify-content:space-between}
 footer b{color:var(--green)}
 .loading{color:var(--muted);font-style:italic}
+
+/* ===== Batch C redesign: Lab notebook / research log (HumanForge: Field Notes) =====
+   Graph paper, ruled margins, taped specimens, mono measurements, hand notes. Design only;
+   honest tiny-model claims and demo link unchanged. */
+:root{--paper:#fbf7ea;--paper-2:#fffdf4;--card:#fffdf4;--ink:#22301f;--muted:#5c6b58;--line:#c9d2bd;
+--green:#1e4634;--green-2:#256b4a;--green-soft:#e6efdc;--amber:#b35c09;--amber-2:#d97706;--amber-soft:#f7e8c8;
+--radius:4px;--shadow:3px 4px 0 rgba(34,48,31,.14)}
+body{background-color:var(--paper);color:var(--ink);
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath d='M28 0H0v28' fill='none' stroke='%23256b4a' stroke-opacity='.14'/%3E%3C/svg%3E");font-family:"Hind Siliguri",system-ui,sans-serif}
+header{background:rgba(251,247,234,.96);border-bottom:2px solid var(--green);backdrop-filter:none}
+.brand b{font-family:"IBM Plex Mono",monospace}
+.brand small{font-family:Caveat,cursive;font-size:1rem;text-transform:none;letter-spacing:0;color:var(--amber)}
+.status-stamp{display:inline-flex;align-items:center;gap:8px;background:var(--paper-2);color:var(--green);
+border:2px dashed var(--green);border-radius:3px;padding:6px 11px;font:700 .82rem "IBM Plex Mono",monospace;
+transform:rotate(-1deg);white-space:nowrap}
+.status-stamp .dot{width:9px;height:9px;border-radius:50%;background:var(--amber-2);flex:none}
+.hero{border-left:3px solid #e5a3a3;padding-left:26px;margin-left:calc((100% - min(1120px,100% - 40px))/2)}
+.eyebrow{background:none;border:0;border-bottom:2px solid var(--amber);border-radius:0;color:var(--amber);
+font:700 .8rem "IBM Plex Mono",monospace;padding:4px 0}
+h1,h2{font-family:Georgia,"Hind Siliguri",serif;color:var(--green)}
+h1 .accent{color:var(--amber)}
+.sec-kicker{font-family:Caveat,cursive;font-size:1.35rem;text-transform:none;letter-spacing:0;color:var(--amber)}
+.btn{border-radius:3px;border:2px solid var(--green);box-shadow:3px 3px 0 rgba(34,48,31,.35);font-family:"IBM Plex Mono",monospace;font-size:.92rem}
+.btn:hover{transform:translate(-1px,-1px)}
+.stat,.progress-card,.card,.step-card,.sample{background:var(--card);border:1.5px solid var(--line);
+border-radius:4px;box-shadow:var(--shadow)}
+.stat{border-top:5px solid var(--green)} .stat:nth-child(2){border-top-color:var(--amber-2);transform:rotate(.5deg)}
+.stat:nth-child(3){border-top-color:#7a9b6d} .stat:nth-child(4){border-top-color:#b3402a;transform:rotate(-.5deg)}
+.stat .label,.progress-top{font-family:"IBM Plex Mono",monospace}
+.stat .value{font-family:"IBM Plex Mono",monospace;color:var(--green)}
+.bar{border-radius:3px;background:var(--green-soft)} .bar>div{border-radius:0;background:var(--green-2)}
+.step-num{border-radius:3px;font-family:"IBM Plex Mono",monospace;transform:rotate(-3deg)}
+.step-card:nth-child(even){transform:translateY(8px)}
+.spec-tag{font:700 .72rem "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;
+padding:4px 9px;border:1.5px dashed var(--green);border-radius:3px;background:var(--green-soft);color:var(--green)}
+.spec-tag.latest{background:var(--amber-soft);border-color:var(--amber);color:#7a4203}
+.sample{position:relative} .sample::before{content:"";position:absolute;top:-11px;left:34px;width:92px;height:22px;
+background:rgba(247,232,200,.85);border:1px solid rgba(179,92,9,.35);transform:rotate(-2deg)}
+.prompt code{font-family:"IBM Plex Mono",monospace;border-radius:3px}
+.honest-note{background:var(--green);border-radius:4px;box-shadow:var(--shadow)}
+.checklist .mark{border-radius:3px;width:auto;min-width:34px;padding:2px 6px;font:700 .68rem 'IBM Plex Mono',monospace}
+table.spec th,table.spec td{border-bottom:1px dashed var(--line);font-family:"IBM Plex Mono",monospace;font-size:.92rem}
+.links-card{background:var(--green);border-radius:4px;box-shadow:var(--shadow)}
+footer{font-family:"IBM Plex Mono",monospace;font-size:.85rem}
+@media(max-width:640px){.hero{padding-left:16px}.status-stamp{display:none}}
+
+.theme-toggle{position:fixed;right:16px;bottom:16px;z-index:90;background:#fffdf4;color:#1e4634;border:2px dashed #1e4634;
+border-radius:3px;font:700 13px "IBM Plex Mono",monospace;padding:10px 14px;cursor:pointer;transform:rotate(-1deg);
+box-shadow:3px 3px 0 rgba(34,48,31,.3)}
+html[data-theme=dark]{--paper:#12241b;--paper-2:#1a2f24;--card:#1a2f24;--ink:#e8f0dc;--muted:#b3c4a8;--line:#33503f;
+--green:#a8d8b9;--green-2:#7fc79b;--green-soft:#22402f;--amber:#f0b35e;--amber-2:#f59e0b;--amber-soft:#3d2f14;
+--shadow:3px 4px 0 rgba(0,0,0,.5)}
+html[data-theme=dark] body{background-color:#12241b;color:#e8f0dc}
+html[data-theme=dark] header{background:rgba(18,36,27,.97);border-bottom-color:#7fc79b}
+html[data-theme=dark] .brand,html[data-theme=dark] .nav a.link{color:#e8f0dc}
+html[data-theme=dark] .status-stamp{background:#1a2f24;color:#a8d8b9;border-color:#7fc79b}
+html[data-theme=dark] h1,html[data-theme=dark] h2{color:#a8d8b9}
+html[data-theme=dark] .lede,html[data-theme=dark] .sub,html[data-theme=dark] .hero-sub{color:#cfdcbf}
+html[data-theme=dark] .btn{border-color:#7fc79b;color:#a8d8b9;box-shadow:3px 3px 0 rgba(0,0,0,.5)}
+html[data-theme=dark] .btn.primary{background:#256b4a;color:#eafff1}
+html[data-theme=dark] .stat,html[data-theme=dark] .progress-card,html[data-theme=dark] .card,
+html[data-theme=dark] .step-card,html[data-theme=dark] .sample{background:#1a2f24;border-color:#33503f;color:#e8f0dc}
+html[data-theme=dark] .stat .value{color:#a8d8b9}
+html[data-theme=dark] .honest-note,html[data-theme=dark] .links-card{background:#0d1f16;color:#e8f0dc}
+html[data-theme=dark] .links-card h2{color:#eafff1}
+html[data-theme=dark] .sample::before{background:rgba(61,47,20,.9);border-color:rgba(240,179,94,.4)}
+html[data-theme=dark] table.spec td{color:#a8d8b9}
+html[data-theme=dark] .theme-toggle{background:#1a2f24;color:#f0b35e;border-color:#f0b35e;box-shadow:3px 3px 0 rgba(0,0,0,.5)}
 </style>
+<script>(function(){try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
 </head>
 <body>
 
@@ -209,7 +276,7 @@ footer b{color:var(--green)}
     <a class="link" href="/#how">How it learns</a>
     <a class="link" href="/#outputs">Real outputs</a>
     <a class="link" href="/#honesty">Honest numbers</a>
-    <span class="pill" id="status-pill" data-status=""><span class="dot" aria-hidden="true"></span><span id="status-text">Loading status…</span></span>
+    <span class="status-stamp" id="status-pill" data-status=""><span class="dot" aria-hidden="true"></span><span id="status-text">Loading status…</span></span>
   </div>
 </header>
 
@@ -218,7 +285,7 @@ footer b{color:var(--green)}
   <div class="wrap hero">
     <span class="eyebrow">Trained from scratch · No shortcuts</span>
     <h1>Vorniq — ask in Banglish, <span class="accent">learn in Bangla.</span></h1>
-    <p class="hero-sub">Built by Md. Moinul Islam — formerly MoinulLM. The Bangla-first study model: ask in Banglish, get answers in your language — with Bhuler Lab (find my mistake) and Ghorer Lab (home experiments). Built for Bangladesh's curriculum, usable worldwide. A tiny 13.6M-parameter model for Class 1–11 Math, English and Science help — designed to run on cheap phones without internet (offline app not shipped yet).</p>
+    <p class="hero-sub">Built by Md. Moinul Islam. The Bangla-first study model: ask in Banglish, get answers in your language — with Bhuler Lab (find my mistake) and Ghorer Lab (home experiments). Built for Bangladesh's curriculum, usable worldwide. A tiny 13.6M-parameter model for Class 1–11 Math, English and Science help — designed to run on cheap phones without internet (offline app not shipped yet).</p>
     <p class="lede">A small transformer that learns Bangla one token at a time, trained from random weights on Bangla Wikipedia. <b>Every number on this page comes live from the training run itself</b> — nothing is rounded up for marketing.</p>
     <p class="sub">Watch the loss go down, read the raw sample outputs, and judge for yourself how far a tiny model trained for free can get.</p>
 
@@ -229,7 +296,7 @@ footer b{color:var(--green)}
     </div>
 
     <div class="placeholder-note" id="placeholder-note" role="note">
-      ⚠ Sample placeholder data — the values below are examples. Real training numbers will replace them automatically when the training run publishes its status file.
+      Sample placeholder data — the values below are examples. Real training numbers will replace them automatically when the training run publishes its status file.
     </div>
     <div class="load-error" id="load-error" role="alert">
       Could not load <code>status.json</code>, so live numbers are unavailable right now. Please try refreshing in a moment.
@@ -277,8 +344,8 @@ footer b{color:var(--green)}
 
   <!-- HOW IT LEARNS -->
   <section id="how">
-    <div class="wrap">
-      <div class="sec-head">
+    <div class="wrap nb-1">
+      <div class="sec-head sh-1">
         <div class="sec-kicker">The pipeline</div>
         <h2>How it learns</h2>
         <p>Five plain steps. No pretrained weights, no borrowed model — the same basic recipe the big labs use, shrunk down to a size one person can train for free.</p>
@@ -320,8 +387,8 @@ footer b{color:var(--green)}
 
   <!-- LOSS CURVE -->
   <section id="loss">
-    <div class="wrap">
-      <div class="sec-head">
+    <div class="wrap nb-2">
+      <div class="sec-head sh-2">
         <div class="sec-kicker">Proof of learning</div>
         <h2>The loss curve</h2>
         <p>Loss measures how surprised the model is by the next token. A falling curve means it is genuinely learning Bangla patterns — this chart is drawn directly from the training log.</p>
@@ -339,8 +406,8 @@ footer b{color:var(--green)}
 
   <!-- REAL OUTPUTS -->
   <section id="outputs">
-    <div class="wrap">
-      <div class="sec-head">
+    <div class="wrap nb-3">
+      <div class="sec-head sh-3">
         <div class="sec-kicker">No cherry-picking</div>
         <h2>Real outputs</h2>
         <p>Raw continuations from the model itself, labelled by training step — early attempts next to the latest ones, exactly as generated.</p>
@@ -354,8 +421,8 @@ footer b{color:var(--green)}
 
   <!-- QA FINE-TUNING -->
   <section id="qa">
-    <div class="wrap">
-      <div class="sec-head">
+    <div class="wrap nb-4">
+      <div class="sec-head sh-4">
         <div class="sec-kicker">Question answering</div>
         <h2>Can it answer questions?</h2>
         <p id="qa-intro">After pretraining, the model was fine-tuned on authored Bangla question–answer pairs in the format <code>প্রশ্ন: … উত্তর: …</code>. Below are real answers to held-out questions it never saw in training — right and wrong, unedited.</p>
@@ -369,8 +436,8 @@ footer b{color:var(--green)}
 
   <!-- GHORER LAB -->
   <section id="ghorer-lab">
-    <div class="wrap">
-      <div class="sec-head">
+    <div class="wrap nb-5">
+      <div class="sec-head sh-5">
         <div class="sec-kicker">The differentiator</div>
         <h2>Ghorer Lab — science with household items</h2>
         <p>No lab, no internet, no expensive kit: everyday Bangladeshi household items explain Class 6–11 science, step by step. Ask in Banglish or Bangla; the model mirrors your language, and switches when you instruct it ("banglai bolo" / "answer in English"). Plus Bhuler Lab: show your wrong working and it points to the exact wrong step.</p>
@@ -391,29 +458,29 @@ footer b{color:var(--green)}
 
   <!-- WHAT THIS IS / IS NOT -->
   <section id="honesty">
-    <div class="wrap">
-      <div class="sec-head">
+    <div class="wrap nb-6">
+      <div class="sec-head sh-6">
         <div class="sec-kicker">Honest numbers</div>
         <h2>What this is — and what it is not</h2>
         <p>Small models are easy to oversell. Here is the plain truth, in both directions.</p>
       </div>
       <div class="two">
         <div class="card is">
-          <h3>✓ What this is</h3>
+          <h3>What this is</h3>
           <ul class="checklist">
-            <li><span class="mark">✓</span><span>A real transformer with <b id="is-params">—</b> parameters, trained from random weights — not a wrapper around someone else's API.</span></li>
-            <li><span class="mark">✓</span><span>Trained on a CPU, for free. No GPU cluster, no cloud bill, no secret funding.</span></li>
-            <li><span class="mark">✓</span><span>A learning project and a proof: that one person can build the full pipeline — data, tokenizer, training, samples — end to end.</span></li>
-            <li><span class="mark">✓</span><span>Open about its data, its size and its mistakes. The loss curve and raw samples above are the receipts.</span></li>
+            <li><span class="mark mk-1">IS</span><span>A real transformer with <b id="is-params">—</b> parameters, trained from random weights — not a wrapper around someone else's API.</span></li>
+            <li><span class="mark mk-0">IS</span><span>Trained on a CPU, for free. No GPU cluster, no cloud bill, no secret funding.</span></li>
+            <li><span class="mark mk-1">IS</span><span>A learning project and a proof: that one person can build the full pipeline — data, tokenizer, training, samples — end to end.</span></li>
+            <li><span class="mark mk-0">IS</span><span>Open about its data, its size and its mistakes. The loss curve and raw samples above are the receipts.</span></li>
           </ul>
         </div>
         <div class="card isnot">
-          <h3>✕ What this is not</h3>
+          <h3>What this is not</h3>
           <ul class="checklist">
-            <li><span class="mark">✕</span><span>Not a rival to billion-parameter models — at <b id="isnot-params">—</b> parameters it is roughly <b id="isnot-ratio">—</b> smaller than even a modest one-billion-parameter model.</span></li>
-            <li><span class="mark">✕</span><span>Not a real chatbot and not a knowledge source. It can answer simple familiar questions after QA fine-tuning, but its facts remain unreliable, however confident the Bangla looks.</span></li>
-            <li><span class="mark">✕</span><span>Not a product for secret sale, and not "AGI in Bangla". Anyone claiming that at this size is selling something.</span></li>
-            <li><span class="mark">✕</span><span>Not finished magic — it improves only as far as its data, size and training time honestly allow.</span></li>
+            <li><span class="mark mk-1">NOT</span><span>Not a rival to billion-parameter models — at <b id="isnot-params">—</b> parameters it is roughly <b id="isnot-ratio">—</b> smaller than even a modest one-billion-parameter model.</span></li>
+            <li><span class="mark mk-0">NOT</span><span>Not a real chatbot and not a knowledge source. It can answer simple familiar questions after QA fine-tuning, but its facts remain unreliable, however confident the Bangla looks.</span></li>
+            <li><span class="mark mk-1">NOT</span><span>Not a product for secret sale, and not "AGI in Bangla". Anyone claiming that at this size is selling something.</span></li>
+            <li><span class="mark mk-0">NOT</span><span>Not finished magic — it improves only as far as its data, size and training time honestly allow.</span></li>
           </ul>
         </div>
       </div>
@@ -422,8 +489,8 @@ footer b{color:var(--green)}
 
   <!-- SPEC + DATA -->
   <section id="spec">
-    <div class="wrap">
-      <div class="sec-head">
+    <div class="wrap nb-7">
+      <div class="sec-head sh-7">
         <div class="sec-kicker">Under the hood</div>
         <h2>Model &amp; data</h2>
         <p>The full specification, straight from the same status file that drives every number above.</p>
@@ -453,15 +520,15 @@ footer b{color:var(--green)}
 
   <!-- LINKS -->
   <section id="links" style="padding-bottom:20px">
-    <div class="wrap">
+    <div class="wrap nb-8">
       <div class="links-card">
         <div>
           <h2>See the code, follow the builder</h2>
           <p>The training code lives on GitHub, and more of Moinul's websites, apps and tools live on his portfolio.</p>
         </div>
         <div class="cta">
-          <a class="btn primary" href="https://github.com/moinul-dev/moinullm" rel="noopener">GitHub — moinullm</a>
-          <a class="btn ghost" href="https://moinul-studio.pages.dev" rel="noopener">Moinul Studio portfolio</a>
+          <a class="btn primary" href="https://github.com/moinul-dev/moinullm" rel="noopener">GitHub — Vorniq</a>
+          <a class="btn ghost" href="https://moinulstudio.xyz" rel="noopener">Moinul Studio portfolio</a>
         </div>
       </div>
     </div>
@@ -473,7 +540,7 @@ footer b{color:var(--green)}
     <span>Built by <b>Moinul Islam</b> · Vorniq — a tiny Bangla language model trained from scratch.</span>
     <span>Data: Wikipedia contributors (bn/en/hi/ur/ar), <span id="footer-license">CC BY-SA</span>.</span>
   </div>
-</footer>
+<p><a href="/demo">Try the Vorniq demo</a> · <a href="/">Vorniq home</a> · <a href="/sitemap.xml">Sitemap</a></p></footer>
 
 <script>
 (function(){
@@ -806,5 +873,7 @@ footer b{color:var(--green)}
     });
 })();
 </script>
+<button type="button" class="theme-toggle" aria-label="Switch colour theme" title="Light / dark">◐ <span>Dark</span></button>
+<script>(function(){var b=document.querySelector('.theme-toggle');function s(){var d=document.documentElement.dataset.theme==='dark';b.querySelector('span').textContent=d?'Light':'Dark';b.setAttribute('aria-pressed',d?'true':'false');}s();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('theme',d);}catch(e){}s();});})();</script>
 </body>
 </html>
