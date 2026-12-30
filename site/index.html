@@ -270,6 +270,7 @@ html[data-theme=light] .eyebrow,html[data-theme=light] header small{color:#96500
 html[data-theme=dark] .eyebrow{color:#f0b35e}
 html[data-theme=dark] .mark{color:#f0b35e;background:#3a2c14}
 footer a{display:inline-block;padding:6px 2px}
+.contact-btns{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 0}.contact-btns a{text-decoration:none}@media(prefers-reduced-motion:reduce){.contact-btns a{animation:none;transition:none}}
 </style>
 <script>(function(){try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
 </head>
@@ -549,7 +550,8 @@ footer a{display:inline-block;padding:6px 2px}
     <span>Data: Wikipedia contributors (bn/en/hi/ur/ar), <span id="footer-license">CC BY-SA</span>.</span>
   </div>
 <p>Free proof demo — no account, no ads or trackers from us; the demo runs on your device and chats stay in your browser (Google Fonts loads from Google). Questions: <a href="https://moinulstudio.xyz" target="_blank" rel="noopener">Moinul Studio</a>.</p>
-<p><a href="/demo">Try the Vorniq demo</a> · <a href="/">Vorniq home</a> · <a href="/sitemap.xml">Sitemap</a></p></footer>
+<p><a href="/demo">Try the Vorniq demo</a> · <a href="/">Vorniq home</a> · <a href="/sitemap.xml">Sitemap</a></p><div class="wrap"><p class="contact-btns"><a class="btn primary" href="https://wa.me/8801618043931?text=Hi%20Moinul%21%20I%20saw%20Vorniq%20and%20I%20have%20a%20question%20about%20it." target="_blank" rel="noopener">WhatsApp</a><!--email_off--><a class="btn ghost" href="mailto:hello@moinulstudio.xyz?subject=Question%20about%20Vorniq&body=Hi%20Moinul%2C%0A%0AI%20saw%20Vorniq%20and%20I%20have%20a%20question%3A%0A%0A">Email</a><!--/email_off--></p></div>
+</footer>
 
 <script>
 (function(){
