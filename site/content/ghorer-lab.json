@@ -192,9 +192,9 @@
     "topic": "bicycle",
     "classBand": "6-8",
     "question_bn": "সাইকেলের গিয়ার বদলালে প্যাডেল হালকা বা ভারী লাগে কেন?",
-    "answer_bn": "ছোট গিয়ারে প্যাডেল ঘোরানো সহজ, কিন্তু চাকা ধীরে ঘোরে। বড় গিয়ারে প্যাডেল ভারী লাগে, কিন্তু একবার ঘোরালে চাকা বেশি ঘোরে ও গতি বাড়ে। এটা বল ও গতির মধ্যে বেছে নেওয়া।",
+    "answer_bn": "সামনে প্যাডেলের গিয়ার (চেইনরিং) ছোট বা পেছনের চাকার গিয়ার (স্প্রকেট) বড় হলে প্যাডেল হালকা লাগে, কিন্তু একবার প্যাডেল ঘোরালে চাকা কম ঘোরে — উঁচুতে ওঠার জন্য ভালো। উল্টোটা হলে (সামনে বড়, পেছনে ছোট) প্যাডেল ভারী লাগে, কিন্তু চাকা বেশি ঘোরে ও গতি বাড়ে। এটা বল ও গতির মধ্যে বেছে নেওয়া।",
     "question_banglish": "Cycle-er gear bodlale pedal halka ba bhari lage keno?",
-    "answer_banglish": "Chhoto gear-e pedal ghorano shohoj, kintu chaka dhire ghore. Boro gear-e pedal bhari lage, kintu ekbar ghorale chaka beshi ghore o goti bare. Eta bol o gotir moddhe bechhe neowa.",
+    "answer_banglish": "Shamne pedaler gear (chainring) chhoto ba pechhoner chakar gear (sprocket) boro hole pedal halka lage, kintu chaka kom ghore. Ultota hole pedal bhari lage, kintu chaka beshi ghore o goti bare. Eta bol o gotir moddhe bechhe neowa.",
     "concept": "Gear ratio / গিয়ার অনুপাত",
     "experiment_bn": "থামানো সাইকেলের পেছনের চাকা বড়দের ধরে তুলতে বলো, গিয়ার বদলে প্যাডেল আস্তে ঘুরিয়ে চাকার ঘূর্ণন গুনো।",
     "keywords": [

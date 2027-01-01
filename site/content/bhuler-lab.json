@@ -904,7 +904,7 @@
     "problem_banglish": "4x + 3x - 2 sorol koro.",
     "correctSteps": [
       "4x + 3x = 7x",
-      "7x - 2 = 7x - 2"
+      "= 7x - 2"
     ],
     "mistakes": [
       {
@@ -1170,16 +1170,16 @@
     "correctSteps": [
       "50 + 60 = 110",
       "180 - 110 = 70",
-      "= 70 degrees"
+      "= 70°"
     ],
     "mistakes": [
       {
-        "wrongStep": "90 - 110 = -20 degrees",
+        "wrongStep": "90 - 110 = -20°",
         "why_bn": "ত্রিভুজের তিন কোণের যোগফল 180°, 90° নয়।",
         "hint_bn": "180 থেকে বিয়োগ করো।"
       }
     ],
-    "finalAnswer": "70 degrees",
+    "finalAnswer": "70°",
     "keywords": [
       "ত্রিভুজ",
       "কোণ",
@@ -1302,16 +1302,16 @@
     "problem_banglish": "110 degree koner shompurok kon koto?",
     "correctSteps": [
       "180 - 110 = 70",
-      "= 70 degrees"
+      "= 70°"
     ],
     "mistakes": [
       {
-        "wrongStep": "90 - 110 = -20 degrees",
+        "wrongStep": "90 - 110 = -20°",
         "why_bn": "সম্পূরক কোণের যোগফল 180°, পূরক কোণের 90°।",
         "hint_bn": "180 থেকে বিয়োগ করো।"
       }
     ],
-    "finalAnswer": "70 degrees",
+    "finalAnswer": "70°",
     "keywords": [
       "সম্পূরক",
       "কোণ",
@@ -1668,16 +1668,16 @@
     "problem_banglish": "-4, 0, -9, 2 er moddhe shobcheye chhoto shongkhya konti?",
     "correctSteps": [
       "-9 < -4 < 0 < 2",
-      "smallest = -9"
+      "সবচেয়ে ছোট = -9"
     ],
     "mistakes": [
       {
-        "wrongStep": "smallest = 2",
+        "wrongStep": "সবচেয়ে ছোট = 2",
         "why_bn": "2 সবচেয়ে বড়, ছোট নয়।",
         "hint_bn": "সংখ্যারেখায় সবচেয়ে বামেরটি খোঁজো।"
       },
       {
-        "wrongStep": "smallest = -4",
+        "wrongStep": "সবচেয়ে ছোট = -4",
         "why_bn": "-9, -4-এর চেয়েও বামে, তাই আরও ছোট।",
         "hint_bn": "-9 আর -4 তুলনা করো।"
       }

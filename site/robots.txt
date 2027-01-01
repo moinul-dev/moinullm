@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://moinullm.pages.dev/sitemap.xml
+Sitemap: https://vorniq.moinulstudio.xyz/sitemap.xml

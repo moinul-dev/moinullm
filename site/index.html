@@ -9,27 +9,39 @@
 <link rel="icon" href="favicon.svg">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#06231f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vorniq">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="bn_BD">
 <meta property="og:title" content="Vorniq — Offline Bangla Tutor for Class 6–10">
 <meta property="og:description" content="Mistake Lab + Home Lab (Ghorer Lab). No internet, cheap phones, verified answers — never invented.">
-<meta property="og:image" content="https://vorniq.moinulstudio.xyz/og-image-v2.png">
+<meta property="og:image" content="https://vorniq.moinulstudio.xyz/og-image-v3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vorniq — offline Bangla tutor for Class 6-10. Mistake Lab and Home Lab (Ghorer Lab), works offline on cheap phones.">
 <meta property="og:url" content="https://vorniq.moinulstudio.xyz/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Vorniq","url":"https://vorniq.moinulstudio.xyz/","applicationCategory":"EducationApplication","operatingSystem":"Web","inLanguage":"bn","author":{"@type":"Person","name":"Md. Moinul Islam"},"description":"Offline Bangla tutor for Class 6-10 Math and Science: Bhuler Lab finds the first wrong step, Ghorer Lab teaches science through everyday Bangladesh life."}</script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vorniq — Offline Bangla Tutor for Class 6–10">
+<meta name="twitter:description" content="Mistake Lab + Home Lab (Ghorer Lab). No internet, cheap phones, verified answers — never invented.">
+<meta name="twitter:image" content="https://vorniq.moinulstudio.xyz/og-image-v3.jpg">
+<meta name="twitter:image:alt" content="Vorniq — offline Bangla tutor for Class 6-10. Mistake Lab and Home Lab (Ghorer Lab), works offline on cheap phones.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["WebApplication","EducationalApplication"],"name":"Vorniq","url":"https://vorniq.moinulstudio.xyz/","image":"https://vorniq.moinulstudio.xyz/og-image-v3.jpg","applicationCategory":"EducationApplication","operatingSystem":"Web","browserRequirements":"Requires JavaScript","inLanguage":["en","bn"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Md. Moinul Islam"},"description":"Offline Bangla tutor for Class 6-10 Math and Science: Mistake Lab (Bhuler Lab) finds the first wrong step, Home Lab (Ghorer Lab) teaches science through everyday Bangladesh life. Verified answers only, works offline on cheap phones."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4faf7;--surface:#fff;--surface2:#e9f5ef;--text:#0b2620;--muted:#4c6a61;--border:#cfe5da;--accent:#0e9f7a;--accent2:#0b7ea8;--shadow:0 12px 34px rgba(6,60,45,.12)}
-html[data-theme="dark"]{--bg:#06231f;--surface:#0a2f29;--surface2:#0e3a32;--text:#e8f6f0;--muted:#9fc4b6;--border:#175044;--accent:#2dd4a7;--accent2:#38bdf8;--shadow:0 12px 34px rgba(0,0,0,.4)}
+:root{--bg:#f4faf7;--surface:#fff;--surface2:#e9f5ef;--text:#0b2620;--muted:#4c6a61;--border:#cfe5da;--accent:#0e9f7a;--accent2:#0b7ea8;--grad1:#046c50;--grad2:#075e80;--shadow:0 12px 34px rgba(6,60,45,.12)}
+html[data-theme="dark"]{--bg:#06231f;--surface:#0a2f29;--surface2:#0e3a32;--text:#e8f6f0;--muted:#9fc4b6;--border:#175044;--accent:#2dd4a7;--accent2:#38bdf8;--grad1:#2dd4a7;--grad2:#38bdf8;--shadow:0 12px 34px rgba(0,0,0,.4)}
 *{box-sizing:border-box}
 html{overflow-x:clip}
-body{margin:0;font-family:"Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+body{margin:0;font-family:"Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:clip;max-width:100%}
 body.anim-off *,body.anim-off *::before,body.anim-off *::after{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){body:not(.anim-on) *,body:not(.anim-on) *::before,body:not(.anim-on) *::after{animation:none!important;transition:none!important}}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-20px)}}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 .wrap{max-width:1080px;margin:0 auto;padding:0 16px 70px;position:relative}
-.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;pointer-events:none;animation:drift 9s ease-in-out infinite}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;pointer-events:none;animation:drift 9s ease-in-out infinite;max-width:90vw}
 .blob.a{width:340px;height:340px;background:var(--accent);top:-80px;right:-60px}
 .blob.b{width:260px;height:260px;background:var(--accent2);top:420px;left:-90px;animation-delay:-4s}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
@@ -39,12 +51,12 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .nav .sp{flex:1}
 .btn{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 16px;font:inherit;font-size:.95rem;cursor:pointer;transition:transform .18s;text-decoration:none;display:inline-block}
 .btn:hover{transform:translateY(-2px)}
-.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;font-weight:700;padding:13px 26px;font-size:1.05rem}
+.btn.primary{background:linear-gradient(135deg,var(--grad1),var(--grad2));color:#fff;border:none;font-weight:700;padding:13px 26px;font-size:1.05rem}
 html[data-theme="dark"] .btn.primary{color:#04231c}
 .hero{padding:64px 0 30px;text-align:center;animation:rise .7s ease both;position:relative}
 .hero .logo-big{width:92px;height:92px;animation:floaty 3.4s ease-in-out infinite}
 .hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.22;margin:.35em 0}
-.grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.grad{background:linear-gradient(90deg,var(--grad1),var(--grad2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{color:var(--muted);max-width:700px;margin:0 auto 22px;font-size:1.12rem}
 .badges{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:18px 0}
 .badge{background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:5px 14px;font-size:.92rem}
@@ -68,9 +80,9 @@ footer{border-top:1px solid var(--border);margin-top:60px;padding-top:24px;color
 .contact{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
 .lang-toggle{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--border);border-radius:999px;background:var(--surface)}
 .lang-toggle button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:.88rem;font-weight:700;min-height:40px;padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
-.lang-toggle button.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff}
+.lang-toggle button.active{background:linear-gradient(135deg,var(--grad1),var(--grad2));color:#fff}
 html[data-theme="dark"] .lang-toggle button.active{color:#04231c}
-@media (max-width:640px){#animBtn{display:none}.nav{gap:6px;flex-wrap:nowrap;padding:10px}.btn{padding:8px 10px;font-size:.9rem}.lang-toggle button{padding:7px 8px}#themeBtn .lbl{display:none}.logo{font-size:0;gap:0}}
+@media (max-width:640px){.nav{gap:6px;flex-wrap:wrap;padding:10px}.btn{padding:8px 10px;font-size:.9rem}.lang-toggle button{padding:7px 8px}#themeBtn .lbl{display:none}.logo{font-size:1.1rem}}
 @media (max-width:480px){.hero{padding:40px 0 16px}.card{padding:18px}th,td{padding:9px 10px;font-size:.94rem}}
 </style>
 </head>
@@ -103,13 +115,13 @@ html[data-theme="dark"] .lang-toggle button.active{color:#04231c}
 <div class="grid">
 <div class="card"><div class="ico">🔍</div><h3 data-i18n="lab1H">Mistake Lab — Bhuler Lab</h3>
 <p class="muted" data-i18n="lab1P">Type the steps of your own maths problem. Vorniq shows which step first went wrong, why, and a hint for your next try. Not copying the answer — fixing it yourself.</p>
-<a class="btn" href="/demo" data-i18n="lab1Btn">Open Mistake Lab</a></div>
+<a class="btn" href="/demo#mistake" data-i18n="lab1Btn">Open Mistake Lab</a></div>
 <div class="card"><div class="ico">🏠</div><h3 data-i18n="lab2H">Home Lab — Ghorer Lab</h3>
 <p class="muted" data-i18n="lab2P">Why does an iron boat float? Why does the fan slow down during load-shedding? Everyday questions, explained in simple Bangla, with safe experiments to try at home.</p>
-<a class="btn" href="/demo" data-i18n="lab2Btn">Open Home Lab</a></div>
+<a class="btn" href="/demo#home" data-i18n="lab2Btn">Open Home Lab</a></div>
 <div class="card"><div class="ico">💬</div><h3 data-i18n="lab3H">Ask — honest answers</h3>
 <p class="muted" data-i18n="lab3P">Math by rules, concepts from a verified bank. If it is not in the bank, Vorniq says so honestly — it will not invent a wrong answer.</p>
-<a class="btn" href="/demo" data-i18n="lab3Btn">Ask a question</a></div>
+<a class="btn" href="/demo#ask" data-i18n="lab3Btn">Ask a question</a></div>
 </div>
 </section>
 
@@ -139,7 +151,7 @@ html[data-theme="dark"] .lang-toggle button.active{color:#04231c}
 <div class="card">
 <ul>
 <li data-i18n-html="honest1">Vorniq is currently limited to <strong>specific topics</strong> in Class 6–10 Math and Science. It does not have answers to everything.</li>
-<li data-i18n-html="honest2">Its tiny built-in model (13.58M parameters, built from scratch) scores <strong>70/168</strong> on held-out questions — a proof-of-concept only. That is why tutor answers are not made by the model; they come from a verified bank and rule-based math. The model is open in <a href="/demo">Model Lab</a> as an experiment.</li>
+<li data-i18n-html="honest2">Its tiny built-in model (13.58M parameters, built from scratch) scores <strong>70/168</strong> on held-out questions — a proof-of-concept only. That is why tutor answers are not made by the model; they come from a verified bank and rule-based math. The model is open in <a href="/model-lab">Model Lab</a> as an experiment.</li>
 <li data-i18n="honest3">We do not invent user or outcome numbers. Testing with real students is in progress.</li>
 </ul>
 </div>
@@ -152,7 +164,7 @@ html[data-theme="dark"] .lang-toggle button.active{color:#04231c}
 </section>
 
 <footer>
-<p data-i18n-html="footBuilt"><strong>Vorniq</strong> — Built by Md. Moinul Islam, Noakhali, Bangladesh · formerly MoinulLM (বর্ণ + IQ)</p>
+<p data-i18n-html="footBuilt"><strong>Vorniq</strong> — Built by Md. Moinul Islam, Noakhali, Bangladesh · formerly MoinulLM</p>
 <div class="contact">
 <a class="btn" href="https://wa.me/8801618043931?text=Hi%20Moinul%21%20I%20saw%20Vorniq%20and%20I%20have%20a%20question%20about%20it.">💬 WhatsApp</a>
 <a class="btn" href="mailto:hello@moinulstudio.xyz?subject=Question%20about%20Vorniq">✉️ hello@moinulstudio.xyz</a>
@@ -166,6 +178,8 @@ html[data-theme="dark"] .lang-toggle button.active{color:#04231c}
 /* Language: English default, বাংলা toggle, shared key with the app shell. */
 var STRINGS = {
   en: {
+    title: "Vorniq — Offline Bangla Tutor | Mistake Lab, Home Lab (Ghorer Lab)",
+    animOn: "Animations: On", animOff: "Animations: Off",
     navTutor: "Open Tutor",
     heroH1: "ChatGPT knows everything.<br><span class=\"grad\">Vorniq finds your mistake.</span>",
     heroP: "An <strong>offline Bangla tutor</strong> for Class 6–10 Math and Science. It checks your steps and finds the first wrong one, gives a hint first — the full answer later. Home Lab teaches science through rickshaws, boats and monsoon rain. <strong>No internet, on cheap phones.</strong>",
@@ -193,15 +207,17 @@ var STRINGS = {
     r4h: "Who for", r4a: "Everyone", r4b: "Bangladesh Class 6–10 students on cheap phones",
     honestH: "Honest accounting — what we do not claim",
     honest1: "Vorniq is currently limited to <strong>specific topics</strong> in Class 6–10 Math and Science. It does not have answers to everything.",
-    honest2: "Its tiny built-in model (13.58M parameters, built from scratch) scores <strong>70/168</strong> on held-out questions — a proof-of-concept only. That is why tutor answers are not made by the model; they come from a verified bank and rule-based math. The model is open in <a href=\"/demo\">Model Lab</a> as an experiment.",
+    honest2: "Its tiny built-in model (13.58M parameters, built from scratch) scores <strong>70/168</strong> on held-out questions — a proof-of-concept only. That is why tutor answers are not made by the model; they come from a verified bank and rule-based math. The model is open in <a href=\"/model-lab\">Model Lab</a> as an experiment.",
     honest3: "We do not invent user or outcome numbers. Testing with real students is in progress.",
     ctaH: "Start learning without internet",
     ctaP: "Open it once, and even when your data runs out, Vorniq stays on your phone.",
     ctaBtn: "▶ Open Vorniq Tutor",
-    footBuilt: "<strong>Vorniq</strong> — Built by Md. Moinul Islam, Noakhali, Bangladesh · formerly MoinulLM (বর্ণ + IQ)",
+    footBuilt: "<strong>Vorniq</strong> — Built by Md. Moinul Islam, Noakhali, Bangladesh · formerly MoinulLM",
     footTeacher: "Teacher or parent? Letting your students try Vorniq and sharing feedback would be our biggest help."
   },
   bn: {
+    title: "Vorniq — অফলাইন বাংলা শিক্ষক | ভুলের ল্যাব, ঘরের ল্যাব",
+    animOn: "Animation: চালু", animOff: "Animation: বন্ধ",
     navTutor: "Tutor খোলো",
     heroH1: "ChatGPT সব জানে।<br><span class=\"grad\">Vorniq তোমার ভুলটা ধরে।</span>",
     heroP: "ক্লাস ৬–১০-এর গণিত ও বিজ্ঞানের <strong>অফলাইন বাংলা শিক্ষক</strong>। অঙ্কের ধাপ মিলিয়ে প্রথম ভুল ধাপটা ধরিয়ে দেয়, আগে hint দেয় — পুরো উত্তর পরে। ঘরের ল্যাব শেখায় রিকশা, নৌকা আর বর্ষা দিয়ে বিজ্ঞান। <strong>Internet ছাড়া, সস্তা ফোনে।</strong>",
@@ -229,7 +245,7 @@ var STRINGS = {
     r4h: "কার জন্য", r4a: "সবার জন্য", r4b: "বাংলাদেশের ক্লাস ৬–১০, সস্তা ফোনের ছাত্র",
     honestH: "সৎ হিসাব — আমরা যা দাবি করি না",
     honest1: "Vorniq এখন ক্লাস ৬–১০-এর গণিত ও বিজ্ঞানের <strong>নির্দিষ্ট বিষয়ে</strong> সীমাবদ্ধ। সব প্রশ্নের উত্তর এর কাছে নেই।",
-    honest2: "এর ভেতরের ছোট model-টা (13.58M parameter, শূন্য থেকে বানানো) held-out পরীক্ষায় <strong>70/168</strong> — proof-of-concept মাত্র। তাই tutor-এর উত্তর model বানায় না; আসে যাচাই করা তালিকা আর নিয়ম-ভিত্তিক গণিত থেকে। Model-টা <a href=\"/demo\">Model Lab</a>-এ পরীক্ষামূলক হিসেবে খোলা আছে।",
+    honest2: "এর ভেতরের ছোট model-টা (13.58M parameter, শূন্য থেকে বানানো) held-out পরীক্ষায় <strong>70/168</strong> — proof-of-concept মাত্র। তাই tutor-এর উত্তর model বানায় না; আসে যাচাই করা তালিকা আর নিয়ম-ভিত্তিক গণিত থেকে। Model-টা <a href=\"/model-lab\">Model Lab</a>-এ পরীক্ষামূলক হিসেবে খোলা আছে।",
     honest3: "ব্যবহারকারী বা ফলাফলের কোনো সংখ্যা আমরা বানিয়ে বলি না। আসল ছাত্র দিয়ে পরীক্ষা চলছে।",
     ctaH: "Internet ছাড়াই পড়া শুরু করো",
     ctaP: "একবার খোলো, তারপর data শেষ হলেও Vorniq তোমার ফোনেই থাকবে।",
@@ -243,6 +259,8 @@ try { if (localStorage.getItem("vorniq-lang") === "bn") lang = "bn"; } catch (e)
 function applyLang(next) {
   if (next === "en" || next === "bn") lang = next;
   document.documentElement.lang = lang;
+  document.title = STRINGS[lang].title;
+  if (window.__vorniqAnimLabel) window.__vorniqAnimLabel();
   try { localStorage.setItem("vorniq-lang", lang); } catch (e) {}
   var en = document.getElementById("langEn"), bn = document.getElementById("langBn");
   en.classList.toggle("active", lang === "en");
@@ -264,9 +282,11 @@ applyLang(lang);
 var theme=localStorage.getItem("vorniq-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
 function applyTheme(){document.documentElement.dataset.theme=theme;document.getElementById("themeBtn").innerHTML=theme==="dark"?"☀️ <span class=\"lbl\">Light</span>":"🌙 <span class=\"lbl\">Dark</span>";localStorage.setItem("vorniq-theme",theme)}
 document.getElementById("themeBtn").onclick=function(){theme=theme==="dark"?"light":"dark";applyTheme()};applyTheme();
-var anim=localStorage.getItem("vorniq-anim")!=="off";
-function applyAnim(){document.body.classList.toggle("anim-on",anim);document.body.classList.toggle("anim-off",!anim);document.getElementById("animBtn").textContent="Animations: "+(anim?"On":"Off");localStorage.setItem("vorniq-anim",anim?"on":"off")}
-document.getElementById("animBtn").onclick=function(){anim=!anim;applyAnim()};applyAnim();
+var animPref=null;try{animPref=localStorage.getItem("vorniq-anim")}catch(e){}
+var anim=animPref?animPref!=="off":!matchMedia("(prefers-reduced-motion: reduce)").matches;
+function applyAnim(){document.body.classList.toggle("anim-on",anim);document.body.classList.toggle("anim-off",!anim);document.getElementById("animBtn").textContent=anim?STRINGS[lang].animOn:STRINGS[lang].animOff}
+window.__vorniqAnimLabel=applyAnim;
+document.getElementById("animBtn").onclick=function(){anim=!anim;try{localStorage.setItem("vorniq-anim",anim?"on":"off")}catch(e){}applyAnim()};applyAnim();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
 })();
 </script>

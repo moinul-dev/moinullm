@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#07332b">
 <meta property="og:title" content="Vorniq Tutor — Offline Bangla Tutor for Class 6–10">
 <meta property="og:description" content="Mistake Lab + Home Lab (Ghorer Lab). Verified answers, works offline on cheap phones.">
-<meta property="og:image" content="https://vorniq.moinulstudio.xyz/og-image-v2.png">
+<meta property="og:image" content="https://vorniq.moinulstudio.xyz/og-image-v3.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -20,9 +20,9 @@
 </head>
 <body data-default-mode="bhuler">
 <div id="app">
-<div id="overlay"></div>
+<div id="overlay" aria-hidden="true"></div>
 
-<aside id="sidebar" aria-label="Vorniq navigation">
+<aside id="sidebar" aria-label="Vorniq navigation" data-i18n-aria="navAria">
   <div class="brand">
     <img src="logo.svg" alt="Vorniq logo">
     <div>
@@ -45,12 +45,14 @@
   <div id="recents"></div>
 
   <div class="side-info">
-    <div class="row"><span>Model</span><span>13.58M parameter</span></div>
-    <div class="row"><span>Held-out score</span><span>70/168</span></div>
-    <div class="row"><span data-i18n="infoStatus">Status</span><span>proof-of-concept</span></div>
+    <div class="row"><span data-i18n="infoModel">Model</span><span data-i18n="infoModelVal">13.58M parameters</span></div>
+    <div class="row"><span data-i18n="infoHeldOut">Held-out score</span><span>70/168</span></div>
+    <div class="row"><span data-i18n="infoStatus">Status</span><span data-i18n="infoProof">proof-of-concept</span></div>
     <div class="row"><span data-i18n="infoRuns">Runs</span><span data-i18n="infoRunsVal">offline · on cheap phones</span></div>
     <p style="margin:9px 0 0" data-i18n-html="infoNote">Tutor answers come from a <b>verified bank</b> and rule-based math — the model never invents answers. No user or revenue claims.</p>
   </div>
+
+  <button class="side-anim" id="animBtnSide" type="button" aria-pressed="true">Animations: On</button>
 
   <div class="side-foot">
     <span data-i18n="builtBy">Built by</span> <b style="color:#dff5ec">Md. Moinul Islam</b>, Noakhali<br>
@@ -62,13 +64,13 @@
 
 <main id="main">
   <div id="topbar">
-    <button id="menu-btn" type="button" aria-label="Open menu" data-i18n-aria="menuOpen">☰</button>
+    <button id="menu-btn" type="button" aria-label="Open menu" data-i18n-aria="menuOpen" aria-expanded="false" aria-controls="sidebar">☰</button>
     <div id="mode-title"><span id="dot" title="Loading"></span><span id="modeName">Vorniq</span><span class="sub" id="modeSub"></span></div>
     <div class="spacer"></div>
     <div class="lang-toggle" role="group" aria-label="Language / ভাষা"><button type="button" id="langEn" aria-pressed="true">EN</button><button type="button" id="langBn" aria-pressed="false">বাংলা</button></div>
-    <button class="pill-btn" id="animBtn" type="button">Animations: On</button>
+    <button class="pill-btn" id="animBtn" type="button" aria-pressed="true">Animations: On</button>
     <a class="pill-btn" id="homeBtn" href="/" data-i18n="mainSite">Main site</a>
-    <button class="pill-btn" id="themeBtn" type="button" aria-label="Switch light / dark" data-i18n-aria="themeSwitch">🌙 Dark</button>
+    <button class="pill-btn" id="themeBtn" type="button" aria-label="Switch light / dark" data-i18n-aria="themeSwitch" aria-pressed="false">🌙 Dark</button>
   </div>
 
   <div id="scroll">
@@ -81,6 +83,7 @@
           <span class="badge" data-i18n="badgeVerified">✓ Verified answers</span><span class="badge" data-i18n="badgeOffline">✓ Works offline</span>
           <span class="badge" data-i18n="badgeHint">✓ Hint first, solution later</span><span class="badge" id="countBadge">Loading content…</span>
         </div>
+        <button class="btn" id="contentRetry" type="button" data-i18n="contentRetry" hidden>↻ Retry loading content</button>
         <div class="cards" id="suggestions"></div>
       </section>
 
@@ -98,7 +101,7 @@
             <button class="btn" id="hintBtn" type="button" data-i18n="hintBtn">💡 Give me a hint</button>
             <button class="btn" id="solutionBtn" type="button" data-i18n="solutionBtn">Show the full solution</button>
           </div>
-          <div id="quizBox" style="display:none">
+          <div id="quizBox" style="display:none" aria-live="polite">
             <p><strong data-i18n="quizQ">One of these steps is wrong. Which one?</strong></p>
             <div id="quizSteps"></div>
           </div>
@@ -109,14 +112,15 @@
         <div class="card">
           <h2 data-i18n="ghorerTitle">🏠 Home Lab — Ghorer Lab</h2>
           <p class="muted" data-i18n="ghorerIntro">Rickshaws, boats, monsoon rain, load-shedding — science through everyday life. Tap a card for the explanation and a safe experiment to try at home. You can also search in the box below.</p>
-          <input type="search" id="ghorerSearch" placeholder="Search: boat / নৌকা / nouka / fan…" aria-label="Search Home Lab" data-i18n-placeholder="ghorerSearchPh" data-i18n-aria="ghorerSearchAria">
+          <input type="search" id="ghorerSearch" placeholder="Search: boat / nouka / fan…" aria-label="Search Home Lab" data-i18n-placeholder="ghorerSearchPh" data-i18n-aria="ghorerSearchAria">
+          <p class="muted result-count" id="ghorerCount" aria-live="polite"></p>
           <div class="grid" id="ghorerGrid"></div>
           <p class="muted" id="ghorerEmpty" style="display:none" data-i18n="ghorerEmpty">Nothing found for that search. Try another word.</p>
         </div>
       </section>
 
       <section class="panel" id="panel-model">
-        <div class="notice" data-i18n-html="modelNotice">🧪 <strong>Model Lab — experimental:</strong> this is Moinul's own tiny Bangla model built from scratch, <strong>13.58M parameters</strong>, scoring <strong>70/168</strong> on held-out questions — a proof-of-concept only. Its answers are not verified and can be wrong. The first question downloads about <strong>26MB</strong> (Wi-Fi is best), then it runs on your phone. The real tutor is Mistake Lab + Home Lab.</div>
+        <div class="notice" data-i18n-html="modelNotice">🧪 <strong>Model Lab — experimental:</strong> this is Moinul's own tiny Bangla model built from scratch, <strong>13.58M parameters</strong>, scoring <strong>70/168</strong> on held-out questions — a proof-of-concept only. Its answers are not verified and can be wrong. The first question downloads <strong>~30MB first download</strong> (Wi-Fi is best; internet is needed the first time), then it runs on your phone from the browser cache — that cache is not guaranteed, so it may need to download again. The real tutor is Mistake Lab + Home Lab.</div>
       </section>
 
       <div id="chat" aria-live="polite"></div>
@@ -125,12 +129,13 @@
 
   <div id="composer-wrap">
     <div class="composer-col">
+      <div id="suggestionsBar" hidden aria-label="Suggestions"></div>
       <form id="composer">
         <textarea id="q" rows="1" aria-label="Write to Vorniq" data-i18n-aria="composerAria" placeholder="Write to Vorniq…" autocomplete="off"></textarea>
         <button id="send-btn" type="submit" aria-label="Send" data-i18n-aria="sendAria">↑</button>
       </form>
-      <p id="status"></p>
-      <p class="honest" data-i18n-html="honestNote"><b>Honest note:</b> Tutor answers come from a verified bank and rule-based math; outside that bank Vorniq will not invent an answer. Model Lab is experimental (13.58M, 70/168). Sessions stay in this browser only.</p>
+      <p id="status" aria-live="polite"></p>
+      <details class="honest" id="honestNote"><summary data-i18n="honestTitle">Honest note</summary><span data-i18n-html="honestNote">Tutor answers come from a verified bank and rule-based math; outside that bank Vorniq will not invent an answer. Model Lab is experimental (13.58M, 70/168). Sessions stay in this browser only.</span></details>
     </div>
   </div>
 </main>
