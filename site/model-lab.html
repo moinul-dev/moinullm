@@ -6,13 +6,13 @@
 <meta name="theme-color" content="#fbf7ea">
 <title>Vorniq Model Lab — experimental 13.58M Bangla model (unverified)</title>
 <meta name="description" content="Chat with Vorniq, a tiny 13.6M Bangla language model running entirely in your browser. Real generated answers — sometimes wrong, always honest.">
-<link rel="canonical" href="https://vorniq.moinulstudio.xyz/demo">
+<link rel="canonical" href="https://vorniq.moinulstudio.xyz/model-lab">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vorniq">
 <meta property="og:title" content="Vorniq — Chat with a tiny Bangla AI">
 <meta property="og:description" content="Chat with Vorniq, a tiny 13.6M Bangla language model running entirely in your browser. Real generated answers — sometimes wrong, always honest.">
-<meta property="og:url" content="https://vorniq.moinulstudio.xyz/demo">
+<meta property="og:url" content="https://vorniq.moinulstudio.xyz/model-lab">
 <meta property="og:image" content="https://vorniq.moinulstudio.xyz/og-image-v2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
 <meta name="twitter:description" content="A tiny Bangla language model in your browser — real generated answers, sometimes wrong, always honest.">
 <meta name="twitter:image" content="https://vorniq.moinulstudio.xyz/og-image-v2.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Vorniq","url":"https://vorniq.moinulstudio.xyz/demo","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","description":"Chat with Vorniq, a tiny 13.6M Bangla language model running entirely in your browser. A proof demo trained from scratch — sometimes wrong, always honest.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Md. Moinul Islam"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"Vorniq","url":"https://vorniq.moinulstudio.xyz/model-lab","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","description":"Chat with Vorniq, a tiny 13.6M Bangla language model running entirely in your browser. A proof demo trained from scratch — sometimes wrong, always honest.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Md. Moinul Islam"}}
 </script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,7 +38,10 @@
   html,body{height:100%}
   body{margin:0;background:var(--bg);color:var(--text);
     font-family:Inter,"Hind Siliguri",system-ui,-apple-system,sans-serif;
-    display:flex;overflow:hidden}
+    display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+  #lab-banner{flex:0 0 auto;background:#7c2d12;color:#fff;padding:10px 16px;font-size:14px;line-height:1.5;text-align:center}
+  #lab-banner a{color:#fde68a;font-weight:600}
+  #app{flex:1;min-height:0;display:flex;overflow:hidden}
   button{font-family:inherit;cursor:pointer}
   a{color:var(--cyan);text-decoration:none}
   a:hover{text-decoration:underline}
@@ -79,7 +82,7 @@
   .side-foot{font-size:.8rem;color:var(--faint);padding:0 8px;line-height:1.6}
 
   /* Main */
-  #main{flex:1;min-width:0;display:flex;flex-direction:column;height:100dvh}
+  #main{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column}
   #topbar{display:flex;align-items:center;gap:12px;padding:12px 20px;
     border-bottom:1px solid rgba(30,41,59,.65);background:rgba(11,15,25,.85);backdrop-filter:blur(8px)}
   #menu-btn{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);
@@ -188,8 +191,10 @@ html[data-theme=dark] #ask-btn{background:#7fc79b;color:#04202b}
 </style>
 <script>(function(){try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
 </head>
-<body><div style="background:#7c2d12;color:#fff;padding:10px 16px;font-family:sans-serif;font-size:14px;text-align:center">🧪 <strong>Model Lab — পরীক্ষামূলক:</strong> 13.58M parameter ছোট model, held-out 70/168। এর উত্তর যাচাই করা নয়। আসল শিক্ষক: <a href="/demo" style="color:#fde68a">Vorniq Tutor (ভুলের ল্যাব + ঘরের ল্যাব)</a></div>
+<body>
+<div id="lab-banner">🧪 <strong>Model Lab — পরীক্ষামূলক:</strong> 13.58M parameter ছোট model, held-out 70/168। এর উত্তর যাচাই করা নয়। আসল শিক্ষক: <a href="/demo">Vorniq Tutor (ভুলের ল্যাব + ঘরের ল্যাব)</a></div>
 
+<div id="app">
 <div id="overlay"></div>
 
 <aside id="sidebar">
@@ -259,6 +264,7 @@ html[data-theme=dark] #ask-btn{background:#7fc79b;color:#04202b}
     </div>
   </div>
 </main>
+</div><!-- /#app -->
 
 <script src="https://cdn.jsdelivr.net/gh/moinul-dev/moinullm@39b9571745fcba3f8e3f0565c4274200b0f7d8d1/demo/tokenizer.js"></script>
 <script>
