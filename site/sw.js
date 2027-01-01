@@ -1,5 +1,5 @@
 /* Vorniq offline PWA — app shell + verified content cached; model NOT cached here. */
-const CACHE = "vorniq-app-v2";
+const CACHE = "vorniq-app-v3";
 const ASSETS = [
   "/", "/index.html", "/demo", "/demo.html", "/model-lab", "/model-lab.html",
   "/app.css", "/app.js", "/tutor.js",

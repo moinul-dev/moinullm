@@ -44,6 +44,7 @@ ok("unknown step not invented", T.checkSteps(bhuler[0], ["999=888"]).status === 
 // math helper
 ok("pct bn", T.solveMath("200 এর 15%").answer === "30");
 ok("pct en", T.solveMath("15% of 200").answer === "30");
+ok("pct en prefixed", T.solveMath("What is 15% of 200?").steps_bn[0].startsWith("200"));
 ok("equation", T.solveMath("2x+6=20").answer === "x = 7");
 ok("equation x-3=5", T.solveMath("x-3=5").answer === "x = 8");
 ok("arith parens", T.solveMath("(3+5)*2").answer === "16");
@@ -70,7 +71,8 @@ for (const f of ["../site/index.html", "../site/demo.html", "../site/model-lab.h
   ok(`exists ${f}`, existsSync(new URL(f, import.meta.url)));
 const demo = readFileSync(new URL("../site/demo.html", import.meta.url), "utf8");
 ok("demo honest facts", demo.includes("13.58M") && demo.includes("70/168"));
-ok("demo ghorer visible", demo.includes("ঘরের ল্যাব") && demo.includes("Ghorer Lab"));
+const appJs = readFileSync(new URL("../site/app.js", import.meta.url), "utf8");
+ok("demo ghorer visible", demo.includes("Home Lab") && demo.includes("Ghorer Lab") && appJs.includes("ঘরের ল্যাব"));
 const home = readFileSync(new URL("../site/index.html", import.meta.url), "utf8");
 ok("home no class 1-11 claim", !home.includes("১–১১") && !home.includes("1-11") && !home.includes("1–11"));
 ok("home whatsapp+email", home.includes("wa.me/") && home.includes("hello@moinulstudio.xyz"));

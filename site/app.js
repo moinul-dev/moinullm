@@ -17,11 +17,156 @@
   }
   var scrollEl = $("scroll"), chatEl = $("chat"), input = $("q"), sendBtn = $("send-btn");
 
+  /* ---------- language: English default, বাংলা toggle (persisted) ---------- */
+  var STRINGS = {
+    en: {
+      brandTag: "Offline Bangla tutor · Class 6–10", newSession: "New session",
+      learnModes: "Ways to learn",
+      modeBhuler: "Mistake Lab", modeBhulerSub: "Bhuler Lab — finds your first wrong step",
+      modeGhorer: "Home Lab", modeGhorerSub: "Ghorer Lab — science from everyday life",
+      modeAsk: "Ask", modeAskSub: "Verified answers · rule-based math",
+      modeModel: "Model Lab", modeModelSub: "The real tiny model · experimental",
+      recentSessions: "Recent sessions", infoStatus: "Status", infoRuns: "Runs",
+      infoRunsVal: "offline · on cheap phones",
+      infoNote: "Tutor answers come from a <b>verified bank</b> and rule-based math — the model never invents answers. No user or revenue claims.",
+      builtBy: "Built by", homepage: "← Homepage", menuOpen: "Open menu",
+      mainSite: "Main site", themeSwitch: "Switch light / dark",
+      themeLight: "Light", themeDark: "Dark", animOn: "Animations: On", animOff: "Animations: Off",
+      greeting: "Assalamu alaikum! I am <span class=\"grad\">Vorniq</span>",
+      greetingSub: "Do not memorise answers — <strong>learn where the mistake is.</strong> Mistake Lab finds the first wrong step in your maths, Home Lab explains science through everyday life. Every answer comes from a verified bank, and after the first load it works without internet.",
+      badgeVerified: "✓ Verified answers", badgeOffline: "✓ Works offline",
+      badgeHint: "✓ Hint first, solution later",
+      countLoading: "Loading content…", contentFail: "Content did not load — open once with internet",
+      bhulerTitle: "🔍 Mistake Lab — Bhuler Lab",
+      bhulerIntro: "Pick a problem, then type your own steps in the box below — one step per line — and press ↑. Vorniq will show which step first went wrong, and why.",
+      pickProblem: "Pick a problem", solveBtn: "✍️ Solve it and check my steps",
+      quizBtn: "🎯 Find the wrong step (quiz)", hintBtn: "💡 Give me a hint",
+      solutionBtn: "Show the full solution",
+      quizQ: "One of these steps is wrong. Which one?",
+      ghorerTitle: "🏠 Home Lab — Ghorer Lab",
+      ghorerIntro: "Rickshaws, boats, monsoon rain, load-shedding — science through everyday life. Tap a card for the explanation and a safe experiment to try at home. You can also search in the box below.",
+      ghorerSearchPh: "Search: boat / নৌকা / nouka / fan…", ghorerSearchAria: "Search Home Lab",
+      ghorerEmpty: "Nothing found for that search. Try another word.",
+      modelNotice: "🧪 <strong>Model Lab — experimental:</strong> this is Moinul's own tiny Bangla model built from scratch, <strong>13.58M parameters</strong>, scoring <strong>70/168</strong> on held-out questions — a proof-of-concept only. Its answers are not verified and can be wrong. The first question downloads about <strong>26MB</strong> (Wi-Fi is best), then it runs on your phone. The real tutor is Mistake Lab + Home Lab.",
+      composerAria: "Write to Vorniq", sendAria: "Send",
+      honestNote: "<b>Honest note:</b> Tutor answers come from a verified bank and rule-based math; outside that bank Vorniq will not invent an answer. Model Lab is experimental (13.58M, 70/168). Sessions stay in this browser only.",
+      dotLoading: "Loading", dotReady: "Offline-ready — verified content loaded",
+      dotContentFail: "Content did not load", offlineStatus: "● offline — Vorniq still works ✓",
+      noRecents: "No sessions yet. Ask something and it will be saved here, in this browser only.",
+      deleteSession: "Delete session", copy: "📋 Copy", copied: "✓ Copied",
+      topBhulerSub: "finds your first wrong step", topGhorerSub: "science from everyday life",
+      topAskSub: "verified answers · rule-based math", topModelSub: "13.58M · experimental · 70/168",
+      phBhuler: "Type your steps, one per line…",
+      phGhorer: "Search: boat / নৌকা / nouka / fan…",
+      phAsk: "Ask a question…",
+      phModel: "Message the Vorniq model…",
+      topicAll: "All", topicFractions: "Fractions", topicPercentage: "Percentage",
+      topicAlgebra: "Algebra", topicGeometry: "Geometry", topicRatio: "Ratio",
+      topicIntegers: "Integers", topicArithmetic: "Arithmetic",
+      tagBhuler: "🔍 Mistake Lab · Verified", tagHint: "💡 Hint · Mistake Lab",
+      tagSolution: "🔍 Full solution · Verified", tagQuiz: "🎯 Quiz", tagQuizRight: "🎯 Quiz · You found it",
+      tagGhorer: "🏠 Home Lab · Verified", tagGhorerPlain: "🏠 Home Lab",
+      tagAskBank: "💬 Vorniq · Verified bank", tagMath: "🧮 Rule-based math · exact",
+      tagVerified: "✓ From the verified bank", tagHonest: "🤔 Honest answer",
+      tagModel: "🧪 Model Lab · Experimental (13.58M) — answers can be wrong",
+      experiment: "Try at home:", stepWord: "Step",
+      refusal: "That is not in my verified bank yet. I will not invent an answer — not knowing is better than learning something wrong. Check your textbook chapter, or ask your teacher.",
+      divZero: "You cannot divide by zero."
+    },
+    bn: {
+      brandTag: "অফলাইন বাংলা শিক্ষক · ক্লাস ৬–১০", newSession: "নতুন session",
+      learnModes: "শেখার ধরন",
+      modeBhuler: "ভুলের ল্যাব", modeBhulerSub: "অঙ্কের প্রথম ভুল ধাপ ধরিয়ে দেয়",
+      modeGhorer: "ঘরের ল্যাব", modeGhorerSub: "প্রতিদিনের জীবন দিয়ে বিজ্ঞান",
+      modeAsk: "জিজ্ঞেস করো", modeAskSub: "যাচাই করা উত্তর · নিয়মে হিসাব",
+      modeModel: "Model Lab", modeModelSub: "আসল ছোট model · পরীক্ষামূলক",
+      recentSessions: "আগের session", infoStatus: "অবস্থা", infoRuns: "চলে",
+      infoRunsVal: "offline · সস্তা ফোনে",
+      infoNote: "Tutor-এর উত্তর আসে <b>যাচাই করা তালিকা</b> আর নিয়ম-ভিত্তিক গণিত থেকে — model মনগড়া উত্তর বানায় না। কোনো user/revenue-র দাবি নেই।",
+      builtBy: "Built by", homepage: "← Homepage", menuOpen: "Menu খোলো",
+      mainSite: "Main site", themeSwitch: "Light / dark বদলাও",
+      themeLight: "Light", themeDark: "Dark", animOn: "Animations: On", animOff: "Animations: Off",
+      greeting: "আসসালামু আলাইকুম! আমি <span class=\"grad\">Vorniq</span>",
+      greetingSub: "উত্তর মুখস্থ নয় — <strong>ভুলটা কোথায়, সেটাই শেখো।</strong> ভুলের ল্যাব অঙ্কের প্রথম ভুল ধাপ ধরিয়ে দেয়, ঘরের ল্যাব প্রতিদিনের জীবন দিয়ে বিজ্ঞান বোঝায়। সব উত্তর যাচাই করা তালিকা থেকে, একবার খুললেই internet ছাড়া চলবে।",
+      badgeVerified: "✓ যাচাই করা উত্তর", badgeOffline: "✓ Offline চলে",
+      badgeHint: "✓ আগে hint, পরে সমাধান",
+      countLoading: "content লোড হচ্ছে…", contentFail: "content লোড হয়নি — internet দিয়ে একবার খোলো",
+      bhulerTitle: "🔍 ভুলের ল্যাব — Bhuler Lab",
+      bhulerIntro: "একটা অঙ্ক বেছে নাও, তারপর নিচের বাক্সে নিজের ধাপগুলো এক লাইনে একটা করে লিখে ↑ চাপো। Vorniq বলবে কোন ধাপে প্রথম ভুল হলো আর কেন।",
+      pickProblem: "অঙ্ক বেছে নাও", solveBtn: "✍️ নিজে করে ধাপ মেলাও",
+      quizBtn: "🎯 ভুল ধাপ খুঁজো (quiz)", hintBtn: "💡 Hint দাও",
+      solutionBtn: "পুরো সমাধান দেখাও",
+      quizQ: "নিচের ধাপগুলোর একটায় ভুল আছে। কোনটা?",
+      ghorerTitle: "🏠 ঘরের ল্যাব — Ghorer Lab",
+      ghorerIntro: "রিকশা, নৌকা, বর্ষা, load-shedding — প্রতিদিনের জীবন দিয়েই বিজ্ঞান। কার্ডে চাপ দিলে ব্যাখ্যা আর ঘরে করার পরীক্ষা দেখবে। নিচের বাক্সে লিখেও খুঁজতে পারো।",
+      ghorerSearchPh: "খুঁজো: নৌকা / nouka / বৃষ্টি / fan…", ghorerSearchAria: "ঘরের ল্যাব খুঁজো",
+      ghorerEmpty: "এই খোঁজে কিছু পেলাম না। অন্য শব্দে খুঁজে দেখো।",
+      modelNotice: "🧪 <strong>Model Lab — পরীক্ষামূলক:</strong> এটা Moinul-এর নিজের হাতে শূন্য থেকে বানানো <strong>13.58M parameter</strong> ছোট Bangla model, held-out পরীক্ষায় <strong>70/168</strong> — proof-of-concept মাত্র, এর উত্তর যাচাই করা নয়, ভুল হতে পারে। প্রথম প্রশ্নে প্রায় <strong>26MB</strong> download হবে (Wi-Fi ভালো), তারপর ফোনেই চলবে। আসল শিক্ষক হলো ভুলের ল্যাব + ঘরের ল্যাব।",
+      composerAria: "Vorniq-কে লেখো", sendAria: "পাঠাও",
+      honestNote: "<b>সৎ নোট:</b> Tutor-এর উত্তর যাচাই করা তালিকা ও নিয়ম-ভিত্তিক গণিত থেকে আসে; তালিকার বাইরে Vorniq উত্তর বানাবে না। Model Lab পরীক্ষামূলক (13.58M, 70/168)। Session শুধু এই browser-এই থাকে।",
+      dotLoading: "লোড হচ্ছে", dotReady: "Offline-ready — যাচাই করা content লোড হয়েছে",
+      dotContentFail: "Content লোড হয়নি", offlineStatus: "● offline — তবু Vorniq চলছে ✓",
+      noRecents: "এখনো কোনো session নেই। প্রশ্ন করলেই এখানে জমা হবে, এই browser-এই।",
+      deleteSession: "Session মুছো", copy: "📋 Copy", copied: "✓ Copied",
+      topBhulerSub: "প্রথম ভুল ধাপ ধরিয়ে দেয়", topGhorerSub: "প্রতিদিনের জীবন দিয়ে বিজ্ঞান",
+      topAskSub: "যাচাই করা উত্তর · নিয়মে হিসাব", topModelSub: "13.58M · পরীক্ষামূলক · 70/168",
+      phBhuler: "ধাপ লেখো — এক লাইনে একটা…",
+      phGhorer: "খুঁজো: নৌকা / nouka / বৃষ্টি / fan…",
+      phAsk: "প্রশ্ন লেখো (বাংলা / Banglish / English)…",
+      phModel: "Message Vorniq model…",
+      topicAll: "সব", topicFractions: "ভগ্নাংশ", topicPercentage: "শতকরা",
+      topicAlgebra: "বীজগণিত", topicGeometry: "জ্যামিতি", topicRatio: "অনুপাত",
+      topicIntegers: "পূর্ণসংখ্যা", topicArithmetic: "পাটিগণিত",
+      tagBhuler: "🔍 ভুলের ল্যাব · যাচাই করা", tagHint: "💡 Hint · ভুলের ল্যাব",
+      tagSolution: "🔍 পুরো সমাধান · যাচাই করা", tagQuiz: "🎯 Quiz", tagQuizRight: "🎯 Quiz · ঠিক ধরেছ",
+      tagGhorer: "🏠 ঘরের ল্যাব · যাচাই করা", tagGhorerPlain: "🏠 ঘরের ল্যাব",
+      tagAskBank: "💬 Vorniq · যাচাই করা তালিকা", tagMath: "🧮 নিয়ম দিয়ে হিসাব · exact",
+      tagVerified: "✓ যাচাই করা তালিকা থেকে", tagHonest: "🤔 সৎ উত্তর",
+      tagModel: "🧪 Model Lab · পরীক্ষামূলক (13.58M) — উত্তর ভুল হতে পারে",
+      experiment: "ঘরে পরীক্ষা:", stepWord: "ধাপ",
+      refusal: "এটা এখনো আমার যাচাই করা তালিকায় নেই। আমি মনগড়া উত্তর দেব না — ভুল শেখার চেয়ে না জানা ভালো। বইয়ের অধ্যায়টা দেখো, বা শিক্ষককে জিজ্ঞেস করো।",
+      divZero: "শূন্য দিয়ে ভাগ করা যায় না।"
+    }
+  };
+  var lang = "en";
+  try { if (localStorage.getItem("vorniq-lang") === "bn") lang = "bn"; } catch (e) {}
+  function t(k) { return (STRINGS[lang] && STRINGS[lang][k]) || STRINGS.en[k] || k; }
+  var banksLoaded = false;
+  function applyLang(next) {
+    if (next === "en" || next === "bn") lang = next;
+    document.documentElement.lang = lang;
+    try { localStorage.setItem("vorniq-lang", lang); } catch (e) {}
+    $("langEn").classList.toggle("active", lang === "en");
+    $("langBn").classList.toggle("active", lang === "bn");
+    $("langEn").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    $("langBn").setAttribute("aria-pressed", lang === "bn" ? "true" : "false");
+    document.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll("[data-i18n-html]").forEach(function (el) { el.innerHTML = t(el.dataset.i18nHtml); });
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) { el.placeholder = t(el.dataset.i18nPlaceholder); });
+    document.querySelectorAll(".copy-btn").forEach(function (b) { b.textContent = t("copy"); });
+    applyTheme(); applyAnim();
+    setMode(mode, true);
+    renderRecents();
+    if (banksLoaded) { updateCountBadge(); initBhuler(); renderGhorer($("ghorerSearch").value.trim()); }
+    else $("countBadge").textContent = t("countLoading");
+    net();
+  }
+  $("langEn").onclick = function () { applyLang("en"); };
+  $("langBn").onclick = function () { applyLang("bn"); };
+  function updateCountBadge() {
+    $("countBadge").textContent = lang === "bn"
+      ? "✓ " + banks.bhuler.length + "টি ভুলের অঙ্ক · " + banks.ghorer.length +
+        "টি ঘরের ল্যাব · " + banks.concepts.length + "টি ধারণা"
+      : "✓ " + banks.bhuler.length + " mistake problems · " + banks.ghorer.length +
+        " Home Lab topics · " + banks.concepts.length + " concepts";
+  }
+
   /* ---------- theme + animations ---------- */
   var theme = document.documentElement.dataset.theme || "light";
   function applyTheme() {
     document.documentElement.dataset.theme = theme;
-    $("themeBtn").textContent = theme === "dark" ? "☀️ Light" : "🌙 Dark";
+    $("themeBtn").innerHTML = theme === "dark" ? "☀️ <span class=\"lbl\">" + t("themeLight") + "</span>" : "🌙 <span class=\"lbl\">" + t("themeDark") + "</span>";
     $("themeBtn").setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
     try { localStorage.setItem("vorniq-theme", theme); } catch (e) {}
   }
@@ -32,7 +177,7 @@
   function applyAnim() {
     document.body.classList.toggle("anim-on", anim);
     document.body.classList.toggle("anim-off", !anim);
-    $("animBtn").textContent = "Animations: " + (anim ? "On" : "Off");
+    $("animBtn").textContent = anim ? t("animOn") : t("animOff");
     try { localStorage.setItem("vorniq-anim", anim ? "on" : "off"); } catch (e) {}
   }
   $("animBtn").onclick = function () { anim = !anim; applyAnim(); };
@@ -63,7 +208,7 @@
     var s = activeSession();
     if (!s) {
       s = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7),
-            title: String(firstText || "নতুন session").slice(0, 60), mode: mode, msgs: [], updated: Date.now() };
+            title: String(firstText || t("newSession")).slice(0, 60), mode: mode, msgs: [], updated: Date.now() };
       sessions.unshift(s); activeId = s.id;
     }
     s.mode = mode;
@@ -80,20 +225,20 @@
     var box = $("recents"); box.innerHTML = "";
     if (!sessions.length) {
       var d = document.createElement("div"); d.id = "no-recents";
-      d.textContent = "এখনো কোনো session নেই। প্রশ্ন করলেই এখানে জমা হবে, এই browser-এই।";
+      d.textContent = t("noRecents");
       box.appendChild(d); return;
     }
     sessions.forEach(function (s) {
       var row = document.createElement("div");
       row.className = "recent" + (s.id === activeId ? " active" : "");
-      var t = document.createElement("button");
-      t.className = "t"; t.type = "button"; t.textContent = s.title || "Session"; t.title = s.title || "";
-      t.onclick = function () { openSession(s.id); };
+      var tBtn = document.createElement("button");
+      tBtn.className = "t"; tBtn.type = "button"; tBtn.textContent = s.title || "Session"; tBtn.title = s.title || "";
+      tBtn.onclick = function () { openSession(s.id); };
       var del = document.createElement("button");
       del.className = "del"; del.type = "button"; del.textContent = "🗑";
-      del.title = "Session মুছো"; del.setAttribute("aria-label", "Session মুছো");
+      del.title = t("deleteSession"); del.setAttribute("aria-label", t("deleteSession"));
       del.onclick = function () { deleteSession(s.id); };
-      row.appendChild(t); row.appendChild(del); box.appendChild(row);
+      row.appendChild(tBtn); row.appendChild(del); box.appendChild(row);
     });
   }
   function openSession(id) {
@@ -140,9 +285,9 @@
     av.appendChild(img);
     var body = document.createElement("div"); body.className = "bot-body";
     if (tag) {
-      var t = document.createElement("div");
-      t.className = "bot-tag" + (warn ? " warn" : ""); t.textContent = tag;
-      body.appendChild(t);
+      var tagEl2 = document.createElement("div");
+      tagEl2.className = "bot-tag" + (warn ? " warn" : ""); tagEl2.textContent = tag;
+      body.appendChild(tagEl2);
     }
     var text = document.createElement("div"); text.className = "bot-text";
     if (!replay) text.innerHTML = '<span class="typing"><i></i><i></i><i></i></span>';
@@ -157,10 +302,10 @@
     if (!body || body.querySelector(".bot-actions")) return;
     var actions = document.createElement("div"); actions.className = "bot-actions";
     var btn = document.createElement("button");
-    btn.type = "button"; btn.className = "copy-btn"; btn.textContent = "📋 Copy";
+    btn.type = "button"; btn.className = "copy-btn"; btn.textContent = t("copy");
     btn.onclick = function () {
       var txt = textEl.textContent;
-      function done() { btn.textContent = "✓ Copied"; setTimeout(function () { btn.textContent = "📋 Copy"; }, 1600); }
+      function done() { btn.textContent = t("copied"); setTimeout(function () { btn.textContent = t("copy"); }, 1600); }
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(txt).then(done).catch(function () { fallback(); });
       } else fallback();
@@ -185,6 +330,13 @@
     record("bot", plainText, tag);
     return el;
   }
+  function mathText(steps) {
+    var txt = steps.join("\n").replace("শূন্য দিয়ে ভাগ করা যায় না।", t("divZero"));
+    if (lang === "en")
+      txt = txt.replace(/([\d.]+) এর ([\d.]+)% মানে ([\d.]+) × ([\d.]+)\/100/,
+        "$2% of $1 = $3 × $4/100");
+    return txt;
+  }
   function userSay(text) {
     ensureSession(text);
     addUser(text);
@@ -192,63 +344,61 @@
   }
 
   /* ---------- modes ---------- */
-  var MODES = {
-    bhuler: { name: "🔍 ভুলের ল্যাব", sub: "প্রথম ভুল ধাপ ধরিয়ে দেয়",
-      placeholder: "তোমার ধাপগুলো লেখো — এক লাইনে এক ধাপ, তারপর ↑ চাপো" },
-    ghorer: { name: "🏠 ঘরের ল্যাব", sub: "প্রতিদিনের জীবন দিয়ে বিজ্ঞান",
-      placeholder: "খুঁজো: নৌকা / nouka / বৃষ্টি / fan…" },
-    ask: { name: "💬 জিজ্ঞেস করো", sub: "যাচাই করা উত্তর · নিয়মে হিসাব",
-      placeholder: "প্রশ্ন লেখো (বাংলা / Banglish / English)…" },
-    model: { name: "🧪 Model Lab", sub: "13.58M · পরীক্ষামূলক · 70/168",
-      placeholder: "Message Vorniq model…" }
-  };
+  function modeInfo(m) {
+    return {
+      bhuler: { name: "🔍 " + t("modeBhuler"), sub: t("topBhulerSub"), placeholder: t("phBhuler") },
+      ghorer: { name: "🏠 " + t("modeGhorer"), sub: t("topGhorerSub"), placeholder: t("phGhorer") },
+      ask: { name: "💬 " + t("modeAsk"), sub: t("topAskSub"), placeholder: t("phAsk") },
+      model: { name: "🧪 " + t("modeModel"), sub: t("topModelSub"), placeholder: t("phModel") }
+    }[m];
+  }
   var SUGGESTIONS = {
     bhuler: [
-      { k: "ভগ্নাংশ", q: "ভগ্নাংশের অঙ্ক দিয়ে শুরু করি", act: function () { topic = "fractions"; initBhuler(); } },
-      { k: "শতকরা", q: "শতকরার অঙ্ক দেখাও", act: function () { topic = "percentage"; initBhuler(); } },
-      { k: "Quiz", q: "🎯 ভুল ধাপ খুঁজো quiz খেলি", act: function () { showQuiz(); } },
-      { k: "ঘরের ল্যাব", q: "🏠 ঘরের ল্যাবে বিজ্ঞান শিখি", act: function () { setMode("ghorer"); } }
+      { k: { en: "Fractions", bn: "ভগ্নাংশ" }, q: { en: "Start with a fractions problem", bn: "ভগ্নাংশের অঙ্ক দিয়ে শুরু করি" }, act: function () { topic = "fractions"; initBhuler(); } },
+      { k: { en: "Percentage", bn: "শতকরা" }, q: { en: "Show me a percentage problem", bn: "শতকরার অঙ্ক দেখাও" }, act: function () { topic = "percentage"; initBhuler(); } },
+      { k: { en: "Quiz", bn: "Quiz" }, q: { en: "🎯 Play the find-the-wrong-step quiz", bn: "🎯 ভুল ধাপ খুঁজো quiz খেলি" }, act: function () { showQuiz(); } },
+      { k: { en: "Home Lab", bn: "ঘরের ল্যাব" }, q: { en: "🏠 Learn science in Home Lab", bn: "🏠 ঘরের ল্যাবে বিজ্ঞান শিখি" }, act: function () { setMode("ghorer"); } }
     ],
     ghorer: [
-      { k: "নৌকা", q: "নৌকা পানিতে ভাসে কেন?", act: function () { ghorerAsk("নৌকা ভাসে কেন"); } },
-      { k: "বর্ষা", q: "বৃষ্টি কেন হয়?", act: function () { ghorerAsk("বৃষ্টি কেন হয়"); } },
-      { k: "Load-shedding", q: "Fan ঘুরতে ঘুরতে থামে কেন?", act: function () { ghorerAsk("fan"); } },
-      { k: "ভুলের ল্যাব", q: "🔍 অঙ্কের ভুল ধাপ ধরতে চাই", act: function () { setMode("bhuler"); } }
+      { k: { en: "Boat", bn: "নৌকা" }, q: { en: "Why does a boat float on water?", bn: "নৌকা পানিতে ভাসে কেন?" }, act: function () { ghorerAsk("নৌকা ভাসে কেন", this.q[lang]); } },
+      { k: { en: "Monsoon", bn: "বর্ষা" }, q: { en: "Why does it rain?", bn: "বৃষ্টি কেন হয়?" }, act: function () { ghorerAsk("বৃষ্টি কেন হয়", this.q[lang]); } },
+      { k: { en: "Load-shedding", bn: "Load-shedding" }, q: { en: "Why does a fan slow down and stop?", bn: "Fan ঘুরতে ঘুরতে থামে কেন?" }, act: function () { ghorerAsk("fan", this.q[lang]); } },
+      { k: { en: "Mistake Lab", bn: "ভুলের ল্যাব" }, q: { en: "🔍 I want to find my maths mistake", bn: "🔍 অঙ্কের ভুল ধাপ ধরতে চাই" }, act: function () { setMode("bhuler"); } }
     ],
     ask: [
-      { k: "হিসাব", q: "200 এর 15% কত?", act: function () { askVerified("200 এর 15% কত?"); } },
-      { k: "সমীকরণ", q: "2x+6=20", act: function () { askVerified("2x+6=20"); } },
-      { k: "বিজ্ঞান", q: "নৌকা ভাসে কেন?", act: function () { askVerified("নৌকা ভাসে কেন?"); } },
-      { k: "ধারণা", q: "শতকরা মানে কী?", act: function () { askVerified("শতকরা মানে কী?"); } }
+      { k: { en: "Math", bn: "হিসাব" }, q: { en: "What is 15% of 200?", bn: "200 এর 15% কত?" }, act: function () { askVerified(this.q[lang]); } },
+      { k: { en: "Equation", bn: "সমীকরণ" }, q: { en: "2x+6=20", bn: "2x+6=20" }, act: function () { askVerified("2x+6=20"); } },
+      { k: { en: "Science", bn: "বিজ্ঞান" }, q: { en: "Why does a boat float?", bn: "নৌকা ভাসে কেন?" }, act: function () { askVerified("নৌকা ভাসে কেন?", this.q[lang]); } },
+      { k: { en: "Concept", bn: "ধারণা" }, q: { en: "What does percent mean?", bn: "শতকরা মানে কী?" }, act: function () { askVerified(lang === "en" ? "percentage" : "শতকরা মানে কী?", this.q[lang]); } }
     ],
     model: [
-      { k: "Bangla · Science", q: "কোষের শক্তিঘর কোনটি?", act: function () { askModel("কোষের শক্তিঘর কোনটি?"); } },
-      { k: "English", q: "What is the national flower of Bangladesh?", act: function () { askModel("What is the national flower of Bangladesh?"); } },
-      { k: "Banglish", q: "bangladesher jatiyo pakhi ki?", act: function () { askModel("bangladesher jatiyo pakhi ki?"); } },
-      { k: "Math · code", q: "47 + 38 = ?", act: function () { askModel("47 + 38 = ?"); } }
+      { k: { en: "Bangla · Science", bn: "Bangla · Science" }, q: { en: "কোষের শক্তিঘর কোনটি?", bn: "কোষের শক্তিঘর কোনটি?" }, act: function () { askModel("কোষের শক্তিঘর কোনটি?"); } },
+      { k: { en: "English", bn: "English" }, q: { en: "What is the national flower of Bangladesh?", bn: "What is the national flower of Bangladesh?" }, act: function () { askModel("What is the national flower of Bangladesh?"); } },
+      { k: { en: "Banglish", bn: "Banglish" }, q: { en: "bangladesher jatiyo pakhi ki?", bn: "bangladesher jatiyo pakhi ki?" }, act: function () { askModel("bangladesher jatiyo pakhi ki?"); } },
+      { k: { en: "Math · code", bn: "Math · code" }, q: { en: "47 + 38 = ?", bn: "47 + 38 = ?" }, act: function () { askModel("47 + 38 = ?"); } }
     ]
   };
   function renderSuggestions() {
     var box = $("suggestions"); box.innerHTML = "";
-    (SUGGESTIONS[mode] || []).forEach(function (s) {
+    (SUGGESTIONS[mode] || []).forEach(function (sg) {
       var b = document.createElement("button");
       b.type = "button"; b.className = "scard";
-      b.innerHTML = '<span class="k">' + esc(s.k) + "</span>" + esc(s.q);
-      b.onclick = function () { s.act(); };
+      b.innerHTML = '<span class="k">' + esc(sg.k[lang]) + "</span>" + esc(sg.q[lang]);
+      b.onclick = function () { sg.act(); };
       box.appendChild(b);
     });
   }
   function setMode(next, keepChat) {
-    mode = MODES[next] ? next : "ask";
+    mode = modeInfo(next) ? next : "ask";
     document.querySelectorAll(".mode-btn").forEach(function (b) {
       b.classList.toggle("active", b.dataset.mode === mode);
     });
     ["bhuler", "ghorer", "model"].forEach(function (m) {
       $("panel-" + m).classList.toggle("active", m === mode);
     });
-    $("modeName").textContent = MODES[mode].name;
-    $("modeSub").textContent = "· " + MODES[mode].sub;
-    input.placeholder = MODES[mode].placeholder;
+    $("modeName").textContent = modeInfo(mode).name;
+    $("modeSub").textContent = "· " + modeInfo(mode).sub;
+    input.placeholder = modeInfo(mode).placeholder;
     renderSuggestions();
     closeDrawer();
     if (!keepChat) scrollEl.scrollTop = 0;
@@ -265,28 +415,28 @@
                loadJson("content/concepts.json")])
     .then(function (r) {
       banks.bhuler = r[0]; banks.ghorer = r[1]; banks.concepts = r[2];
-      $("countBadge").textContent = "✓ " + banks.bhuler.length + "টি ভুলের অঙ্ক · " +
-        banks.ghorer.length + "টি ঘরের ল্যাব · " + banks.concepts.length + "টি ধারণা";
-      setDot("ready", "Offline-ready — যাচাই করা content লোড হয়েছে");
+      banksLoaded = true; updateCountBadge();
+      setDot("ready", t("dotReady"));
       initBhuler(); renderGhorer("");
     })
     .catch(function () {
-      $("countBadge").textContent = "content লোড হয়নি — internet দিয়ে একবার খোলো";
-      setDot("", "Content লোড হয়নি");
+      $("countBadge").textContent = t("contentFail");
+      setDot("", t("dotContentFail"));
     });
   function net() {
     if (navigator.onLine) setStatus("");
-    else setStatus("● offline — তবু Vorniq চলছে ✓");
+    else setStatus(t("offlineStatus"));
   }
   addEventListener("online", net); addEventListener("offline", net);
 
   /* ---------- Bhuler Lab ---------- */
-  var TOPICS = { all: "সব", fractions: "ভগ্নাংশ", percentage: "শতকরা", algebra: "বীজগণিত",
-                 geometry: "জ্যামিতি", ratio: "অনুপাত", integers: "পূর্ণসংখ্যা", arithmetic: "পাটিগণিত" };
+  var TOPICS = { all: "topicAll", fractions: "topicFractions", percentage: "topicPercentage",
+                 algebra: "topicAlgebra", geometry: "topicGeometry", ratio: "topicRatio",
+                 integers: "topicIntegers", arithmetic: "topicArithmetic" };
   function initBhuler() {
     $("topicChips").innerHTML = Object.keys(TOPICS).map(function (k) {
       return '<button type="button" class="chip' + (k === topic ? " active" : "") +
-        '" data-topic="' + k + '">' + TOPICS[k] + "</button>";
+        '" data-topic="' + k + '">' + t(TOPICS[k]) + "</button>";
     }).join("");
     $("topicChips").querySelectorAll(".chip").forEach(function (c) {
       c.onclick = function () { topic = c.dataset.topic; initBhuler(); };
@@ -295,7 +445,10 @@
     $("scenarioSel").innerHTML = list.map(function (s) {
       return '<option value="' + esc(s.id) + '">[' + esc(s.classBand) + "] " + esc(s.title_bn) + "</option>";
     }).join("");
-    if (list.length) { $("scenarioSel").value = list[0].id; setScenario(list[0].id); }
+    if (list.length) {
+      var keep = current && list.some(function (x) { return x.id === current.id; }) ? current.id : list[0].id;
+      $("scenarioSel").value = keep; setScenario(keep);
+    }
   }
   function setScenario(id) {
     current = banks.bhuler.filter(function (s) { return s.id === id; })[0] || null;
@@ -306,40 +459,52 @@
   $("scenarioSel").onchange = function () { setScenario(this.value); };
   function checkStepsFrom(text) {
     if (!current) return;
-    userSay("অঙ্ক: " + current.problem_bn + "\nআমার ধাপ:\n" + text);
+    userSay((lang === "bn" ? "অঙ্ক: " : "Problem: ") + current.problem_bn + (lang === "bn" ? "\nআমার ধাপ:\n" : "\nMy steps:\n") + text);
     var r = T.checkSteps(current, text.split("\n"));
-    var tag = "🔍 ভুলের ল্যাব · যাচাই করা";
-    if (r.status === "empty") botSay(tag, "আগে তোমার ধাপগুলো লেখো — এক লাইনে এক ধাপ।");
+    var tag = t("tagBhuler");
+    if (r.status === "empty") botSay(tag, lang === "bn" ? "আগে তোমার ধাপগুলো লেখো — এক লাইনে এক ধাপ।" : "First type your steps — one step per line.");
     else if (r.status === "correct")
-      botSay(tag, "🎉 সব ধাপ ঠিক! উত্তর: " + current.finalAnswer + "। নিজে পেরেছ — এটাই আসল শেখা।");
+      botSay(tag, lang === "bn" ? "🎉 সব ধাপ ঠিক! উত্তর: " + current.finalAnswer + "। নিজে পেরেছ — এটাই আসল শেখা।" : "🎉 Every step is right! Answer: " + current.finalAnswer + ". You did it yourself — that is real learning.");
     else if (r.status === "incomplete")
-      botSay(tag, "এখন পর্যন্ত " + r.doneSteps + "টি ধাপ ঠিক (" + r.totalSteps +
-        "টির মধ্যে)। পরের ধাপটা নিজে চেষ্টা করো, আটকালে Hint নাও।");
+      botSay(tag, lang === "bn"
+        ? "এখন পর্যন্ত " + r.doneSteps + "টি ধাপ ঠিক (" + r.totalSteps + "টির মধ্যে)। পরের ধাপটা নিজে চেষ্টা করো, আটকালে Hint নাও।"
+        : r.doneSteps + " of " + r.totalSteps + " steps are right so far. Try the next step yourself; take a hint if you get stuck.");
     else if (r.status === "mistake")
-      botSay(tag, "❌ " + (r.stepIndex + 1) + " নম্বর ধাপে ভুল: " + r.studentStep +
-        "\n\nকেন ভুল: " + r.mistake.why_bn + "\n💡 Hint: " + r.mistake.hint_bn +
-        "\n\nধাপটা ঠিক করে আবার পাঠাও।");
+      botSay(tag, lang === "bn"
+        ? "❌ " + (r.stepIndex + 1) + " নম্বর ধাপে ভুল: " + r.studentStep +
+          "\n\nকেন ভুল: " + r.mistake.why_bn + "\n💡 Hint: " + r.mistake.hint_bn +
+          "\n\nধাপটা ঠিক করে আবার পাঠাও।"
+        : "❌ Step " + (r.stepIndex + 1) + " is wrong: " + r.studentStep +
+          "\n\nWhy (in Bangla): " + r.mistake.why_bn + "\n💡 Hint: " + r.mistake.hint_bn +
+          "\n\nFix that step and send it again.");
     else if (r.status === "skipped")
-      botSay(tag, "তুমি একটা ধাপ বাদ দিয়ে এগিয়ে গেছ (" + (r.stepIndex + 1) +
-        " নম্বর ধাপে)। পরীক্ষায় ধাপ বাদ দিলে নম্বর কাটে — মাঝের ধাপটা লেখো।");
+      botSay(tag, lang === "bn"
+        ? "তুমি একটা ধাপ বাদ দিয়ে এগিয়ে গেছ (" + (r.stepIndex + 1) + " নম্বর ধাপে)। পরীক্ষায় ধাপ বাদ দিলে নম্বর কাটে — মাঝের ধাপটা লেখো।"
+        : "You skipped a step (at step " + (r.stepIndex + 1) + "). In exams, skipped steps lose marks — write the middle step.");
     else if (r.status === "extra")
-      botSay(tag, "সমাধান শেষ হওয়ার পরেও একটা ধাপ লিখেছ: " + r.studentStep + "। ওটা দরকার নেই।");
+      botSay(tag, lang === "bn" ? "সমাধান শেষ হওয়ার পরেও একটা ধাপ লিখেছ: " + r.studentStep + "। ওটা দরকার নেই।" : "You wrote an extra step after the solution ended: " + r.studentStep + ". That one is not needed.");
     else
-      botSay(tag, "❌ " + (r.stepIndex + 1) + " নম্বর ধাপটা মিলছে না: " + r.studentStep +
-        "\nএই ভুলটা আমার চেনা তালিকায় নেই, তাই কারণ বানিয়ে বলব না। Hint নিয়ে আবার চেষ্টা করো, বা পুরো সমাধান দেখে মিলিয়ে নাও।");
+      botSay(tag, lang === "bn"
+        ? "❌ " + (r.stepIndex + 1) + " নম্বর ধাপটা মিলছে না: " + r.studentStep +
+          "\nএই ভুলটা আমার চেনা তালিকায় নেই, তাই কারণ বানিয়ে বলব না। Hint নিয়ে আবার চেষ্টা করো, বা পুরো সমাধান দেখে মিলিয়ে নাও।"
+        : "❌ Step " + (r.stepIndex + 1) + " does not match: " + r.studentStep +
+          "\nThis mistake is not in my known list, so I will not invent a reason. Take a hint and try again, or check the full solution.");
   }
   $("hintBtn").onclick = function () {
     if (!current) return;
     var m = current.mistakes && current.mistakes[0];
-    botSay("💡 Hint · ভুলের ল্যাব", (m ? m.hint_bn : "ধাপে ধাপে এগোও।") +
-      "\nপরের ধাপের শুরুটা এমন হবে: " + String(current.correctSteps[0]).slice(0, 18) + "…");
+    botSay(t("tagHint"), (m ? m.hint_bn : (lang === "bn" ? "ধাপে ধাপে এগোও।" : "Go step by step.")) +
+      (lang === "bn" ? "\nপরের ধাপের শুরুটা এমন হবে: " : "\nThe next step starts like this: ") +
+      String(current.correctSteps[0]).slice(0, 18) + "…");
   };
   $("solutionBtn").onclick = function () {
     if (!current) return;
     var steps = current.correctSteps.map(function (s, i) { return (i + 1) + ". " + s; }).join("\n");
-    botSay("🔍 পুরো সমাধান · যাচাই করা",
-      current.problem_bn + "\n" + steps + "\nউত্তর: " + current.finalAnswer +
-      "\nএবার না দেখে নিজে আবার করো — তাহলেই শেখা হবে।");
+    botSay(t("tagSolution"),
+      current.problem_bn + "\n" + steps +
+      (lang === "bn" ? "\nউত্তর: " : "\nAnswer: ") + current.finalAnswer +
+      (lang === "bn" ? "\nএবার না দেখে নিজে আবার করো — তাহলেই শেখা হবে।"
+                     : "\nNow do it again without looking — that is how it sticks."));
   };
   function buildQuiz() {
     if (!current || !current.mistakes || !current.mistakes.length) { $("quizSteps").innerHTML = ""; return; }
@@ -349,16 +514,16 @@
     steps.splice(pos, 0, quizMistake.wrongStep);
     quizAnswer = pos;
     $("quizSteps").innerHTML = steps.map(function (s, i) {
-      return '<button type="button" class="btn quizstep" data-i="' + i + '">ধাপ ' + (i + 1) + ": " + esc(s) + "</button>";
+      return '<button type="button" class="btn quizstep" data-i="' + i + '">' + t("stepWord") + " " + (i + 1) + ": " + esc(s) + "</button>";
     }).join("");
     $("quizSteps").querySelectorAll(".quizstep").forEach(function (b) {
       b.onclick = function () {
         var i = +b.dataset.i;
         if (i === quizAnswer)
-          botSay("🎯 Quiz · ঠিক ধরেছ", "ঠিক ধরেছ! এই ধাপটাই ভুল।\nকেন: " +
+          botSay(t("tagQuizRight"), (lang === "bn" ? "ঠিক ধরেছ! এই ধাপটাই ভুল।\nকেন: " : "You found it! This step is wrong.\nWhy (in Bangla): ") +
             quizMistake.why_bn + "\n💡 Hint: " + quizMistake.hint_bn);
         else
-          botSay("🎯 Quiz", "না, এই ধাপটা ঠিক আছে। আবার ভাবো — কোন ধাপে নিয়ম ভাঙল?");
+          botSay(t("tagQuiz"), lang === "bn" ? "না, এই ধাপটা ঠিক আছে। আবার ভাবো — কোন ধাপে নিয়ম ভাঙল?" : "No, that step is correct. Think again — which step breaks the rule?");
       };
     });
   }
@@ -376,7 +541,7 @@
       return '<button type="button" class="gcard" data-i="' + i + '"><span class="badge">' +
         esc(g.classBand) + '</span> <span class="badge">' + esc(g.concept) +
         '</span><div class="q">' + esc(g.question_bn) + '</div><div class="a">' + esc(g.answer_bn) +
-        (g.experiment_bn ? '<div class="exp">🧪 <strong>ঘরে পরীক্ষা:</strong> ' + esc(g.experiment_bn) + "</div>" : "") +
+        (g.experiment_bn ? '<div class="exp">🧪 <strong>' + t("experiment") + '</strong> ' + esc(g.experiment_bn) + "</div>" : "") +
         "</div></button>";
     }).join("");
     $("ghorerGrid").querySelectorAll(".gcard").forEach(function (c) {
@@ -384,51 +549,51 @@
         c.classList.toggle("open");
         if (c.classList.contains("open")) {
           var g = items[+c.dataset.i];
-          botSay("🏠 ঘরের ল্যাব · যাচাই করা",
+          botSay(t("tagGhorer"),
             g.question_bn + "\n" + g.answer_bn +
-            (g.experiment_bn ? "\n🧪 ঘরে পরীক্ষা: " + g.experiment_bn : ""));
+            (g.experiment_bn ? "\n🧪 " + t("experiment") + " " + g.experiment_bn : ""));
         }
       };
     });
   }
   $("ghorerSearch").addEventListener("input", function () { renderGhorer(this.value.trim()); });
-  function ghorerAsk(q) {
+  function ghorerAsk(q, display) {
     setMode("ghorer", true);
-    userSay(q);
+    userSay(display || q);
     $("ghorerSearch").value = q;
     renderGhorer(q);
     var hits = T.searchBank(banks.ghorer, q, 1);
     if (hits.length) {
       var g = hits[0].item;
-      botSay("🏠 ঘরের ল্যাব · যাচাই করা",
+      botSay(t("tagGhorer"),
         g.question_bn + "\n" + g.answer_bn +
-        (g.experiment_bn ? "\n🧪 ঘরে পরীক্ষা: " + g.experiment_bn : ""));
+        (g.experiment_bn ? "\n🧪 " + t("experiment") + " " + g.experiment_bn : ""));
     } else {
-      botSay("🏠 ঘরের ল্যাব", "এই খোঁজে ঘরের ল্যাবে কিছু পেলাম না। অন্য শব্দে খুঁজে দেখো — যেমন নৌকা, বৃষ্টি, fan।");
+      botSay(t("tagGhorerPlain"), lang === "bn" ? "এই খোঁজে ঘরের ল্যাবে কিছু পেলাম না। অন্য শব্দে খুঁজে দেখো — যেমন নৌকা, বৃষ্টি, fan।" : "Nothing in Home Lab for that search. Try another word — like boat, rain, fan.");
     }
     scrollDown();
   }
 
   /* ---------- Ask (verified + rule math) ---------- */
-  function askVerified(q) {
-    userSay(q);
-    var el = addBot("💬 Vorniq · যাচাই করা তালিকা");
+  function askVerified(q, display) {
+    userSay(display || q);
+    var el = addBot(t("tagAskBank"));
     setTimeout(function () {
       var r = T.ask(q, banks), text, tag;
       if (r.source === "math") {
-        tag = "🧮 নিয়ম দিয়ে হিসাব · exact";
-        text = r.math.steps_bn.join("\n");
+        tag = t("tagMath");
+        text = mathText(r.math.steps_bn);
       } else if (r.source === "verified") {
         var it = r.hits[0].item;
-        tag = "✓ যাচাই করা তালিকা থেকে";
+        tag = t("tagVerified");
         var title = it.question_bn || it.title_bn || "", ans = it.answer_bn || "";
         if (!ans && it.correctSteps)
-          ans = "এটা ভুলের ল্যাবের অঙ্ক: " + it.problem_bn +
-            " — ভুলের ল্যাবে গিয়ে ধাপ মেলাও। উত্তর: " + it.finalAnswer;
+          ans = (lang === "bn" ? "এটা ভুলের ল্যাবের অঙ্ক: " : "This is a Mistake Lab problem: ") + it.problem_bn +
+            (lang === "bn" ? " — ভুলের ল্যাবে গিয়ে ধাপ মেলাও। উত্তর: " : " — open Mistake Lab and check your steps. Answer: ") + it.finalAnswer;
         text = title + "\n" + ans + (it.experiment_bn ? "\n🧪 " + it.experiment_bn : "");
       } else {
-        tag = "🤔 সৎ উত্তর";
-        text = r.message_bn;
+        tag = t("tagHonest");
+        text = lang === "bn" ? r.message_bn : t("refusal");
       }
       var tagEl = el.parentNode.querySelector(".bot-tag");
       if (tagEl) tagEl.textContent = tag;
@@ -473,8 +638,8 @@
     if (session) return Promise.resolve();
     if (loading) return loading;
     var local = ["localhost", "127.0.0.1"].indexOf(location.hostname) !== -1;
-    setDot("busy", "Model লোড হচ্ছে…");
-    setStatus("Engine download হচ্ছে… (প্রথমবারই, ~26MB)");
+    setDot("busy", lang === "bn" ? "Model লোড হচ্ছে…" : "Loading model…");
+    setStatus(lang === "bn" ? "Engine download হচ্ছে… (প্রথমবারই, ~26MB)" : "Downloading engine… (first time only, ~26MB)");
     loading = loadScript(CDN + "tokenizer.js")
       .then(function () {
         return loadScript(local ? "demo/ort/ort.wasm.min.js"
@@ -491,7 +656,7 @@
         return fetchWithProgress(CDN + "vorniq.onnx", "Vorniq model");
       })
       .then(function (modelBuf) {
-        setStatus("Model চালু হচ্ছে…");
+        setStatus(lang === "bn" ? "Model চালু হচ্ছে…" : "Starting model…");
         return ort.InferenceSession.create(modelBuf, { executionProviders: ["wasm"] })
           .catch(function () {
             ort.env.wasm.numThreads = 1;
@@ -500,8 +665,8 @@
       })
       .then(function (s) {
         session = s;
-        setDot("ready", "Model ready — ফোনেই চলছে");
-        setStatus("Model ready ✓ উত্তর এখন তোমার ফোনেই তৈরি হচ্ছে।");
+        setDot("ready", lang === "bn" ? "Model ready — ফোনেই চলছে" : "Model ready — running on your phone");
+        setStatus(lang === "bn" ? "Model ready ✓ উত্তর এখন তোমার ফোনেই তৈরি হচ্ছে।" : "Model ready ✓ Answers are now generated on your phone.");
       })
       .catch(function (e) { loading = null; throw e; });
     return loading;
@@ -546,16 +711,16 @@
     userSay(q);
     var math = T.solveMath(q.replace(/\s*=\s*\??\s*$/, ""));
     if (math && math.kind !== "error") {
-      botSay("🧮 নিয়ম দিয়ে হিসাব · exact", math.steps_bn.join("\n"));
+      botSay(t("tagMath"), mathText(math.steps_bn));
       return;
     }
     busy = true; sendBtn.disabled = true;
-    var tag = "🧪 Model Lab · পরীক্ষামূলক (13.58M) — উত্তর ভুল হতে পারে";
+    var tag = t("tagModel");
     var body = addBot(tag, false, true);
     var t0 = performance.now();
     ensureModel()
       .then(function () {
-        setDot("busy", "উত্তর তৈরি হচ্ছে…");
+        setDot("busy", lang === "bn" ? "উত্তর তৈরি হচ্ছে…" : "Generating answer…");
         return generate(q, body);
       })
       .then(function () {
@@ -563,15 +728,17 @@
           body.textContent = "…";
         addCopy(body);
         record("bot", body.textContent, tag);
-        setDot("ready", "Model ready — ফোনেই চলছে");
-        setStatus("উত্তর তৈরি হলো " + ((performance.now() - t0) / 1000).toFixed(1) +
-          " সেকেন্ডে, পুরোপুরি তোমার ফোনে।");
+        setDot("ready", lang === "bn" ? "Model ready — ফোনেই চলছে" : "Model ready — running on your phone");
+        setStatus(lang === "bn"
+          ? "উত্তর তৈরি হলো " + ((performance.now() - t0) / 1000).toFixed(1) + " সেকেন্ডে, পুরোপুরি তোমার ফোনে।"
+          : "Answer generated in " + ((performance.now() - t0) / 1000).toFixed(1) + "s, entirely on your phone.");
       })
       .catch(function (e) {
-        body.textContent = "দুঃখিত, model চালু হলো না: " + (e && e.message || e) +
-          " — internet দেখে আবার চেষ্টা করো।";
+        body.textContent = (lang === "bn" ? "দুঃখিত, model চালু হলো না: " : "Sorry, the model did not start: ") +
+          (e && e.message || e) +
+          (lang === "bn" ? " — internet দেখে আবার চেষ্টা করো।" : " — check your internet and try again.");
         addCopy(body);
-        setDot("", "Model লোড হয়নি");
+        setDot("", lang === "bn" ? "Model লোড হয়নি" : "Model did not load");
         setStatus("");
       })
       .then(function () { busy = false; sendBtn.disabled = false; scrollDown(); });
@@ -601,8 +768,7 @@
   });
 
   /* ---------- init ---------- */
-  setMode(mode, true);
-  renderRecents();
-  net();
+  setDot("", t("dotLoading"));
+  applyLang(lang);
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
 })();

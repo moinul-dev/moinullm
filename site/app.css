@@ -238,3 +238,26 @@ html[data-theme="dark"] #send-btn{color:#04231c}
   #homeBtn{display:none}
   #mode-title{font-size:1rem}
 }
+
+/* Language toggle EN | বাংলা — always in topbar, never floating */
+.lang-toggle{flex:0 0 auto;display:inline-flex;align-items:center;gap:2px;padding:3px;
+  border:1px solid var(--border);border-radius:999px;background:var(--surface)}
+.lang-toggle button{border:0;background:transparent;color:var(--muted);font:inherit;
+  font-size:.88rem;font-weight:700;min-height:40px;padding:7px 12px;border-radius:999px;
+  cursor:pointer;white-space:nowrap;transition:background .18s,color .18s}
+.lang-toggle button.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff}
+html[data-theme="dark"] .lang-toggle button.active{color:#04231c}
+#modeName{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:560px){
+  .lang-toggle button{padding:7px 9px;font-size:.84rem}
+  #themeBtn .lbl{display:none}
+  #themeBtn{padding:8px 11px}
+  #mode-title{font-size:.98rem;gap:7px}
+}
+@media (max-width:560px){
+  #topbar{gap:6px;padding:8px}
+  .lang-toggle button{padding:7px 8px;font-size:.82rem}
+  #themeBtn{padding:8px 9px}
+  #mode-title{font-size:.94rem}
+  #menu-btn{width:40px;height:40px}
+}

@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vorniq — Offline Bangla Tutor | ভুলের ল্যাব, ঘরের ল্যাব</title>
-<meta name="description" content="Vorniq: ক্লাস ৬–১০ গণিত ও বিজ্ঞানের অফলাইন বাংলা শিক্ষক। ভুলের ল্যাব অঙ্কের ভুল ধাপ ধরিয়ে দেয়, ঘরের ল্যাব প্রতিদিনের জীবন দিয়ে বিজ্ঞান শেখায়। Internet ছাড়া, সস্তা ফোনে, যাচাই করা উত্তর।">
+<title>Vorniq — Offline Bangla Tutor | Mistake Lab, Home Lab (Ghorer Lab)</title>
+<meta name="description" content="Vorniq: offline Bangla tutor for Class 6-10 Math and Science. Mistake Lab finds the first wrong step, Home Lab (Ghorer Lab) teaches science through everyday life. No internet, cheap phones, verified answers.">
 <link rel="canonical" href="https://vorniq.moinulstudio.xyz/">
 <link rel="icon" href="favicon.svg">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#06231f">
 <meta property="og:title" content="Vorniq — Offline Bangla Tutor for Class 6–10">
-<meta property="og:description" content="ভুলের ল্যাব + ঘরের ল্যাব। Internet ছাড়া, সস্তা ফোনে, যাচাই করা উত্তর — মনগড়া উত্তর নেই।">
+<meta property="og:description" content="Mistake Lab + Home Lab (Ghorer Lab). No internet, cheap phones, verified answers — never invented.">
 <meta property="og:image" content="https://vorniq.moinulstudio.xyz/og-image-v2.png">
 <meta property="og:url" content="https://vorniq.moinulstudio.xyz/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Vorniq","url":"https://vorniq.moinulstudio.xyz/","applicationCategory":"EducationApplication","operatingSystem":"Web","inLanguage":"bn","author":{"@type":"Person","name":"Md. Moinul Islam"},"description":"Offline Bangla tutor for Class 6-10 Math and Science: Bhuler Lab finds the first wrong step, Ghorer Lab teaches science through everyday Bangladesh life."}</script>
@@ -66,6 +66,11 @@ th,td{border:1px solid var(--border);padding:12px 14px;text-align:left}
 th{background:var(--surface2)}
 footer{border-top:1px solid var(--border);margin-top:60px;padding-top:24px;color:var(--muted)}
 .contact{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.lang-toggle{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--border);border-radius:999px;background:var(--surface)}
+.lang-toggle button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:.88rem;font-weight:700;min-height:40px;padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.lang-toggle button.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff}
+html[data-theme="dark"] .lang-toggle button.active{color:#04231c}
+@media (max-width:640px){#animBtn{display:none}.nav{gap:6px;flex-wrap:nowrap;padding:10px}.btn{padding:8px 10px;font-size:.9rem}.lang-toggle button{padding:7px 8px}#themeBtn .lbl{display:none}.logo{font-size:0;gap:0}}
 @media (max-width:480px){.hero{padding:40px 0 16px}.card{padding:18px}th,td{padding:9px 10px;font-size:.94rem}}
 </style>
 </head>
@@ -73,94 +78,191 @@ footer{border-top:1px solid var(--border);margin-top:60px;padding-top:24px;color
 <header><div class="nav">
 <a class="logo" href="/"><img src="logo.svg" alt="Vorniq logo">Vorniq</a>
 <div class="sp"></div>
+<div class="lang-toggle" role="group" aria-label="Language / ভাষা"><button type="button" id="langEn" aria-pressed="true">EN</button><button type="button" id="langBn" aria-pressed="false">বাংলা</button></div>
 <button class="btn" id="animBtn" type="button">Animations: On</button>
 <button class="btn" id="themeBtn" type="button">🌙 Dark</button>
-<a class="btn" href="/demo">Tutor খোলো</a>
+<a class="btn" href="/demo" data-i18n="navTutor">Open Tutor</a>
 </div></header>
 <div class="wrap">
 <div class="blob a"></div><div class="blob b"></div>
 <section class="hero">
 <img class="logo-big" src="logo.svg" alt="Vorniq">
-<h1>ChatGPT সব জানে।<br><span class="grad">Vorniq তোমার ভুলটা ধরে।</span></h1>
-<p>ক্লাস ৬–১০-এর গণিত ও বিজ্ঞানের <strong>অফলাইন বাংলা শিক্ষক</strong>। অঙ্কের ধাপ মিলিয়ে প্রথম ভুল ধাপটা ধরিয়ে দেয়, আগে hint দেয় — পুরো উত্তর পরে। ঘরের ল্যাব শেখায় রিকশা, নৌকা আর বর্ষা দিয়ে বিজ্ঞান। <strong>Internet ছাড়া, সস্তা ফোনে।</strong></p>
-<a class="btn primary" href="/demo">▶ এখনই Tutor খোলো — ফ্রি</a>
+<h1 data-i18n-html="heroH1">ChatGPT knows everything.<br><span class="grad">Vorniq finds your mistake.</span></h1>
+<p data-i18n-html="heroP">An <strong>offline Bangla tutor</strong> for Class 6–10 Math and Science. It checks your steps and finds the first wrong one, gives a hint first — the full answer later. Home Lab teaches science through rickshaws, boats and monsoon rain. <strong>No internet, on cheap phones.</strong></p>
+<a class="btn primary" href="/demo" data-i18n="heroCta">▶ Open the Tutor now — free</a>
 <div class="badges">
-<span class="badge">✓ যাচাই করা উত্তর, মনগড়া নয়</span>
-<span class="badge">✓ একবার খুললেই offline</span>
-<span class="badge">✓ আগে hint, পরে সমাধান</span>
-<span class="badge">✓ বাংলা + Banglish</span>
+<span class="badge" data-i18n="b1">✓ Verified answers, never invented</span>
+<span class="badge" data-i18n="b2">✓ Offline after first load</span>
+<span class="badge" data-i18n="b3">✓ Hint first, solution later</span>
+<span class="badge" data-i18n="b4">✓ Bangla + Banglish + English</span>
 </div>
 </section>
 
 <section>
-<h2>দুটি ল্যাব, একটাই লক্ষ্য — সত্যি শেখা</h2>
+<h2 data-i18n="labsH">Two labs, one goal — real learning</h2>
 <div class="grid">
-<div class="card"><div class="ico">🔍</div><h3>ভুলের ল্যাব — Bhuler Lab</h3>
-<p class="muted">নিজের অঙ্কের ধাপ লেখো। Vorniq বলবে কোন ধাপে প্রথম ভুল, কেন ভুল, আর পরের চেষ্টার জন্য hint। উত্তর কপি করা নয় — নিজে ঠিক করা।</p>
-<a class="btn" href="/demo">ভুলের ল্যাব খোলো</a></div>
-<div class="card"><div class="ico">🏠</div><h3>ঘরের ল্যাব — Ghorer Lab</h3>
-<p class="muted">লোহার নৌকা ভাসে কেন? Load-shedding-এ ফ্যান ধীরে ঘোরে কেন? প্রতিদিনের জীবনের প্রশ্ন, সহজ বাংলায় ব্যাখ্যা, সঙ্গে ঘরে করার নিরাপদ পরীক্ষা।</p>
-<a class="btn" href="/demo">ঘরের ল্যাব খোলো</a></div>
-<div class="card"><div class="ico">💬</div><h3>জিজ্ঞেস করো — সৎ উত্তর</h3>
-<p class="muted">হিসাব নিয়ম দিয়ে, ধারণা যাচাই করা তালিকা থেকে। তালিকায় না থাকলে Vorniq বলবে “এটা এখনো আমার যাচাই করা তালিকায় নেই” — ভুল উত্তর বানাবে না।</p>
-<a class="btn" href="/demo">প্রশ্ন করো</a></div>
+<div class="card"><div class="ico">🔍</div><h3 data-i18n="lab1H">Mistake Lab — Bhuler Lab</h3>
+<p class="muted" data-i18n="lab1P">Type the steps of your own maths problem. Vorniq shows which step first went wrong, why, and a hint for your next try. Not copying the answer — fixing it yourself.</p>
+<a class="btn" href="/demo" data-i18n="lab1Btn">Open Mistake Lab</a></div>
+<div class="card"><div class="ico">🏠</div><h3 data-i18n="lab2H">Home Lab — Ghorer Lab</h3>
+<p class="muted" data-i18n="lab2P">Why does an iron boat float? Why does the fan slow down during load-shedding? Everyday questions, explained in simple Bangla, with safe experiments to try at home.</p>
+<a class="btn" href="/demo" data-i18n="lab2Btn">Open Home Lab</a></div>
+<div class="card"><div class="ico">💬</div><h3 data-i18n="lab3H">Ask — honest answers</h3>
+<p class="muted" data-i18n="lab3P">Math by rules, concepts from a verified bank. If it is not in the bank, Vorniq says so honestly — it will not invent a wrong answer.</p>
+<a class="btn" href="/demo" data-i18n="lab3Btn">Ask a question</a></div>
 </div>
 </section>
 
 <section>
-<h2>দেখো, ভুলটা কীভাবে ধরে</h2>
+<h2 data-i18n="demoH">See how it catches the mistake</h2>
 <div class="demo-box">
-<p><strong>অঙ্ক:</strong> 1/2 + 1/3 = ?</p>
-<p class="mono">ছাত্রের ধাপ: <span class="wrong">1/2 + 1/3 = 2/5</span></p>
-<div class="hintbox">❌ <strong>১ নম্বর ধাপেই ভুল।</strong> লবের সঙ্গে লব আর হরের সঙ্গে হর যোগ করা যায় না — হর বলে দেয় টুকরো কত বড়।<br>
-💡 <strong>Hint:</strong> আগে লসাগু দিয়ে হর সমান করো, তারপর শুধু লব যোগ করো।</div>
-<p class="muted">পুরো উত্তরটা Vorniq তখনই দেয়, যখন তুমি চাও। আগে নিজে চেষ্টা — এভাবেই শেখা থাকে।</p>
+<p data-i18n-html="demoProb"><strong>Problem:</strong> 1/2 + 1/3 = ?</p>
+<p class="mono" data-i18n-html="demoStep">Student step: <span class="wrong">1/2 + 1/3 = 2/5</span></p>
+<div class="hintbox" data-i18n-html="demoHint">❌ <strong>Wrong at step 1.</strong> You cannot add numerators and denominators separately — the denominator says how big each piece is.<br>💡 <strong>Hint:</strong> first make the denominators equal with the LCM, then add only the numerators.</div>
+<p class="muted" data-i18n="demoNote">Vorniq gives the full answer only when you ask. Try yourself first — that is how learning sticks.</p>
 </div>
 </section>
 
 <section>
-<h2>কেন আরেকটা chatbot নয়?</h2>
+<h2 data-i18n="whyH">Why not just another chatbot?</h2>
 <table>
-<tr><th></th><th>বড় AI chatbot</th><th>Vorniq</th></tr>
-<tr><td><strong>Internet</strong></td><td>লাগবেই</td><td>একবার খুললেই offline চলে</td></tr>
-<tr><td><strong>উত্তর</strong></td><td>সব বিষয়ে, মাঝে মাঝে ভুলও বানায়</td><td>শুধু যাচাই করা তালিকা; না জানলে বলে দেয়</td></tr>
-<tr><td><strong>শেখানো</strong></td><td>পুরো উত্তর দিয়ে দেয়</td><td>ভুল ধাপ ধরে, hint আগে, সমাধান পরে</td></tr>
-<tr><td><strong>কার জন্য</strong></td><td>সবার জন্য</td><td>বাংলাদেশের ক্লাস ৬–১০, সস্তা ফোনের ছাত্র</td></tr>
+<tr><th></th><th data-i18n="thBig">Big AI chatbots</th><th>Vorniq</th></tr>
+<tr><td><strong>Internet</strong></td><td data-i18n="r1a">Always required</td><td data-i18n="r1b">Works offline after first load</td></tr>
+<tr><td><strong data-i18n="r2h">Answers</strong></td><td data-i18n="r2a">Every subject, sometimes invented</td><td data-i18n="r2b">Verified bank only; says so when it does not know</td></tr>
+<tr><td><strong data-i18n="r3h">Teaching</strong></td><td data-i18n="r3a">Gives the full answer</td><td data-i18n="r3b">Finds the wrong step, hint first, solution later</td></tr>
+<tr><td><strong data-i18n="r4h">Who for</strong></td><td data-i18n="r4a">Everyone</td><td data-i18n="r4b">Bangladesh Class 6–10 students on cheap phones</td></tr>
 </table>
 </section>
 
 <section>
-<h2>সৎ হিসাব — আমরা যা দাবি করি না</h2>
+<h2 data-i18n="honestH">Honest accounting — what we do not claim</h2>
 <div class="card">
 <ul>
-<li>Vorniq এখন ক্লাস ৬–১০-এর গণিত ও বিজ্ঞানের <strong>নির্দিষ্ট বিষয়ে</strong> সীমাবদ্ধ। সব প্রশ্নের উত্তর এর কাছে নেই।</li>
-<li>এর ভেতরের ছোট model-টা (13.58M parameter, শূন্য থেকে বানানো) held-out পরীক্ষায় <strong>70/168</strong> — proof-of-concept মাত্র। তাই tutor-এর উত্তর model বানায় না; আসে যাচাই করা তালিকা আর নিয়ম-ভিত্তিক গণিত থেকে। Model-টা <a href="/demo">Model Lab</a>-এ পরীক্ষামূলক হিসেবে খোলা আছে।</li>
-<li>ব্যবহারকারী বা ফলাফলের কোনো সংখ্যা আমরা বানিয়ে বলি না। আসল ছাত্র দিয়ে পরীক্ষা চলছে।</li>
+<li data-i18n-html="honest1">Vorniq is currently limited to <strong>specific topics</strong> in Class 6–10 Math and Science. It does not have answers to everything.</li>
+<li data-i18n-html="honest2">Its tiny built-in model (13.58M parameters, built from scratch) scores <strong>70/168</strong> on held-out questions — a proof-of-concept only. That is why tutor answers are not made by the model; they come from a verified bank and rule-based math. The model is open in <a href="/demo">Model Lab</a> as an experiment.</li>
+<li data-i18n="honest3">We do not invent user or outcome numbers. Testing with real students is in progress.</li>
 </ul>
 </div>
 </section>
 
 <section style="text-align:center">
-<h2>Internet ছাড়াই পড়া শুরু করো</h2>
-<p class="muted">একবার খোলো, তারপর data শেষ হলেও Vorniq তোমার ফোনেই থাকবে।</p>
-<a class="btn primary" href="/demo">▶ Vorniq Tutor খোলো</a>
+<h2 data-i18n="ctaH">Start learning without internet</h2>
+<p class="muted" data-i18n="ctaP">Open it once, and even when your data runs out, Vorniq stays on your phone.</p>
+<a class="btn primary" href="/demo" data-i18n="ctaBtn">▶ Open Vorniq Tutor</a>
 </section>
 
 <footer>
-<p><strong>Vorniq</strong> — Built by Md. Moinul Islam, Noakhali, Bangladesh · formerly MoinulLM (বর্ণ + IQ)</p>
+<p data-i18n-html="footBuilt"><strong>Vorniq</strong> — Built by Md. Moinul Islam, Noakhali, Bangladesh · formerly MoinulLM (বর্ণ + IQ)</p>
 <div class="contact">
 <a class="btn" href="https://wa.me/8801618043931?text=Hi%20Moinul%21%20I%20saw%20Vorniq%20and%20I%20have%20a%20question%20about%20it.">💬 WhatsApp</a>
 <a class="btn" href="mailto:hello@moinulstudio.xyz?subject=Question%20about%20Vorniq">✉️ hello@moinulstudio.xyz</a>
 <a class="btn" href="https://github.com/moinul-dev/vorniq">GitHub</a>
 <a class="btn" href="https://moinulstudio.xyz">Moinul Studio</a>
 </div>
-<p>শিক্ষক বা অভিভাবক? আপনার ছাত্রদের দিয়ে Vorniq পরীক্ষা করে মতামত জানালে সেটাই হবে আমাদের সবচেয়ে বড় সাহায্য।</p>
+<p data-i18n="footTeacher">Teacher or parent? Letting your students try Vorniq and sharing feedback would be our biggest help.</p>
 </footer>
 </div>
 <script>
+/* Language: English default, বাংলা toggle, shared key with the app shell. */
+var STRINGS = {
+  en: {
+    navTutor: "Open Tutor",
+    heroH1: "ChatGPT knows everything.<br><span class=\"grad\">Vorniq finds your mistake.</span>",
+    heroP: "An <strong>offline Bangla tutor</strong> for Class 6–10 Math and Science. It checks your steps and finds the first wrong one, gives a hint first — the full answer later. Home Lab teaches science through rickshaws, boats and monsoon rain. <strong>No internet, on cheap phones.</strong>",
+    heroCta: "▶ Open the Tutor now — free",
+    b1: "✓ Verified answers, never invented", b2: "✓ Offline after first load",
+    b3: "✓ Hint first, solution later", b4: "✓ Bangla + Banglish + English",
+    labsH: "Two labs, one goal — real learning",
+    lab1H: "Mistake Lab — Bhuler Lab",
+    lab1P: "Type the steps of your own maths problem. Vorniq shows which step first went wrong, why, and a hint for your next try. Not copying the answer — fixing it yourself.",
+    lab1Btn: "Open Mistake Lab", lab2H: "Home Lab — Ghorer Lab",
+    lab2P: "Why does an iron boat float? Why does the fan slow down during load-shedding? Everyday questions, explained in simple Bangla, with safe experiments to try at home.",
+    lab2Btn: "Open Home Lab", lab3H: "Ask — honest answers",
+    lab3P: "Math by rules, concepts from a verified bank. If it is not in the bank, Vorniq says so honestly — it will not invent a wrong answer.",
+    lab3Btn: "Ask a question", demoH: "See how it catches the mistake",
+    demoProb: "<strong>Problem:</strong> 1/2 + 1/3 = ?",
+    demoStep: "Student step: <span class=\"wrong\">1/2 + 1/3 = 2/5</span>",
+    demoHint: "❌ <strong>Wrong at step 1.</strong> You cannot add numerators and denominators separately — the denominator says how big each piece is.<br>💡 <strong>Hint:</strong> first make the denominators equal with the LCM, then add only the numerators.",
+    demoNote: "Vorniq gives the full answer only when you ask. Try yourself first — that is how learning sticks.",
+    whyH: "Why not just another chatbot?", thBig: "Big AI chatbots",
+    r1a: "Always required", r1b: "Works offline after first load",
+    r2h: "Answers", r2a: "Every subject, sometimes invented",
+    r2b: "Verified bank only; says so when it does not know",
+    r3h: "Teaching", r3a: "Gives the full answer",
+    r3b: "Finds the wrong step, hint first, solution later",
+    r4h: "Who for", r4a: "Everyone", r4b: "Bangladesh Class 6–10 students on cheap phones",
+    honestH: "Honest accounting — what we do not claim",
+    honest1: "Vorniq is currently limited to <strong>specific topics</strong> in Class 6–10 Math and Science. It does not have answers to everything.",
+    honest2: "Its tiny built-in model (13.58M parameters, built from scratch) scores <strong>70/168</strong> on held-out questions — a proof-of-concept only. That is why tutor answers are not made by the model; they come from a verified bank and rule-based math. The model is open in <a href=\"/demo\">Model Lab</a> as an experiment.",
+    honest3: "We do not invent user or outcome numbers. Testing with real students is in progress.",
+    ctaH: "Start learning without internet",
+    ctaP: "Open it once, and even when your data runs out, Vorniq stays on your phone.",
+    ctaBtn: "▶ Open Vorniq Tutor",
+    footBuilt: "<strong>Vorniq</strong> — Built by Md. Moinul Islam, Noakhali, Bangladesh · formerly MoinulLM (বর্ণ + IQ)",
+    footTeacher: "Teacher or parent? Letting your students try Vorniq and sharing feedback would be our biggest help."
+  },
+  bn: {
+    navTutor: "Tutor খোলো",
+    heroH1: "ChatGPT সব জানে।<br><span class=\"grad\">Vorniq তোমার ভুলটা ধরে।</span>",
+    heroP: "ক্লাস ৬–১০-এর গণিত ও বিজ্ঞানের <strong>অফলাইন বাংলা শিক্ষক</strong>। অঙ্কের ধাপ মিলিয়ে প্রথম ভুল ধাপটা ধরিয়ে দেয়, আগে hint দেয় — পুরো উত্তর পরে। ঘরের ল্যাব শেখায় রিকশা, নৌকা আর বর্ষা দিয়ে বিজ্ঞান। <strong>Internet ছাড়া, সস্তা ফোনে।</strong>",
+    heroCta: "▶ এখনই Tutor খোলো — ফ্রি",
+    b1: "✓ যাচাই করা উত্তর, মনগড়া নয়", b2: "✓ একবার খুললেই offline",
+    b3: "✓ আগে hint, পরে সমাধান", b4: "✓ বাংলা + Banglish + English",
+    labsH: "দুটি ল্যাব, একটাই লক্ষ্য — সত্যি শেখা",
+    lab1H: "ভুলের ল্যাব — Bhuler Lab",
+    lab1P: "নিজের অঙ্কের ধাপ লেখো। Vorniq বলবে কোন ধাপে প্রথম ভুল, কেন ভুল, আর পরের চেষ্টার জন্য hint। উত্তর কপি করা নয় — নিজে ঠিক করা।",
+    lab1Btn: "ভুলের ল্যাব খোলো", lab2H: "ঘরের ল্যাব — Ghorer Lab",
+    lab2P: "লোহার নৌকা ভাসে কেন? Load-shedding-এ ফ্যান ধীরে ঘোরে কেন? প্রতিদিনের জীবনের প্রশ্ন, সহজ বাংলায় ব্যাখ্যা, সঙ্গে ঘরে করার নিরাপদ পরীক্ষা।",
+    lab2Btn: "ঘরের ল্যাব খোলো", lab3H: "জিজ্ঞেস করো — সৎ উত্তর",
+    lab3P: "হিসাব নিয়ম দিয়ে, ধারণা যাচাই করা তালিকা থেকে। তালিকায় না থাকলে Vorniq বলবে “এটা এখনো আমার যাচাই করা তালিকায় নেই” — ভুল উত্তর বানাবে না।",
+    lab3Btn: "প্রশ্ন করো", demoH: "দেখো, ভুলটা কীভাবে ধরে",
+    demoProb: "<strong>অঙ্ক:</strong> 1/2 + 1/3 = ?",
+    demoStep: "ছাত্রের ধাপ: <span class=\"wrong\">1/2 + 1/3 = 2/5</span>",
+    demoHint: "❌ <strong>১ নম্বর ধাপেই ভুল।</strong> লবের সঙ্গে লব আর হরের সঙ্গে হর যোগ করা যায় না — হর বলে দেয় টুকরো কত বড়।<br>💡 <strong>Hint:</strong> আগে লসাগু দিয়ে হর সমান করো, তারপর শুধু লব যোগ করো।",
+    demoNote: "পুরো উত্তরটা Vorniq তখনই দেয়, যখন তুমি চাও। আগে নিজে চেষ্টা — এভাবেই শেখা থাকে।",
+    whyH: "কেন আরেকটা chatbot নয়?", thBig: "বড় AI chatbot",
+    r1a: "লাগবেই", r1b: "একবার খুললেই offline চলে",
+    r2h: "উত্তর", r2a: "সব বিষয়ে, মাঝে মাঝে ভুলও বানায়",
+    r2b: "শুধু যাচাই করা তালিকা; না জানলে বলে দেয়",
+    r3h: "শেখানো", r3a: "পুরো উত্তর দিয়ে দেয়",
+    r3b: "ভুল ধাপ ধরে, hint আগে, সমাধান পরে",
+    r4h: "কার জন্য", r4a: "সবার জন্য", r4b: "বাংলাদেশের ক্লাস ৬–১০, সস্তা ফোনের ছাত্র",
+    honestH: "সৎ হিসাব — আমরা যা দাবি করি না",
+    honest1: "Vorniq এখন ক্লাস ৬–১০-এর গণিত ও বিজ্ঞানের <strong>নির্দিষ্ট বিষয়ে</strong> সীমাবদ্ধ। সব প্রশ্নের উত্তর এর কাছে নেই।",
+    honest2: "এর ভেতরের ছোট model-টা (13.58M parameter, শূন্য থেকে বানানো) held-out পরীক্ষায় <strong>70/168</strong> — proof-of-concept মাত্র। তাই tutor-এর উত্তর model বানায় না; আসে যাচাই করা তালিকা আর নিয়ম-ভিত্তিক গণিত থেকে। Model-টা <a href=\"/demo\">Model Lab</a>-এ পরীক্ষামূলক হিসেবে খোলা আছে।",
+    honest3: "ব্যবহারকারী বা ফলাফলের কোনো সংখ্যা আমরা বানিয়ে বলি না। আসল ছাত্র দিয়ে পরীক্ষা চলছে।",
+    ctaH: "Internet ছাড়াই পড়া শুরু করো",
+    ctaP: "একবার খোলো, তারপর data শেষ হলেও Vorniq তোমার ফোনেই থাকবে।",
+    ctaBtn: "▶ Vorniq Tutor খোলো",
+    footBuilt: "<strong>Vorniq</strong> — Built by Md. Moinul Islam, Noakhali, Bangladesh · formerly MoinulLM (বর্ণ + IQ)",
+    footTeacher: "শিক্ষক বা অভিভাবক? আপনার ছাত্রদের দিয়ে Vorniq পরীক্ষা করে মতামত জানালে সেটাই হবে আমাদের সবচেয়ে বড় সাহায্য।"
+  }
+};
+var lang = "en";
+try { if (localStorage.getItem("vorniq-lang") === "bn") lang = "bn"; } catch (e) {}
+function applyLang(next) {
+  if (next === "en" || next === "bn") lang = next;
+  document.documentElement.lang = lang;
+  try { localStorage.setItem("vorniq-lang", lang); } catch (e) {}
+  var en = document.getElementById("langEn"), bn = document.getElementById("langBn");
+  en.classList.toggle("active", lang === "en");
+  bn.classList.toggle("active", lang === "bn");
+  en.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+  bn.setAttribute("aria-pressed", lang === "bn" ? "true" : "false");
+  document.querySelectorAll("[data-i18n]").forEach(function (el) {
+    el.textContent = STRINGS[lang][el.dataset.i18n] || STRINGS.en[el.dataset.i18n] || el.dataset.i18n;
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+    el.innerHTML = STRINGS[lang][el.dataset.i18nHtml] || STRINGS.en[el.dataset.i18nHtml] || el.dataset.i18nHtml;
+  });
+}
+document.getElementById("langEn").onclick = function () { applyLang("en"); };
+document.getElementById("langBn").onclick = function () { applyLang("bn"); };
+applyLang(lang);
+
 (function(){
 var theme=localStorage.getItem("vorniq-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
-function applyTheme(){document.documentElement.dataset.theme=theme;document.getElementById("themeBtn").textContent=theme==="dark"?"☀️ Light":"🌙 Dark";localStorage.setItem("vorniq-theme",theme)}
+function applyTheme(){document.documentElement.dataset.theme=theme;document.getElementById("themeBtn").innerHTML=theme==="dark"?"☀️ <span class=\"lbl\">Light</span>":"🌙 <span class=\"lbl\">Dark</span>";localStorage.setItem("vorniq-theme",theme)}
 document.getElementById("themeBtn").onclick=function(){theme=theme==="dark"?"light":"dark";applyTheme()};applyTheme();
 var anim=localStorage.getItem("vorniq-anim")!=="off";
 function applyAnim(){document.body.classList.toggle("anim-on",anim);document.body.classList.toggle("anim-off",!anim);document.getElementById("animBtn").textContent="Animations: "+(anim?"On":"Off");localStorage.setItem("vorniq-anim",anim?"on":"off")}

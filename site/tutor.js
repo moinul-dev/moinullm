@@ -154,10 +154,12 @@
   function solveMath(rawQuery) {
     var q = bnToAscii(rawQuery).trim();
     // percentage: "200 এর 15%" / "15% of 200" / "200 er 15%"
-    var m = q.match(/([\d.]+)\s*(?:এর|er|of)\s*([\d.]+)\s*%/) || q.match(/([\d.]+)\s*%\s*(?:of|এর|er)\s*([\d.]+)/);
+    var mA = q.match(/([\d.]+)\s*(?:এর|er|of)\s*([\d.]+)\s*%/);
+    var mB = mA ? null : q.match(/([\d.]+)\s*%\s*(?:of|এর|er)\s*([\d.]+)/);
+    var m = mA || mB;
     if (m) {
       var whole, pct;
-      if (/^\s*[\d.]+\s*%/.test(q)) { pct = parseFloat(m[1]); whole = parseFloat(m[2]); }
+      if (mB) { pct = parseFloat(m[1]); whole = parseFloat(m[2]); }
       else { whole = parseFloat(m[1]); pct = parseFloat(m[2]); }
       var ans = whole * pct / 100;
       return { kind: "percentage", answer: fmt(ans),
