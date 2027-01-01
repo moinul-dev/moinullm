@@ -172,8 +172,17 @@
     #sidebar{width:min(280px,85vw);flex:0 0 auto}
   }
 
-.theme-toggle{position:fixed;right:16px;bottom:176px;z-index:90;background:#1B2438;color:#F59E0B;border:2px dashed #F59E0B;
-border-radius:3px;font:700 13px ui-monospace,monospace;padding:9px 13px;cursor:pointer}
+.theme-toggle{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:40px;
+background:var(--panel);color:var(--text);border:1px solid var(--line);
+border-radius:999px;font:600 .85rem inherit;padding:8px 14px;cursor:pointer;white-space:nowrap}
+.theme-toggle:hover{border-color:var(--emerald);background:var(--panel2)}
+#topbar .home{flex:0 0 auto;white-space:nowrap}
+@media (max-width:480px){
+  #topbar{gap:8px;padding:8px 10px}
+  #model-name{font-size:1rem;gap:7px}
+  #model-name .ver{display:none}
+  .theme-toggle{padding:8px 11px}
+}
 html[data-theme=light]{--bg:#fbf7ea;--side:#f3ecd8;--panel:#fffdf4;--panel2:#f0e8d2;--line:#c9d2bd;
 --text:#22301f;--muted:#5c6b58;--faint:#6d7a66;--cyan:#256b4a;--emerald:#1e7a4a;--amber:#b35c09;--danger:#b3402a}
 html[data-theme=light] body{background:#fbf7ea;color:#22301f}
@@ -181,7 +190,8 @@ html[data-theme=light] .side-info{background:#fffdf4}
 html[data-theme=light] .recent .t,html[data-theme=light] .side-info .row span:last-child{color:#33443a}
 html[data-theme=light] #topbar,html[data-theme=light] .topbar{background:#f3ecd8!important;color:#22301f!important;border-bottom:1px solid #c9d2bd}
 html[data-theme=light] #topbar *,html[data-theme=light] .topbar *{color:#22301f!important}
-html[data-theme=light] .theme-toggle{background:#fffdf4;color:#1e4634;border-color:#1e4634}
+html[data-theme=light] .theme-toggle{background:#fffdf4;color:#1e4634;border-color:#c9d2bd}
+html[data-theme=light] .bubble{color:#E6EDF3}
 /* audit: contrast + tap targets */
 html[data-theme=light]{--faint:#55634f}
 html[data-theme=light] .card .k.en{color:#6d4fc2}
@@ -239,6 +249,7 @@ html[data-theme=dark] #ask-btn{background:#7fc79b;color:#04202b}
     <div id="model-name"><span id="dot" title="Model not loaded yet"></span> Vorniq <span class="ver">v1.0 · 13.6M</span></div>
     <div class="spacer"></div>
     <a class="home" href="./">Main site</a>
+    <button type="button" class="theme-toggle" aria-label="Switch colour theme" title="Light / dark">◐ <span>Dark</span></button>
   </div>
 
   <div id="scroll">
@@ -580,7 +591,6 @@ document.getElementById("overlay").addEventListener("click", () =>
 
 renderRecents();
 </script>
-<button type="button" class="theme-toggle" aria-label="Switch colour theme" title="Light / dark">◐ <span>Dark</span></button>
 <script>(function(){var b=document.querySelector('.theme-toggle');function s(){var d=document.documentElement.dataset.theme==='dark';b.querySelector('span').textContent=d?'Light':'Dark';b.setAttribute('aria-pressed',d?'true':'false');}s();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('theme',d);}catch(e){}s();});})();</script>
 </body>
 </html>
