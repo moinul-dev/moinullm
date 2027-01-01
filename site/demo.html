@@ -8,255 +8,133 @@
 <link rel="canonical" href="https://vorniq.moinulstudio.xyz/demo">
 <link rel="icon" href="favicon.svg">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#06231f">
+<meta name="theme-color" content="#07332b">
 <meta property="og:title" content="Vorniq Tutor — Offline Bangla Tutor for Class 6–10">
 <meta property="og:description" content="ভুলের ল্যাব + ঘরের ল্যাব। যাচাই করা উত্তর, internet ছাড়া সস্তা ফোনে চলে।">
 <meta property="og:image" content="https://vorniq.moinulstudio.xyz/og-image-v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f4faf7;--surface:#ffffff;--surface2:#e9f5ef;--text:#0b2620;--muted:#4c6a61;--border:#cfe5da;--accent:#0e9f7a;--accent2:#0b7ea8;--bad:#c0392b;--good:#0e7a4f;--shadow:0 10px 30px rgba(6,60,45,.10)}
-html[data-theme="dark"]{--bg:#06231f;--surface:#0a2f29;--surface2:#0e3a32;--text:#e8f6f0;--muted:#9fc4b6;--border:#175044;--accent:#2dd4a7;--accent2:#38bdf8;--bad:#f87171;--good:#34d399;--shadow:0 10px 30px rgba(0,0,0,.35)}
-*{box-sizing:border-box}
-body{margin:0;font-family:"Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-body.anim-off *,body.anim-off *::before,body.anim-off *::after{animation:none!important;transition:none!important}
-@media (prefers-reduced-motion:reduce){body:not(.anim-on) *,body:not(.anim-on) *::before,body:not(.anim-on) *::after{animation:none!important;transition:none!important}}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.wrap{max-width:1060px;margin:0 auto;padding:0 16px 64px}
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
-.nav{max-width:1060px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:1.25rem;color:var(--text);text-decoration:none}
-.logo img{width:34px;height:34px}
-.nav .sp{flex:1}
-.btn{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:7px 14px;font:inherit;font-size:.92rem;cursor:pointer;transition:transform .18s;text-decoration:none;display:inline-block}
-.btn:hover{transform:translateY(-1px)}
-.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;font-weight:600}
-html[data-theme="dark"] .btn.primary{color:#04231c}
-.hero{padding:38px 0 8px;animation:rise .6s ease both}
-.hero h1{font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.25;margin:.2em 0}
-.hero h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);max-width:720px;font-size:1.05rem}
-.badges{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-.badge{background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:4px 12px;font-size:.88rem}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 16px}
-.tab{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:14px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;transition:transform .18s}
-.tab:hover{transform:translateY(-2px)}
-.tab.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none}
-html[data-theme="dark"] .tab.active{color:#04231c}
-.panel{display:none;animation:rise .45s ease both}
-.panel.active{display:block}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px;box-shadow:var(--shadow);margin-bottom:16px}
-.card h2{margin-top:0}
-.muted{color:var(--muted)}
-.chips{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
-.chip{border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:999px;padding:4px 12px;font:inherit;font-size:.9rem;cursor:pointer}
-.chip.active{background:var(--accent);color:#fff;border:none}
-html[data-theme="dark"] .chip.active{color:#04231c}
-select,input[type="search"],input[type="text"],textarea{width:100%;font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:11px 13px}
-textarea{font-family:"IBM Plex Mono",monospace;min-height:110px;resize:vertical}
-label{font-weight:600;display:block;margin:14px 0 6px}
-.problem{font-size:1.15rem;font-weight:600;background:var(--surface2);border:1px dashed var(--border);border-radius:14px;padding:14px 16px}
-.result{border-radius:14px;padding:14px 16px;margin-top:14px;display:none}
-.result.show{display:block;animation:rise .35s ease both}
-.result.bad{background:color-mix(in srgb,var(--bad) 12%,var(--surface));border:1px solid var(--bad)}
-.result.good{background:color-mix(in srgb,var(--good) 12%,var(--surface));border:1px solid var(--good)}
-.result.info{background:var(--surface2);border:1px solid var(--border)}
-.mono{font-family:"IBM Plex Mono",monospace}
-.steps{margin:8px 0;padding-left:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.gcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;cursor:pointer;text-align:left;font:inherit;color:var(--text);transition:transform .18s}
-.gcard:hover{transform:translateY(-3px)}
-.gcard .q{font-weight:600;margin-top:8px}
-.gcard .a{display:none;margin-top:10px;color:var(--muted)}
-.gcard.open .a{display:block;animation:rise .3s ease both}
-.exp{background:var(--surface2);border-radius:10px;padding:9px 12px;margin-top:9px;font-size:.94rem}
-.quizstep{display:block;width:100%;text-align:left;margin:7px 0;font-family:"IBM Plex Mono",monospace;border-radius:12px}
-.row{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
-footer{border-top:1px solid var(--border);margin-top:36px;padding-top:22px;color:var(--muted);font-size:.95rem}
-.floaty{display:inline-block;animation:floaty 3.2s ease-in-out infinite}
-@media (max-width:480px){.card{padding:16px}.tab{padding:9px 12px;font-size:.95rem}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script>(function(){try{var t=localStorage.getItem("vorniq-theme")||localStorage.getItem("theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})();</script>
 </head>
-<body>
-<header><div class="nav">
-<a class="logo" href="/"><img src="logo.svg" alt="Vorniq logo">Vorniq</a>
-<span class="badge" id="netBadge">● online</span>
-<div class="sp"></div>
-<button class="btn" id="animBtn" type="button">Animations: On</button>
-<button class="btn" id="themeBtn" type="button">🌙 Dark</button>
-<a class="btn" href="/">Homepage</a>
-</div></header>
-<div class="wrap">
-<section class="hero">
-<span class="badge floaty">ক্লাস ৬–১০ · গণিত + বিজ্ঞান · বাংলা</span>
-<h1>উত্তর মুখস্থ নয়,<br><span class="grad">ভুলটা কোথায় — সেটাই শেখো।</span></h1>
-<p>Vorniq তোমার অঙ্কের ধাপ মিলিয়ে <strong>প্রথম ভুল ধাপটা</strong> ধরিয়ে দেয়, আগে hint দেয়, পুরো উত্তর পরে। ঘরের ল্যাব প্রতিদিনের জীবন দিয়ে বিজ্ঞান বোঝায়। সব উত্তর যাচাই করা তালিকা থেকে — মনগড়া উত্তর নেই। একবার খুললেই <strong>internet ছাড়া, সস্তা ফোনে</strong> চলবে।</p>
-<div class="badges">
-<span class="badge">✓ যাচাই করা উত্তর</span><span class="badge">✓ Offline চলে</span>
-<span class="badge">✓ আগে hint, পরে সমাধান</span><span class="badge" id="countBadge">content লোড হচ্ছে…</span>
-</div>
-</section>
-<nav class="tabs" role="tablist">
-<button class="tab active" data-tab="bhuler" type="button">🔍 ভুলের ল্যাব</button>
-<button class="tab" data-tab="ghorer" type="button">🏠 ঘরের ল্যাব</button>
-<button class="tab" data-tab="ask" type="button">💬 জিজ্ঞেস করো</button>
-<button class="tab" data-tab="model" type="button">🧪 Model Lab</button>
-</nav>
-<section class="panel active" id="panel-bhuler">
-<div class="card">
-<h2>🔍 ভুলের ল্যাব — Bhuler Lab</h2>
-<p class="muted">একটা অঙ্ক বেছে নাও, নিজের ধাপগুলো এক লাইনে একটা করে লেখো। Vorniq বলবে কোন ধাপে প্রথম ভুল হলো আর কেন।</p>
-<div class="chips" id="topicChips"></div>
-<label for="scenarioSel">অঙ্ক বেছে নাও</label>
-<select id="scenarioSel"></select>
-<p class="problem" id="problemText" style="margin-top:14px"></p>
-<div class="row">
-<button class="btn primary" id="modeSolve" type="button">✍️ নিজে করে ধাপ মেলাও</button>
-<button class="btn" id="modeQuiz" type="button">🎯 ভুল ধাপ খুঁজো (quiz)</button>
-</div>
-<div id="solveBox">
-<label for="stepsInput">তোমার ধাপগুলো (এক লাইনে এক ধাপ, যেমন: 1/2 + 1/3 = 3/6 + 2/6)</label>
-<textarea id="stepsInput" placeholder="এখানে ধাপ লেখো…"></textarea>
-<div class="row">
-<button class="btn primary" id="checkBtn" type="button">ধাপ মেলাও</button>
-<button class="btn" id="hintBtn" type="button">💡 Hint দাও</button>
-<button class="btn" id="solutionBtn" type="button">পুরো সমাধান দেখাও</button>
-</div>
-</div>
-<div id="quizBox" style="display:none">
-<p><strong>নিচের ধাপগুলোর একটায় ভুল আছে। কোনটা?</strong></p>
-<div id="quizSteps"></div>
-</div>
-<div class="result" id="bhulerResult" role="status"></div>
-</div>
-</section>
-<section class="panel" id="panel-ghorer">
-<div class="card">
-<h2>🏠 ঘরের ল্যাব — Ghorer Lab</h2>
-<p class="muted">রিকশা, নৌকা, বর্ষা, load-shedding — প্রতিদিনের জীবন দিয়েই বিজ্ঞান। কার্ডে চাপ দিলে ব্যাখ্যা আর ঘরে করার পরীক্ষা দেখবে।</p>
-<input type="search" id="ghorerSearch" placeholder="খুঁজো: নৌকা / nouka / বৃষ্টি / fan…">
-<div class="grid" id="ghorerGrid" style="margin-top:16px"></div>
-<p class="muted" id="ghorerEmpty" style="display:none">এই খোঁজে কিছু পেলাম না। অন্য শব্দে খুঁজে দেখো।</p>
-</div>
-</section>
-<section class="panel" id="panel-ask">
-<div class="card">
-<h2>💬 জিজ্ঞেস করো</h2>
-<p class="muted">গণিতের হিসাব নিয়ম দিয়ে করে দেব, বিজ্ঞান-গণিতের ধারণা যাচাই করা তালিকা থেকে বলব। তালিকায় না থাকলে সৎভাবে বলব — মনগড়া উত্তর দেব না।</p>
-<label for="askInput">প্রশ্ন লেখো (বাংলা / Banglish / English)</label>
-<input type="text" id="askInput" placeholder="যেমন: 200 এর 15% কত? অথবা নৌকা ভাসে কেন?">
-<div class="chips" id="askChips"></div>
-<div class="row"><button class="btn primary" id="askBtn" type="button">উত্তর দাও</button></div>
-<div class="result" id="askResult" role="status"></div>
-</div>
-</section>
-<section class="panel" id="panel-model">
-<div class="card">
-<h2>🧪 Model Lab — আসল ছোট model-টা</h2>
-<p>Vorniq শুরু হয়েছিল Moinul-এর নিজের হাতে শূন্য থেকে বানানো <strong>13.58M parameter</strong>-এর ছোট Bangla transformer দিয়ে। সৎ হিসাব: held-out পরীক্ষায় এর score <strong>70/168</strong> — মানে এটা এখনো proof-of-concept, নির্ভরযোগ্য শিক্ষক নয়। তাই tutor-এর উত্তর আসে যাচাই করা তালিকা আর নিয়ম-ভিত্তিক গণিত থেকে, model থেকে নয়।</p>
-<p class="muted">Model-টা নিজে চালিয়ে দেখতে চাইলে খোলো — প্রথমবার প্রায় 26MB download হবে, তারপর ফোনেই চলবে। এর উত্তর <strong>পরীক্ষামূলক ও যাচাই করা নয়</strong>।</p>
-<div class="row"><a class="btn primary" href="model-lab">Model Lab খোলো (26MB)</a></div>
-</div>
-<div class="card">
-<h2>সৎ সীমাবদ্ধতা</h2>
-<ul>
-<li>এখন ক্লাস ৬–১০-এর গণিত ও বিজ্ঞানের নির্দিষ্ট বিষয়েই সীমাবদ্ধ — সব প্রশ্নের উত্তর নেই।</li>
-<li>তালিকার বাইরের প্রশ্নে Vorniq উত্তর বানাবে না, সেটা বলেই দেবে।</li>
-<li>কোনো ব্যবহারকারী-সংখ্যা বা ফলাফলের দাবি আমরা করি না — আসল ছাত্র দিয়ে পরীক্ষা চলছে।</li>
-</ul>
-</div>
-</section>
-<footer>
-<p><strong>Vorniq</strong> — Built by Md. Moinul Islam, Noakhali, Bangladesh · formerly MoinulLM</p>
-<p>প্রশ্ন বা মতামত? <a href="https://wa.me/8801618043931?text=Hi%20Moinul%21%20I%20saw%20Vorniq%20and%20I%20have%20a%20question%20about%20it.">WhatsApp</a> · <a href="mailto:hello@moinulstudio.xyz?subject=Question%20about%20Vorniq">hello@moinulstudio.xyz</a> · <a href="https://github.com/moinul-dev/vorniq">GitHub</a></p>
-</footer>
+<body data-default-mode="bhuler">
+<div id="app">
+<div id="overlay"></div>
+
+<aside id="sidebar" aria-label="Vorniq navigation">
+  <div class="brand">
+    <img src="logo.svg" alt="Vorniq logo">
+    <div>
+      <div class="name">Vor<span>niq</span></div>
+      <div class="tag">অফলাইন বাংলা শিক্ষক · ক্লাস ৬–১০</div>
+    </div>
+  </div>
+
+  <button id="new-session" type="button"><span class="plus">＋</span> নতুন session</button>
+
+  <h2 class="side-h">শেখার ধরন</h2>
+  <nav class="mode-nav" id="modeNav">
+    <button type="button" class="mode-btn" data-mode="bhuler"><span class="ic">🔍</span><span>ভুলের ল্যাব<small>অঙ্কের প্রথম ভুল ধাপ ধরিয়ে দেয়</small></span></button>
+    <button type="button" class="mode-btn" data-mode="ghorer"><span class="ic">🏠</span><span>ঘরের ল্যাব<small>প্রতিদিনের জীবন দিয়ে বিজ্ঞান</small></span></button>
+    <button type="button" class="mode-btn" data-mode="ask"><span class="ic">💬</span><span>জিজ্ঞেস করো<small>যাচাই করা উত্তর · নিয়মে হিসাব</small></span></button>
+    <button type="button" class="mode-btn" data-mode="model"><span class="ic">🧪</span><span>Model Lab<small>আসল ছোট model · পরীক্ষামূলক</small></span></button>
+  </nav>
+
+  <h2 class="side-h">আগের session</h2>
+  <div id="recents"></div>
+
+  <div class="side-info">
+    <div class="row"><span>Model</span><span>13.58M parameter</span></div>
+    <div class="row"><span>Held-out score</span><span>70/168</span></div>
+    <div class="row"><span>অবস্থা</span><span>proof-of-concept</span></div>
+    <div class="row"><span>চলে</span><span>offline · সস্তা ফোনে</span></div>
+    <p style="margin:9px 0 0">Tutor-এর উত্তর আসে <b>যাচাই করা তালিকা</b> আর নিয়ম-ভিত্তিক গণিত থেকে — model মনগড়া উত্তর বানায় না। কোনো user/revenue-র দাবি নেই।</p>
+  </div>
+
+  <div class="side-foot">
+    Built by <b style="color:#dff5ec">Md. Moinul Islam</b>, Noakhali<br>
+    <a href="/">← Homepage</a> · <a href="https://github.com/moinul-dev/vorniq">GitHub</a><br>
+    <a href="https://wa.me/8801618043931?text=Hi%20Moinul%21%20I%20saw%20Vorniq%20and%20I%20have%20a%20question%20about%20it.">WhatsApp</a> ·
+    <a href="mailto:hello@moinulstudio.xyz?subject=Question%20about%20Vorniq">hello@moinulstudio.xyz</a>
+  </div>
+</aside>
+
+<main id="main">
+  <div id="topbar">
+    <button id="menu-btn" type="button" aria-label="Menu খোলো">☰</button>
+    <div id="mode-title"><span id="dot" title="লোড হচ্ছে"></span><span id="modeName">Vorniq</span><span class="sub" id="modeSub"></span></div>
+    <div class="spacer"></div>
+    <button class="pill-btn" id="animBtn" type="button">Animations: On</button>
+    <a class="pill-btn" id="homeBtn" href="/">Main site</a>
+    <button class="pill-btn" id="themeBtn" type="button" aria-label="Light / dark বদলাও">🌙 Dark</button>
+  </div>
+
+  <div id="scroll">
+    <div class="col">
+      <section id="empty">
+        <img src="logo.svg" alt="Vorniq logo">
+        <h1>আসসালামু আলাইকুম! আমি <span class="grad">Vorniq</span></h1>
+        <p>উত্তর মুখস্থ নয় — <strong>ভুলটা কোথায়, সেটাই শেখো।</strong> ভুলের ল্যাব অঙ্কের প্রথম ভুল ধাপ ধরিয়ে দেয়, ঘরের ল্যাব প্রতিদিনের জীবন দিয়ে বিজ্ঞান বোঝায়। সব উত্তর যাচাই করা তালিকা থেকে, একবার খুললেই internet ছাড়া চলবে।</p>
+        <div class="badges">
+          <span class="badge">✓ যাচাই করা উত্তর</span><span class="badge">✓ Offline চলে</span>
+          <span class="badge">✓ আগে hint, পরে সমাধান</span><span class="badge" id="countBadge">content লোড হচ্ছে…</span>
+        </div>
+        <div class="cards" id="suggestions"></div>
+      </section>
+
+      <section class="panel" id="panel-bhuler">
+        <div class="card">
+          <h2>🔍 ভুলের ল্যাব — Bhuler Lab</h2>
+          <p class="muted">একটা অঙ্ক বেছে নাও, তারপর নিচের বাক্সে নিজের ধাপগুলো এক লাইনে একটা করে লিখে ↑ চাপো। Vorniq বলবে কোন ধাপে প্রথম ভুল হলো আর কেন।</p>
+          <div class="chips" id="topicChips"></div>
+          <label for="scenarioSel">অঙ্ক বেছে নাও</label>
+          <select id="scenarioSel"></select>
+          <p class="problem" id="problemText"></p>
+          <div class="row">
+            <button class="btn primary" id="modeSolve" type="button">✍️ নিজে করে ধাপ মেলাও</button>
+            <button class="btn" id="modeQuiz" type="button">🎯 ভুল ধাপ খুঁজো (quiz)</button>
+            <button class="btn" id="hintBtn" type="button">💡 Hint দাও</button>
+            <button class="btn" id="solutionBtn" type="button">পুরো সমাধান দেখাও</button>
+          </div>
+          <div id="quizBox" style="display:none">
+            <p><strong>নিচের ধাপগুলোর একটায় ভুল আছে। কোনটা?</strong></p>
+            <div id="quizSteps"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-ghorer">
+        <div class="card">
+          <h2>🏠 ঘরের ল্যাব — Ghorer Lab</h2>
+          <p class="muted">রিকশা, নৌকা, বর্ষা, load-shedding — প্রতিদিনের জীবন দিয়েই বিজ্ঞান। কার্ডে চাপ দিলে ব্যাখ্যা আর ঘরে করার পরীক্ষা দেখবে। নিচের বাক্সে লিখেও খুঁজতে পারো।</p>
+          <input type="search" id="ghorerSearch" placeholder="খুঁজো: নৌকা / nouka / বৃষ্টি / fan…" aria-label="ঘরের ল্যাব খুঁজো">
+          <div class="grid" id="ghorerGrid"></div>
+          <p class="muted" id="ghorerEmpty" style="display:none">এই খোঁজে কিছু পেলাম না। অন্য শব্দে খুঁজে দেখো।</p>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-model">
+        <div class="notice">🧪 <strong>Model Lab — পরীক্ষামূলক:</strong> এটা Moinul-এর নিজের হাতে শূন্য থেকে বানানো <strong>13.58M parameter</strong> ছোট Bangla model, held-out পরীক্ষায় <strong>70/168</strong> — proof-of-concept মাত্র, এর উত্তর যাচাই করা নয়, ভুল হতে পারে। প্রথম প্রশ্নে প্রায় <strong>26MB</strong> download হবে (Wi-Fi ভালো), তারপর ফোনেই চলবে। আসল শিক্ষক হলো ভুলের ল্যাব + ঘরের ল্যাব।</div>
+      </section>
+
+      <div id="chat" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div id="composer-wrap">
+    <div class="composer-col">
+      <form id="composer">
+        <textarea id="q" rows="1" aria-label="Vorniq-কে লেখো" placeholder="Vorniq-কে লেখো…" autocomplete="off"></textarea>
+        <button id="send-btn" type="submit" aria-label="পাঠাও">↑</button>
+      </form>
+      <p id="status"></p>
+      <p class="honest"><b>সৎ নোট:</b> Tutor-এর উত্তর যাচাই করা তালিকা ও নিয়ম-ভিত্তিক গণিত থেকে আসে; তালিকার বাইরে Vorniq উত্তর বানাবে না। Model Lab পরীক্ষামূলক (13.58M, 70/168)। Session শুধু এই browser-এই থাকে।</p>
+    </div>
+  </div>
+</main>
 </div>
 <script src="tutor.js"></script>
-<script>
-(function(){
-"use strict";
-var T=window.VorniqTutor,banks={bhuler:[],ghorer:[],concepts:[]},current=null,quizAnswer=-1,quizMistake=null;
-function $(id){return document.getElementById(id)}
-function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-var theme=localStorage.getItem("vorniq-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
-function applyTheme(){document.documentElement.dataset.theme=theme;$("themeBtn").textContent=theme==="dark"?"☀️ Light":"🌙 Dark";localStorage.setItem("vorniq-theme",theme)}
-$("themeBtn").onclick=function(){theme=theme==="dark"?"light":"dark";applyTheme()};applyTheme();
-var anim=localStorage.getItem("vorniq-anim")!=="off";
-function applyAnim(){document.body.classList.toggle("anim-on",anim);document.body.classList.toggle("anim-off",!anim);$("animBtn").textContent="Animations: "+(anim?"On":"Off");localStorage.setItem("vorniq-anim",anim?"on":"off")}
-$("animBtn").onclick=function(){anim=!anim;applyAnim()};applyAnim();
-function net(){$("netBadge").textContent=navigator.onLine?"● online":"● offline — তবু চলছে ✓"}
-addEventListener("online",net);addEventListener("offline",net);net();
-document.querySelectorAll(".tab").forEach(function(t){t.onclick=function(){
-document.querySelectorAll(".tab").forEach(function(x){x.classList.remove("active")});
-document.querySelectorAll(".panel").forEach(function(x){x.classList.remove("active")});
-t.classList.add("active");$("panel-"+t.dataset.tab).classList.add("active");}});
-function loadJson(p){return fetch(p).then(function(r){if(!r.ok)throw new Error(p);return r.json()})}
-Promise.all([loadJson("content/bhuler-lab.json"),loadJson("content/ghorer-lab.json"),loadJson("content/concepts.json")])
-.then(function(r){banks.bhuler=r[0];banks.ghorer=r[1];banks.concepts=r[2];
-$("countBadge").textContent="✓ "+banks.bhuler.length+"টি ভুলের অঙ্ক · "+banks.ghorer.length+"টি ঘরের ল্যাব · "+banks.concepts.length+"টি ধারণা";
-initBhuler();renderGhorer("");})
-.catch(function(){$("countBadge").textContent="content লোড হয়নি — internet দিয়ে একবার খোলো";});
-var TOPICS={all:"সব",fractions:"ভগ্নাংশ",percentage:"শতকরা",algebra:"বীজগণিত",geometry:"জ্যামিতি",ratio:"অনুপাত",integers:"পূর্ণসংখ্যা",arithmetic:"পাটিগণিত"};
-var topic="all";
-function initBhuler(){
-$("topicChips").innerHTML=Object.keys(TOPICS).map(function(k){return '<button type="button" class="chip'+(k===topic?" active":"")+'" data-topic="'+k+'">'+TOPICS[k]+"</button>"}).join("");
-$("topicChips").querySelectorAll(".chip").forEach(function(c){c.onclick=function(){topic=c.dataset.topic;initBhuler()}});
-var list=banks.bhuler.filter(function(s){return topic==="all"||s.topic===topic});
-$("scenarioSel").innerHTML=list.map(function(s){return '<option value="'+esc(s.id)+'">['+esc(s.classBand)+"] "+esc(s.title_bn)+"</option>"}).join("");
-if(list.length){$("scenarioSel").value=list[0].id;setScenario(list[0].id)}}
-function setScenario(id){current=banks.bhuler.filter(function(s){return s.id===id})[0]||null;if(!current)return;
-$("problemText").textContent=current.problem_bn;$("stepsInput").value="";hideResult($("bhulerResult"));buildQuiz();}
-$("scenarioSel").onchange=function(){setScenario(this.value)};
-function showResult(el,kind,html){el.className="result show "+kind;el.innerHTML=html}
-function hideResult(el){el.className="result";el.innerHTML=""}
-$("checkBtn").onclick=function(){if(!current)return;
-var r=T.checkSteps(current,$("stepsInput").value.split("\n")),el=$("bhulerResult");
-if(r.status==="empty")showResult(el,"info","আগে তোমার ধাপগুলো লেখো — এক লাইনে এক ধাপ।");
-else if(r.status==="correct")showResult(el,"good","🎉 <strong>সব ধাপ ঠিক!</strong> উত্তর: <span class='mono'>"+esc(current.finalAnswer)+"</span>। নিজে পেরেছ — এটাই আসল শেখা।");
-else if(r.status==="incomplete")showResult(el,"info","এখন পর্যন্ত <strong>"+r.doneSteps+"টি ধাপ ঠিক</strong> ("+r.totalSteps+"টির মধ্যে)। পরের ধাপটা নিজে চেষ্টা করো, আটকালে Hint নাও।");
-else if(r.status==="mistake")showResult(el,"bad","❌ <strong>"+(r.stepIndex+1)+" নম্বর ধাপে ভুল:</strong> <span class='mono'>"+esc(r.studentStep)+"</span><br><br><strong>কেন ভুল:</strong> "+esc(r.mistake.why_bn)+"<br><strong>💡 Hint:</strong> "+esc(r.mistake.hint_bn)+"<br><br>ধাপটা ঠিক করে আবার মেলাও।");
-else if(r.status==="skipped")showResult(el,"info","তুমি একটা ধাপ <strong>বাদ দিয়ে</strong> এগিয়ে গেছ ("+(r.stepIndex+1)+" নম্বর ধাপে)। পরীক্ষায় ধাপ বাদ দিলে নম্বর কাটে — মাঝের ধাপটা লেখো।");
-else if(r.status==="extra")showResult(el,"info","সমাধান শেষ হওয়ার পরেও একটা ধাপ লিখেছ: <span class='mono'>"+esc(r.studentStep)+"</span>। ওটা দরকার নেই।");
-else showResult(el,"bad","❌ <strong>"+(r.stepIndex+1)+" নম্বর ধাপটা মিলছে না:</strong> <span class='mono'>"+esc(r.studentStep)+"</span><br>এই ভুলটা আমার চেনা তালিকায় নেই, তাই কারণ বানিয়ে বলব না। Hint নিয়ে আবার চেষ্টা করো, বা পুরো সমাধান দেখে মিলিয়ে নাও।");};
-$("hintBtn").onclick=function(){if(!current)return;
-var done=$("stepsInput").value.split("\n").filter(function(s){return s.trim()}).length;
-var next=current.correctSteps[Math.min(done,current.correctSteps.length-1)];
-var m=current.mistakes&&current.mistakes[0];
-showResult($("bhulerResult"),"info","💡 <strong>Hint:</strong> "+esc(m?m.hint_bn:"ধাপে ধাপে এগোও।")+"<br><span class='muted'>পরের ধাপের শুরুটা এমন হবে: <span class='mono'>"+esc(String(next).slice(0,18))+"…</span></span>");};
-$("solutionBtn").onclick=function(){if(!current)return;
-showResult($("bhulerResult"),"info","<strong>পুরো সমাধান:</strong><ol class='steps'>"+current.correctSteps.map(function(s){return "<li class='mono'>"+esc(s)+"</li>"}).join("")+"</ol>উত্তর: <strong class='mono'>"+esc(current.finalAnswer)+"</strong><br><span class='muted'>এবার না দেখে নিজে আবার করো — তাহলেই শেখা হবে।</span>");};
-function buildQuiz(){if(!current||!current.mistakes||!current.mistakes.length){$("quizSteps").innerHTML="";return}
-quizMistake=current.mistakes[0];var steps=current.correctSteps.slice();
-var pos=Math.max(0,steps.length-1);steps.splice(pos,0,quizMistake.wrongStep);quizAnswer=pos;
-$("quizSteps").innerHTML=steps.map(function(s,i){return '<button type="button" class="btn quizstep" data-i="'+i+'">ধাপ '+(i+1)+": "+esc(s)+"</button>"}).join("");
-$("quizSteps").querySelectorAll(".quizstep").forEach(function(b){b.onclick=function(){var i=+b.dataset.i,el=$("bhulerResult");
-if(i===quizAnswer)showResult(el,"good","🎯 <strong>ঠিক ধরেছ!</strong> এই ধাপটাই ভুল।<br><strong>কেন:</strong> "+esc(quizMistake.why_bn)+"<br><strong>💡 Hint:</strong> "+esc(quizMistake.hint_bn));
-else showResult(el,"bad","না, এই ধাপটা ঠিক আছে। আবার ভাবো — কোন ধাপে নিয়ম ভাঙল?");}});}
-$("modeSolve").onclick=function(){$("solveBox").style.display="";$("quizBox").style.display="none";hideResult($("bhulerResult"))};
-$("modeQuiz").onclick=function(){$("solveBox").style.display="none";$("quizBox").style.display="";hideResult($("bhulerResult"));buildQuiz()};
-function renderGhorer(q){var items=q?T.searchBank(banks.ghorer,q,60).map(function(r){return r.item}):banks.ghorer;
-$("ghorerEmpty").style.display=items.length?"none":"";
-$("ghorerGrid").innerHTML=items.map(function(g){return '<button type="button" class="gcard"><span class="badge">'+esc(g.classBand)+'</span> <span class="badge">'+esc(g.concept)+'</span><div class="q">'+esc(g.question_bn)+'</div><div class="a">'+esc(g.answer_bn)+(g.experiment_bn?'<div class="exp">🧪 <strong>ঘরে পরীক্ষা:</strong> '+esc(g.experiment_bn)+"</div>":"")+"</div></button>"}).join("");
-$("ghorerGrid").querySelectorAll(".gcard").forEach(function(c){c.onclick=function(){c.classList.toggle("open")}});}
-$("ghorerSearch").addEventListener("input",function(){renderGhorer(this.value.trim())});
-["200 এর 15% কত?","2x+6=20","নৌকা ভাসে কেন?","শতকরা মানে কী?","(a+b)² সূত্র কেন?"].forEach(function(q){
-var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=q;
-b.onclick=function(){$("askInput").value=q;doAsk()};$("askChips").appendChild(b);});
-function doAsk(){var q=$("askInput").value.trim(),el=$("askResult");
-if(!q){showResult(el,"info","আগে প্রশ্নটা লেখো।");return}
-var r=T.ask(q,banks);
-if(r.source==="math"){if(r.math.kind==="error")showResult(el,"bad","⚠️ "+esc(r.math.steps_bn[0]));
-else showResult(el,"good","🧮 <strong>নিয়ম দিয়ে হিসাব:</strong><ol class='steps'>"+r.math.steps_bn.map(function(s){return "<li class='mono'>"+esc(s)+"</li>"}).join("")+"</ol>");}
-else if(r.source==="verified"){var it=r.hits[0].item;var title=it.question_bn||it.title_bn||"",ans=it.answer_bn||"";
-if(!ans&&it.correctSteps)ans="এটা ভুলের ল্যাবের অঙ্ক: "+it.problem_bn+" — ভুলের ল্যাব ট্যাবে গিয়ে ধাপ মেলাও। উত্তর: "+it.finalAnswer;
-showResult(el,"good","✓ <strong>যাচাই করা তালিকা থেকে:</strong><br><strong>"+esc(title)+"</strong><br>"+esc(ans)+(it.experiment_bn?'<div class="exp">🧪 '+esc(it.experiment_bn)+"</div>":""));}
-else showResult(el,"info","🤔 "+esc(r.message_bn));}
-$("askBtn").onclick=doAsk;
-$("askInput").addEventListener("keydown",function(e){if(e.key==="Enter")doAsk()});
-if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
-})();
-</script>
+<script src="app.js"></script>
 </body>
 </html>

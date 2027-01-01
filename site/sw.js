@@ -1,7 +1,8 @@
-/* Vorniq offline PWA — tutor shell + verified content cached; model NOT cached here. */
-const CACHE = "vorniq-tutor-v1";
+/* Vorniq offline PWA — app shell + verified content cached; model NOT cached here. */
+const CACHE = "vorniq-app-v2";
 const ASSETS = [
-  "/", "/index.html", "/demo", "/demo.html", "/tutor.js",
+  "/", "/index.html", "/demo", "/demo.html", "/model-lab", "/model-lab.html",
+  "/app.css", "/app.js", "/tutor.js",
   "/content/bhuler-lab.json", "/content/ghorer-lab.json", "/content/concepts.json",
   "/manifest.webmanifest", "/favicon.svg", "/logo.svg"
 ];
@@ -16,7 +17,7 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
   const url = new URL(e.request.url);
-  if (url.origin !== self.location.origin) return; // fonts/model: network, browser cache handles
+  if (url.origin !== self.location.origin) return;
   e.respondWith(
     caches.match(e.request, { ignoreSearch: true }).then((hit) => {
       const net = fetch(e.request).then((res) => {
