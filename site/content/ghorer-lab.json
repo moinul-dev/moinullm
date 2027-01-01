@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "GL-001",
+    "topic": "rickshaw",
+    "classBand": "6-8",
+    "question_bn": "রিকশার প্যাডেল ঘোরালে চাকা কেন ঘোরে?",
+    "answer_bn": "পায়ের বল প্যাডেল ও ক্র্যাঙ্ক ঘোরায়। চেইন সেই ঘূর্ণন পেছনের চাকার গিয়ারে পৌঁছে দেয়। টায়ার ও রাস্তার ঘর্ষণ রিকশাকে সামনে এগিয়ে নেয়।",
+    "question_banglish": "Rickshaw er pedal ghorale chaka keno ghore?",
+    "answer_banglish": "Payer bol pedal o crank ghoray. Chain sei ghurnon pechoner chakar gear-e pouchay. Tyre o rastar ghorshon rickshaw-ke shamne egiye ney.",
+    "concept": "Force transmission / বল সঞ্চালন",
+    "experiment_bn": "বন্ধুকে রিকশা ধরে রাখতে বলো, নিজে প্যাডেল আস্তে ঘুরিয়ে চেইন ও পেছনের চাকা একসঙ্গে ঘুরতে দেখো। রাস্তায় চলন্ত রিকশায় এই পরীক্ষা করবে না।",
+    "keywords": [
+      "রিকশা",
+      "প্যাডেল",
+      "চেইন",
+      "rickshaw",
+      "pedal",
+      "chain"
+    ]
+  },
+  {
+    "id": "GL-002",
+    "topic": "boat",
+    "classBand": "6-8",
+    "question_bn": "লোহার নৌকা পানিতে ভাসে কেন, লোহার টুকরো ডুবে যায় কেন?",
+    "answer_bn": "নৌকার আকার বড় বলে সে অনেক পানি সরায়। সরানো পানি ঊর্ধ্বমুখী প্লবতা বল দেয়। প্লবতা ওজনের সমান হলে নৌকা ভাসে, ছোট টুকরো কম পানি সরায় বলে ডুবে যায়।",
+    "question_banglish": "Lohar nouka panite bhashe keno, lohar tukro dube jay keno?",
+    "answer_banglish": "Noukar akar boro bole se onek pani soray. Sorano pani urdhomukhi plobota bol dey. Plobota ojoner soman hole nouka bhashe, chhoto tukro kom pani soray bole dube jay.",
+    "concept": "Buoyancy / প্লবতা",
+    "experiment_bn": "বাটির পানিতে অ্যালুমিনিয়াম ফয়েল প্রথমে বল বানিয়ে, পরে নৌকার মতো বাটি আকারে ভাসিয়ে দেখো কোনটি বেশি কয়েন ধরে রাখতে পারে।",
+    "keywords": [
+      "নৌকা",
+      "ভাসা",
+      "প্লবতা",
+      "nouka",
+      "boat",
+      "buoyancy"
+    ]
+  },
+  {
+    "id": "GL-003",
+    "topic": "boat",
+    "classBand": "9-10",
+    "question_bn": "স্রোতের বিপরীতে নৌকা ধীরে যায় কেন?",
+    "answer_bn": "নৌকার নিজের বেগ সামনের দিকে কাজ করে, স্রোতের বেগ উল্টো দিকে কাজ করে। তাই পাড়ের সাপেক্ষে মোট বেগ হয় নৌকার বেগ বিয়োগ স্রোতের বেগ। স্রোতের দিকে গেলে দুই বেগ যোগ হয়।",
+    "question_banglish": "Sroter biporite nouka dhire jay keno?",
+    "answer_banglish": "Noukar nijer beg shamner dike kaj kore, sroter beg ulto dike kaj kore. Tai parer sapekkhe mot beg hoy noukar beg biyog sroter beg. Sroter dike gele dui beg jog hoy.",
+    "concept": "Relative velocity / আপেক্ষিক বেগ",
+    "experiment_bn": "বড় গামলার পানিতে হালকা খেলনা নৌকা রেখে একদিক থেকে আস্তে পানি নাড়িয়ে স্রোত বানাও, নৌকার গতি লক্ষ্য করো।",
+    "keywords": [
+      "নৌকা",
+      "স্রোত",
+      "আপেক্ষিক বেগ",
+      "nouka",
+      "srot",
+      "relative velocity"
+    ]
+  },
+  {
+    "id": "GL-004",
+    "topic": "monsoon rain",
+    "classBand": "6-8",
+    "question_bn": "বর্ষায় বাংলাদেশে এত বৃষ্টি হয় কেন?",
+    "answer_bn": "গরমে বঙ্গোপসাগরের পানি বাষ্প হয়ে ওপরে ওঠে। আর্দ্র বাতাস স্থলের দিকে এসে ঠান্ডা হলে বাষ্প ঘনীভূত হয়ে মেঘ তৈরি করে। মেঘের ফোঁটা বড় ও ভারী হলে বৃষ্টি হয়ে ঝরে।",
+    "question_banglish": "Borshay Bangladeshe eto brishti hoy keno?",
+    "answer_banglish": "Gorome Bongoposagorer pani bashpo hoye opore othe. Ardho batash stholer dike eshe thanda hole bashpo ghonibhuto hoye megh toiri kore. Megher phota boro o bhari hole brishti hoye jhore.",
+    "concept": "Water cycle and monsoon / পানিচক্র ও মৌসুমি বায়ু",
+    "experiment_bn": "স্বচ্ছ গ্লাসে কুসুম গরম পানি রেখে ওপরে ঠান্ডা পানিভরা প্লেট ধরো। প্লেটের নিচে ফোঁটা জমা দেখো; ফুটন্ত পানি ব্যবহার করবে না।",
+    "keywords": [
+      "বর্ষা",
+      "বৃষ্টি",
+      "মেঘ",
+      "borsha",
+      "brishti",
+      "monsoon",
+      "rain"
+    ]
+  },
+  {
+    "id": "GL-005",
+    "topic": "monsoon rain",
+    "classBand": "6-8",
+    "question_bn": "বৃষ্টির আগে বাতাসে গুমোট গরম লাগে কেন?",
+    "answer_bn": "বৃষ্টির আগে বাতাসে জলীয় বাষ্প বেশি থাকে, অর্থাৎ আর্দ্রতা বেশি। আর্দ্র বাতাসে ঘাম সহজে বাষ্পীভূত হতে পারে না। তাই শরীর ঠান্ডা হতে পারে না এবং গুমোট লাগে।",
+    "question_banglish": "Brishtir age batashe gumot gorom lage keno?",
+    "answer_banglish": "Brishtir age batashe joliyo bashpo beshi thake, orthat ardrota beshi. Ardho batashe gham shohoje bashpibhuto hote pare na. Tai shorir thanda hote pare na ebong gumot lage.",
+    "concept": "Humidity / আর্দ্রতা",
+    "experiment_bn": "দুটি ভেজা কাপড়ের একটি ফ্যানের বাতাসে ও একটি বদ্ধ জায়গায় রেখে কোনটি আগে শুকায় দেখো।",
+    "keywords": [
+      "আর্দ্রতা",
+      "গুমোট",
+      "বৃষ্টি",
+      "ardrota",
+      "humidity",
+      "gumot"
+    ]
+  },
+  {
+    "id": "GL-006",
+    "topic": "load-shedding electricity",
+    "classBand": "9-10",
+    "question_bn": "লোডশেডিং হয় কেন?",
+    "answer_bn": "সবাই একসঙ্গে বেশি বিদ্যুৎ ব্যবহার করলে চাহিদা বেড়ে যায়। উৎপাদন চাহিদার চেয়ে কম হলে পুরো গ্রিডে চাপ পড়ে। ব্যবস্থা বাঁচাতে কিছু এলাকায় সাময়িকভাবে সরবরাহ বন্ধ রাখা হয়, এটাই লোডশেডিং।",
+    "question_banglish": "Load-shedding hoy keno?",
+    "answer_banglish": "Shobai eksonge beshi biddut bebohar korle chahida bere jay. Utpadon chahidar cheye kom hole puro grid-e chap pore. Bebostha bachate kichu elakay shamoyikbhabe sorboraho bondho rakha hoy, etai load-shedding.",
+    "concept": "Electric supply and demand / বিদ্যুৎ সরবরাহ ও চাহিদা",
+    "experiment_bn": "",
+    "keywords": [
+      "লোডশেডিং",
+      "বিদ্যুৎ",
+      "load shedding",
+      "biddut",
+      "electricity"
+    ]
+  },
+  {
+    "id": "GL-007",
+    "topic": "electricity safety",
+    "classBand": "6-8",
+    "question_bn": "ফিউজ কেন ব্যবহার করা হয়?",
+    "answer_bn": "অতিরিক্ত তড়িৎ প্রবাহিত হলে ফিউজের সরু তার গরম হয়ে গলে যায়। তখন বর্তনী ছিন্ন হয়ে যন্ত্র ও তার রক্ষা পায়। নিজে কখনো মেইন লাইন বা ফিউজ বক্সে হাত দেবে না, বড়দের ও ইলেকট্রিশিয়ানকে ডাকবে।",
+    "question_banglish": "Fuse keno bebohar kora hoy?",
+    "answer_banglish": "Otirikto torit probahito hole fuse-er soru tar gorom hoye gole jay. Tokhon bortoni chhinno hoye jontro o tar rokkha pay. Nije kokhono main line ba fuse box-e hat debe na, boroder o electrician-ke dakbe.",
+    "concept": "Fuse / ফিউজ",
+    "experiment_bn": "",
+    "keywords": [
+      "ফিউজ",
+      "বিদ্যুৎ নিরাপত্তা",
+      "fuse",
+      "electricity safety"
+    ]
+  },
+  {
+    "id": "GL-008",
+    "topic": "cooking rice",
+    "classBand": "6-8",
+    "question_bn": "ভাত রান্নায় চাল নরম হয় কেন?",
+    "answer_bn": "গরম পানি চালের ভেতরে ঢোকে। চালের শ্বেতসার পানি শোষণ করে ফুলে ওঠে ও নরম হয়। তাই শক্ত চাল নরম ভাতে পরিণত হয়।",
+    "question_banglish": "Bhat rannay chal norom hoy keno?",
+    "answer_banglish": "Gorom pani chaler bhetore dhoke. Chaler shetosar pani shoshon kore fule othe o norom hoy. Tai shokto chal norom bhate porinoto hoy.",
+    "concept": "Starch gelatinisation / শ্বেতসার জেলাটিনাইজেশন",
+    "experiment_bn": "অল্প চাল ঠান্ডা পানিতে ভিজিয়ে রাখো এবং বড়দের রান্না করা ভাতের সঙ্গে আকার ও নরমভাব তুলনা করো। নিজে আগুনে রান্না করবে না।",
+    "keywords": [
+      "ভাত",
+      "চাল",
+      "রান্না",
+      "bhat",
+      "chal",
+      "rice",
+      "cooking"
+    ]
+  },
+  {
+    "id": "GL-009",
+    "topic": "pressure cooker",
+    "classBand": "9-10",
+    "question_bn": "প্রেশার কুকারে ডাল তাড়াতাড়ি সেদ্ধ হয় কেন?",
+    "answer_bn": "ঢাকনা বাষ্প আটকে ভেতরের চাপ বাড়ায়। চাপ বাড়লে পানির স্ফুটনাঙ্ক ১০০°C-এর ওপরে ওঠে। বেশি তাপমাত্রায় ডাল দ্রুত নরম হয়। চাপ থাকা অবস্থায় জোর করে ঢাকনা খোলা বিপজ্জনক।",
+    "question_banglish": "Pressure cooker-e dal taratari sheddho hoy keno?",
+    "answer_banglish": "Dhakna bashpo atke bhetorer chap baray. Chap barle panir sfutonanko 100 degree Celsius-er opore othe. Beshi tapmatray dal druto norom hoy. Chap thaka obosthay jor kore dhakna khola bipojjonok.",
+    "concept": "Pressure and boiling point / চাপ ও স্ফুটনাঙ্ক",
+    "experiment_bn": "",
+    "keywords": [
+      "প্রেশার কুকার",
+      "চাপ",
+      "স্ফুটনাঙ্ক",
+      "pressure cooker",
+      "chap"
+    ]
+  },
+  {
+    "id": "GL-010",
+    "topic": "fan",
+    "classBand": "6-8",
+    "question_bn": "ফ্যান চালালে ঠান্ডা লাগে কেন, ফ্যান কি ঘর ঠান্ডা করে?",
+    "answer_bn": "ফ্যান মূলত ঘরের বাতাস ঠান্ডা করে না, বাতাস চলাচল বাড়ায়। চলমান বাতাস ত্বকের ঘাম দ্রুত বাষ্পীভূত করে ও শরীর থেকে তাপ সরায়। তাই ঠান্ডা লাগে, কিন্তু খালি ঘরে ফ্যান চালিয়ে রাখলে বিদ্যুৎ অপচয় হয়।",
+    "question_banglish": "Fan chalale thanda lage keno, fan ki ghor thanda kore?",
+    "answer_banglish": "Fan muloto ghorer batash thanda kore na, batash cholachol baray. Choloman batash twoker gham druto bashpibhuto kore o shorir theke tap soray. Tai thanda lage, kintu khali ghore fan chaliye rakhle biddut opochoy hoy.",
+    "concept": "Evaporative cooling and convection / বাষ্পীভবনে শীতলীকরণ ও পরিচলন",
+    "experiment_bn": "হাতের পিঠে সামান্য পানি লাগিয়ে একবার স্থির বাতাসে ও একবার ফ্যানের সামনে ধরে কোনবার বেশি ঠান্ডা লাগে অনুভব করো।",
+    "keywords": [
+      "ফ্যান",
+      "বাতাস",
+      "ঘাম",
+      "fan",
+      "batash",
+      "sweat"
+    ]
+  },
+  {
+    "id": "GL-011",
+    "topic": "bicycle",
+    "classBand": "6-8",
+    "question_bn": "সাইকেলের গিয়ার বদলালে প্যাডেল হালকা বা ভারী লাগে কেন?",
+    "answer_bn": "ছোট গিয়ারে প্যাডেল ঘোরানো সহজ, কিন্তু চাকা ধীরে ঘোরে। বড় গিয়ারে প্যাডেল ভারী লাগে, কিন্তু একবার ঘোরালে চাকা বেশি ঘোরে ও গতি বাড়ে। এটা বল ও গতির মধ্যে বেছে নেওয়া।",
+    "question_banglish": "Cycle-er gear bodlale pedal halka ba bhari lage keno?",
+    "answer_banglish": "Chhoto gear-e pedal ghorano shohoj, kintu chaka dhire ghore. Boro gear-e pedal bhari lage, kintu ekbar ghorale chaka beshi ghore o goti bare. Eta bol o gotir moddhe bechhe neowa.",
+    "concept": "Gear ratio / গিয়ার অনুপাত",
+    "experiment_bn": "থামানো সাইকেলের পেছনের চাকা বড়দের ধরে তুলতে বলো, গিয়ার বদলে প্যাডেল আস্তে ঘুরিয়ে চাকার ঘূর্ণন গুনো।",
+    "keywords": [
+      "সাইকেল",
+      "গিয়ার",
+      "প্যাডেল",
+      "bicycle",
+      "cycle",
+      "gear"
+    ]
+  },
+  {
+    "id": "GL-012",
+    "topic": "bicycle friction",
+    "classBand": "6-8",
+    "question_bn": "বৃষ্টিতে ভেজা রাস্তায় সাইকেল পিছলে যায় কেন?",
+    "answer_bn": "শুকনো রাস্তায় টায়ার ভালোভাবে আঁকড়ে ধরে। পানির পাতলা স্তর টায়ার ও রাস্তার ঘর্ষণ কমিয়ে দেয়। ঘর্ষণ কমলে ব্রেক ও মোড়ে চাকা পিছলে যেতে পারে, তাই ভেজা রাস্তায় ধীরে চালাতে হয়।",
+    "question_banglish": "Brishtite bheja rastay cycle pichhle jay keno?",
+    "answer_banglish": "Shukno rastay tyre bhalobhabe akre dhore. Panir patla stor tyre o rastar ghorshon komiye dey. Ghorshon komle brake o more chaka pichhle jete pare, tai bheja rastay dhire chalate hoy.",
+    "concept": "Friction / ঘর্ষণ",
+    "experiment_bn": "টেবিলে খেলনা গাড়ি শুকনো জায়গায় ও সামান্য ভেজা মসৃণ প্লাস্টিকে ঠেলে থামার দূরত্ব তুলনা করো।",
+    "keywords": [
+      "সাইকেল",
+      "ঘর্ষণ",
+      "ভেজা রাস্তা",
+      "bicycle",
+      "ghorshon",
+      "friction"
+    ]
+  },
+  {
+    "id": "GL-013",
+    "topic": "pond fish",
+    "classBand": "6-8",
+    "question_bn": "পুকুরের মাছ পানির নিচে শ্বাস নেয় কীভাবে?",
+    "answer_bn": "পানিতে সামান্য অক্সিজেন দ্রবীভূত থাকে। মাছ মুখ দিয়ে পানি নিয়ে ফুলকার ওপর দিয়ে পাঠায়। ফুলকা পানি থেকে অক্সিজেন শোষণ করে এবং কার্বন ডাই-অক্সাইড ছেড়ে দেয়।",
+    "question_banglish": "Pukurer mach panir niche shash ney kibhabe?",
+    "answer_banglish": "Panite shamanno oxygen drobivuto thake. Mach mukh diye pani niye fulkar opor diye pathay. Fulka pani theke oxygen shoshon kore ebong carbon dioxide chhere dey.",
+    "concept": "Gills and dissolved oxygen / ফুলকা ও দ্রবীভূত অক্সিজেন",
+    "experiment_bn": "পুকুরপাড় থেকে মাছের মুখ ও ফুলকার ঢাকনা নড়াচড়া লক্ষ্য করো, মাছ ধরার চেষ্টা করবে না।",
+    "keywords": [
+      "পুকুর",
+      "মাছ",
+      "ফুলকা",
+      "pukur",
+      "mach",
+      "fish",
+      "gills"
+    ]
+  },
+  {
+    "id": "GL-014",
+    "topic": "pond fish",
+    "classBand": "9-10",
+    "question_bn": "বেশি সার পুকুরে গেলে মাছ মরতে পারে কেন?",
+    "answer_bn": "বৃষ্টিতে অতিরিক্ত সার ধুয়ে পুকুরে গেলে শৈবাল হঠাৎ বেড়ে যায়। শৈবাল মরে পচার সময় জীবাণু পানির অক্সিজেন ব্যবহার করে। অক্সিজেন কমে গেলে মাছ শ্বাস নিতে না পেরে মরতে পারে।",
+    "question_banglish": "Beshi sar pukure gele mach morte pare keno?",
+    "answer_banglish": "Brishtite otirikto sar dhuye pukure gele shoibal hothat bere jay. Shoibal more pochar shomoy jibanu panir oxygen bebohar kore. Oxygen kome gele mach shash nite na pere morte pare.",
+    "concept": "Eutrophication / ইউট্রোফিকেশন",
+    "experiment_bn": "দুটি স্বচ্ছ বোতলে পুকুরের পানি রেখে একটিতে খুব সামান্য সার মেশাও, কয়েকদিন রোদে রেখে সবুজ রঙের পার্থক্য দেখো। পরীক্ষার পানি পুকুরে ফেলবে না।",
+    "keywords": [
+      "পুকুর",
+      "মাছ",
+      "সার",
+      "শৈবাল",
+      "pukur",
+      "mach",
+      "eutrophication"
+    ]
+  },
+  {
+    "id": "GL-015",
+    "topic": "heat sweat",
+    "classBand": "6-8",
+    "question_bn": "গরমে ঘাম হয় কেন, ঘামে শরীর ঠান্ডা হয় কীভাবে?",
+    "answer_bn": "শরীর বেশি গরম হলে ঘর্মগ্রন্থি ত্বকে ঘাম ছাড়ে। ঘাম বাষ্পীভূত হওয়ার সময় ত্বক থেকে তাপ নিয়ে যায়। তাই ঘাম শুকালে শরীর ঠান্ডা হয়; গরমে পানি পান করা জরুরি।",
+    "question_banglish": "Gorome gham hoy keno, ghame shorir thanda hoy kibhabe?",
+    "answer_banglish": "Shorir beshi gorom hole ghormogronthi twoke gham chhare. Gham bashpibhuto howar shomoy twok theke tap niye jay. Tai gham shukale shorir thanda hoy; gorome pani pan kora joruri.",
+    "concept": "Sweating and evaporative cooling / ঘাম ও বাষ্পীভবনে শীতলীকরণ",
+    "experiment_bn": "দুই হাতের একটিতে সামান্য পানি লাগিয়ে দুটিতেই ফুঁ দাও, ভেজা হাতে বেশি ঠান্ডা লাগে কিনা দেখো।",
+    "keywords": [
+      "ঘাম",
+      "গরম",
+      "শরীর",
+      "gham",
+      "sweat",
+      "heat"
+    ]
+  },
+  {
+    "id": "GL-016",
+    "topic": "shadow",
+    "classBand": "6-8",
+    "question_bn": "দুপুরে ছায়া ছোট, বিকেলে লম্বা হয় কেন?",
+    "answer_bn": "দুপুরে সূর্য প্রায় মাথার ওপরে থাকে, তাই ছায়া ছোট হয়। বিকেলে সূর্য ঢলে পড়ে এবং আলো তির্যকভাবে আসে। তির্যক আলোয় একই বস্তুর ছায়া লম্বা হয়।",
+    "question_banglish": "Dupure chhaya chhoto, bikele lomba hoy keno?",
+    "answer_banglish": "Dupure surjo pray mathar opore thake, tai chhaya chhoto hoy. Bikele surjo dhole pore ebong alo tirjokbhabe ashe. Tirjok aloy eki bostur chhaya lomba hoy.",
+    "concept": "Shadow and sun angle / ছায়া ও সূর্যের কোণ",
+    "experiment_bn": "একটি লাঠি মাটিতে সোজা বসিয়ে সকাল, দুপুর ও বিকেলে ছায়ার দৈর্ঘ্য মেপে খাতায় লেখো। সূর্যের দিকে সরাসরি তাকাবে না।",
+    "keywords": [
+      "ছায়া",
+      "সূর্য",
+      "chhaya",
+      "shadow",
+      "sun"
+    ]
+  },
+  {
+    "id": "GL-017",
+    "topic": "sound echo",
+    "classBand": "6-8",
+    "question_bn": "বড় দেয়ালের সামনে শব্দ করলে প্রতিধ্বনি শোনা যায় কেন?",
+    "answer_bn": "শব্দ বাতাসে ছড়িয়ে দেয়ালে আঘাত করে ফিরে আসে। দেয়াল যথেষ্ট দূরে থাকলে ফিরে আসা শব্দ মূল শব্দের পরে আলাদা শোনা যায়। এটাই প্রতিধ্বনি।",
+    "question_banglish": "Boro deyaler shamne shobdo korle protiddhoni shona jay keno?",
+    "answer_banglish": "Shobdo batashe chhoriye deyale aghat kore fire ashe. Deyal jothesto dure thakle fire asha shobdo mul shobder pore alada shona jay. Etai protiddhoni.",
+    "concept": "Echo / প্রতিধ্বনি",
+    "experiment_bn": "খোলা জায়গায় বড় দেয়াল থেকে দূরে দাঁড়িয়ে একবার হাততালি দিয়ে প্রতিধ্বনি শোনার চেষ্টা করো।",
+    "keywords": [
+      "শব্দ",
+      "প্রতিধ্বনি",
+      "shobdo",
+      "echo",
+      "sound"
+    ]
+  },
+  {
+    "id": "GL-018",
+    "topic": "magnet",
+    "classBand": "6-8",
+    "question_bn": "চুম্বক কোন জিনিস টানে, কাঠ বা প্লাস্টিক টানে না কেন?",
+    "answer_bn": "চুম্বক লোহা, নিকেল ও কোবাল্টের মতো চৌম্বক পদার্থকে আকর্ষণ করে। কাঠ, প্লাস্টিক ও কাগজ চৌম্বক পদার্থ নয়। তাই চুম্বক সেগুলোকে টানে না।",
+    "question_banglish": "Chumbok kon jinis tane, kath ba plastic tane na keno?",
+    "answer_banglish": "Chumbok loha, nickel o cobalt-er moto choumbok podarthoke akorshon kore. Kath, plastic o kagoj choumbok podartho noy. Tai chumbok seguloke tane na.",
+    "concept": "Magnetism / চুম্বকত্ব",
+    "experiment_bn": "চুম্বক দিয়ে পেপার ক্লিপ, কয়েন, কাঠের টুকরো, প্লাস্টিক ও রাবার পরীক্ষা করে কোনগুলো আকৃষ্ট হয় লেখো। মোবাইল ও ব্যাংক কার্ড থেকে চুম্বক দূরে রাখো।",
+    "keywords": [
+      "চুম্বক",
+      "লোহা",
+      "chumbok",
+      "magnet"
+    ]
+  },
+  {
+    "id": "GL-019",
+    "topic": "magnet compass",
+    "classBand": "6-8",
+    "question_bn": "কম্পাসের কাঁটা উত্তর দিকে থাকে কেন?",
+    "answer_bn": "পৃথিবী বিশাল চুম্বকের মতো আচরণ করে এবং তার চৌম্বক ক্ষেত্র আছে। কম্পাসের ছোট চুম্বক কাঁটা সেই ক্ষেত্রের দিকে সাজে। তাই কাঁটা মোটামুটি উত্তর-দক্ষিণ দিকে থাকে।",
+    "question_banglish": "Compass-er kata uttor dike thake keno?",
+    "answer_banglish": "Prithibi bishal chumboker moto achoron kore ebong tar choumbok khettro ache. Compass-er chhoto chumbok kata sei khettrer dike shaje. Tai kata motamuti uttor-dokkhin dike thake.",
+    "concept": "Earth's magnetic field / পৃথিবীর চৌম্বক ক্ষেত্র",
+    "experiment_bn": "কম্পাস সমতল জায়গায় রেখে কাঁটা কোন দিকে থামে দেখো, তারপর ঘুরিয়ে আবার একই দিকে ফেরে কিনা লক্ষ্য করো।",
+    "keywords": [
+      "কম্পাস",
+      "চুম্বক",
+      "উত্তর",
+      "compass",
+      "magnet",
+      "uttor"
+    ]
+  },
+  {
+    "id": "GL-020",
+    "topic": "ice melting",
+    "classBand": "6-8",
+    "question_bn": "বরফ গলার সময় তাপমাত্রা প্রায় ০°C-তেই থাকে কেন?",
+    "answer_bn": "বরফ গলতে তাপ শোষণ করে, কিন্তু সেই তাপ প্রথমে কঠিন বরফকে তরল পানিতে বদলাতে ব্যবহৃত হয়। তাই সব বরফ না গলা পর্যন্ত মিশ্রণের তাপমাত্রা প্রায় ০°C থাকে। এই লুকানো তাপকে সুপ্ততাপ বলে।",
+    "question_banglish": "Borof golar shomoy tapmatra pray 0 degree-tei thake keno?",
+    "answer_banglish": "Borof golte tap shoshon kore, kintu sei tap prothome kothin borofke torol panite bodlate bebohrito hoy. Tai shob borof na gola porjonto mishroner tapmatra pray 0 degree thake. Ei lukano tapke suptotap bole.",
+    "concept": "Latent heat of fusion / গলনের সুপ্ততাপ",
+    "experiment_bn": "গ্লাসে বরফ ও সামান্য পানি রেখে থার্মোমিটার থাকলে প্রতি দুই মিনিটে তাপমাত্রা লেখো। থার্মোমিটার না থাকলে বরফ গলার সময় লক্ষ্য করো।",
+    "keywords": [
+      "বরফ",
+      "গলা",
+      "সুপ্ততাপ",
+      "borof",
+      "ice melting",
+      "latent heat"
+    ]
+  },
+  {
+    "id": "GL-021",
+    "topic": "salt water",
+    "classBand": "6-8",
+    "question_bn": "লবণ পানিতে ডিম ভাসতে পারে কেন?",
+    "answer_bn": "পরিষ্কার পানিতে ডিমের ঘনত্ব বেশি বলে ডিম ডুবে যায়। পানিতে লবণ মেশালে পানির ঘনত্ব বাড়ে। ঘন লবণ-পানির প্লবতা ডিমের ওজনকে ধরে রাখতে পারলে ডিম ভাসে।",
+    "question_banglish": "Lobon panite dim bhaste pare keno?",
+    "answer_banglish": "Porishkar panite dimer ghonotto beshi bole dim dube jay. Panite lobon meshale panir ghonotto bare. Ghono lobon-panir plobota dimer ojonke dhore rakhte parle dim bhashe.",
+    "concept": "Density and buoyancy / ঘনত্ব ও প্লবতা",
+    "experiment_bn": "গ্লাসের পানিতে ডিম ডুবিয়ে ধীরে ধীরে লবণ মিশিয়ে নাড়ো, ডিম কখন ভাসতে শুরু করে দেখো। পরীক্ষার ডিম খাবে না।",
+    "keywords": [
+      "লবণ পানি",
+      "ডিম",
+      "ঘনত্ব",
+      "lobon pani",
+      "salt water",
+      "density"
+    ]
+  },
+  {
+    "id": "GL-022",
+    "topic": "salt water",
+    "classBand": "9-10",
+    "question_bn": "সমুদ্রের পানি থেকে লবণ পাওয়া যায় কীভাবে?",
+    "answer_bn": "সমুদ্রের পানিতে লবণ দ্রবীভূত থাকে। অগভীর জায়গায় পানি রেখে রোদে বাষ্পীভূত করলে পানি উড়ে যায়। পেছনে লবণের কেলাস পড়ে থাকে।",
+    "question_banglish": "Somudrer pani theke lobon paowa jay kibhabe?",
+    "answer_banglish": "Somudrer panite lobon drobivuto thake. Ogobhir jaygay pani rekhe rode bashpibhuto korle pani ure jay. Pechhone loboner kelash pore thake.",
+    "concept": "Evaporation / বাষ্পীভবন",
+    "experiment_bn": "প্লেটে সামান্য লবণ-পানি রোদে রেখে পানি শুকালে সাদা লবণ জমে কিনা দেখো।",
+    "keywords": [
+      "লবণ",
+      "সমুদ্র",
+      "বাষ্পীভবন",
+      "lobon",
+      "salt",
+      "evaporation"
+    ]
+  },
+  {
+    "id": "GL-023",
+    "topic": "mobile battery",
+    "classBand": "9-10",
+    "question_bn": "মোবাইলের ব্যাটারি চার্জ শেষ হলে বন্ধ হয়ে যায় কেন?",
+    "answer_bn": "ব্যাটারিতে রাসায়নিক শক্তি জমা থাকে, যা তড়িৎ শক্তিতে বদলে ফোন চালায়। চার্জ শেষ মানে ব্যবহারযোগ্য রাসায়নিক শক্তি প্রায় ফুরিয়ে গেছে। চার্জ দিলে তড়িৎ শক্তি আবার রাসায়নিক শক্তি হিসেবে জমা হয়।",
+    "question_banglish": "Mobile-er battery charge shesh hole bondho hoye jay keno?",
+    "answer_banglish": "Battery-te rashayonik shokti joma thake, ja torit shoktite bodle phone chalay. Charge shesh mane beboharjoggo rashayonik shokti pray furiye geche. Charge dile torit shokti abar rashayonik shokti hishebe joma hoy.",
+    "concept": "Chemical to electrical energy / রাসায়নিক থেকে তড়িৎ শক্তি",
+    "experiment_bn": "",
+    "keywords": [
+      "মোবাইল",
+      "ব্যাটারি",
+      "চার্জ",
+      "mobile",
+      "battery",
+      "charge"
+    ]
+  },
+  {
+    "id": "GL-024",
+    "topic": "mobile battery safety",
+    "classBand": "9-10",
+    "question_bn": "ফোলা মোবাইল ব্যাটারি ব্যবহার করা বিপজ্জনক কেন?",
+    "answer_bn": "ব্যাটারি ফুলে যাওয়া মানে ভেতরে গ্যাস তৈরি হয়েছে ও ব্যাটারি নষ্ট হয়েছে। এমন ব্যাটারি গরম হতে, লিক করতে বা আগুন ধরতে পারে। ফোলা ব্যাটারি চার্জ দেবে না, বড়দের জানিয়ে নিরাপদভাবে বদলাতে হবে।",
+    "question_banglish": "Phola mobile battery bebohar kora bipojjonok keno?",
+    "answer_banglish": "Battery fule jaowa mane bhetore gas toiri hoyeche o battery noshto hoyeche. Emon battery gorom hote, leak korte ba agun dhorte pare. Phola battery charge debe na, boroder janiye nirapodbhabe bodlate hobe.",
+    "concept": "Battery safety / ব্যাটারি নিরাপত্তা",
+    "experiment_bn": "",
+    "keywords": [
+      "ব্যাটারি",
+      "ফোলা",
+      "নিরাপত্তা",
+      "battery safety",
+      "phola battery"
+    ]
+  },
+  {
+    "id": "GL-025",
+    "topic": "solar",
+    "classBand": "9-10",
+    "question_bn": "সৌর প্যানেল সূর্যের আলো থেকে বিদ্যুৎ তৈরি করে কীভাবে?",
+    "answer_bn": "সৌর কোষে সূর্যালোক পড়লে পদার্থের ভেতরে তড়িৎ আধান নড়াচড়া শুরু করে। এই চলাচল থেকে সরাসরি তড়িৎ প্রবাহ বা ডিসি বিদ্যুৎ পাওয়া যায়। ব্যাটারিতে জমিয়ে বা ইনভার্টার দিয়ে তা ব্যবহার করা হয়।",
+    "question_banglish": "Sour panel surjer alo theke biddut toiri kore kibhabe?",
+    "answer_banglish": "Sour koshe surjalok porle podarther bhetore torit adhan norachora shuru kore. Ei cholachol theke shorashori torit probaho ba DC biddut paowa jay. Battery-te jomiye ba inverter diye ta bebohar kora hoy.",
+    "concept": "Photovoltaic effect / ফটোভোল্টাইক প্রভাব",
+    "experiment_bn": "ছোট সোলার খেলনা বা সোলার বাতি রোদে ও ছায়ায় রেখে উজ্জ্বলতার পার্থক্য দেখো। প্যানেল খুলবে না।",
+    "keywords": [
+      "সৌর",
+      "সোলার প্যানেল",
+      "বিদ্যুৎ",
+      "solar",
+      "sour panel"
+    ]
+  },
+  {
+    "id": "GL-026",
+    "topic": "solar heat",
+    "classBand": "6-8",
+    "question_bn": "রোদে কালো বোতলের পানি সাদা বোতলের চেয়ে গরম হয় কেন?",
+    "answer_bn": "কালো রং সূর্যালোক বেশি শোষণ করে, সাদা রং বেশি প্রতিফলিত করে। বেশি শোষণ মানে বেশি তাপ। তাই কালো বোতলের পানি দ্রুত গরম হয়।",
+    "question_banglish": "Rode kalo botoler pani shada botoler cheye gorom hoy keno?",
+    "answer_banglish": "Kalo rong surjalok beshi shoshon kore, shada rong beshi protifolito kore. Beshi shoshon mane beshi tap. Tai kalo botoler pani druto gorom hoy.",
+    "concept": "Radiation absorption / বিকিরণ শোষণ",
+    "experiment_bn": "একই পরিমাণ পানিভরা কালো ও সাদা মোড়ানো দুটি বোতল রোদে রেখে কিছুক্ষণ পর বাইরে হাত দিয়ে উষ্ণতা তুলনা করো।",
+    "keywords": [
+      "সৌর তাপ",
+      "কালো",
+      "রোদ",
+      "solar heat",
+      "kalo botol"
+    ]
+  },
+  {
+    "id": "GL-027",
+    "topic": "river erosion",
+    "classBand": "9-10",
+    "question_bn": "নদীর বাঁকের বাইরের দিকে ভাঙন বেশি হয় কেন?",
+    "answer_bn": "বাঁকে পানির স্রোত বাইরের পাড়ে জোরে আঘাত করে। জোরালো স্রোত মাটি ক্ষয় করে বয়ে নিয়ে যায়। ভেতরের দিকে স্রোত ধীর বলে সেখানে পলি জমে।",
+    "question_banglish": "Nodir baker bairer dike bhangon beshi hoy keno?",
+    "answer_banglish": "Bake panir srot bairer pare jore aghat kore. Joralo srot mati khoy kore boye niye jay. Bhetorer dike srot dhir bole shekhane poli jome.",
+    "concept": "Erosion and deposition / ক্ষয় ও সঞ্চয়",
+    "experiment_bn": "বালির ট্রেতে বাঁকানো খাল বানিয়ে আস্তে পানি ঢালো, বাইরের বাঁকে বালি বেশি ক্ষয় হয় কিনা দেখো।",
+    "keywords": [
+      "নদী ভাঙন",
+      "ক্ষয়",
+      "পাড়",
+      "river erosion",
+      "nodi bhangon"
+    ]
+  },
+  {
+    "id": "GL-028",
+    "topic": "flood",
+    "classBand": "6-8",
+    "question_bn": "বন্যা হয় কেন?",
+    "answer_bn": "অল্প সময়ে অতিরিক্ত বৃষ্টি হলে বা উজান থেকে বেশি পানি এলে নদীর পানি বেড়ে যায়। পানি পাড় উপচে নিচু জমি ও বসতিতে ঢুকে পড়ে। পানি নামার পথ বন্ধ থাকলেও বন্যা বাড়তে পারে। বন্যার পানিতে হাঁটা বা খেলা বিপজ্জনক।",
+    "question_banglish": "Bonnya hoy keno?",
+    "answer_banglish": "Olpo shomoye otirikto brishti hole ba ujan theke beshi pani ele nodir pani bere jay. Pani par upche nichu jomi o bosotite dhuke pore. Pani namar poth bondho thakleo bonnya barte pare. Bonnyar panite hata ba khela bipojjonok.",
+    "concept": "Flood / বন্যা",
+    "experiment_bn": "",
+    "keywords": [
+      "বন্যা",
+      "বৃষ্টি",
+      "নদী",
+      "bonnya",
+      "flood"
+    ]
+  },
+  {
+    "id": "GL-029",
+    "topic": "lightning safety",
+    "classBand": "6-8",
+    "question_bn": "বজ্রপাতের সময় কী করা নিরাপদ?",
+    "answer_bn": "বজ্রপাতের সময় দ্রুত পাকা ঘরের ভেতরে যাও এবং শেষ বজ্রধ্বনির অন্তত ৩০ মিনিট পর বাইরে বের হও। গাছের নিচে, খোলা মাঠে বা পানিতে থাকবে না। ঘরের ভেতরে পানির কল, তারযুক্ত যন্ত্র ও ধাতব জিনিস থেকে দূরে থাকো।",
+    "question_banglish": "Bojropater shomoy ki kora nirapod?",
+    "answer_banglish": "Bojropater shomoy druto paka ghorer bhetore jao ebong shesh bojrodhwanir ontoto 30 minute por baire ber hao. Gacher niche, khola mathe ba panite thakbe na. Ghorer bhetore panir kol, tarjukto jontro o dhatob jinis theke dure thako.",
+    "concept": "Lightning safety / বজ্রপাত নিরাপত্তা",
+    "experiment_bn": "",
+    "keywords": [
+      "বজ্রপাত",
+      "নিরাপত্তা",
+      "bojropat",
+      "lightning safety"
+    ]
+  },
+  {
+    "id": "GL-030",
+    "topic": "lightning sound",
+    "classBand": "6-8",
+    "question_bn": "বজ্রপাতের আলো আগে দেখি, শব্দ পরে শুনি কেন?",
+    "answer_bn": "আলোর গতি শব্দের গতির চেয়ে অনেক বেশি। তাই বিদ্যুতের ঝলক প্রায় সঙ্গে সঙ্গে চোখে পৌঁছায়। শব্দ পৌঁছাতে সময় লাগে বলে গর্জন পরে শোনা যায়। শব্দ শুনলেই নিরাপদ ঘরে থাকতে হবে।",
+    "question_banglish": "Bojropater alo age dekhi, shobdo pore shuni keno?",
+    "answer_banglish": "Alor goti shobder gotir cheye onek beshi. Tai bidyuter jholok pray songe songe chokhe pouchay. Shobdo pouchate shomoy lage bole gorjon pore shona jay. Shobdo shunlei nirapod ghore thakte hobe.",
+    "concept": "Speed of light and sound / আলো ও শব্দের গতি",
+    "experiment_bn": "",
+    "keywords": [
+      "বজ্রপাত",
+      "আলো",
+      "শব্দ",
+      "bojropat",
+      "lightning",
+      "sound"
+    ]
+  },
+  {
+    "id": "GL-031",
+    "topic": "cooking chemistry",
+    "classBand": "6-8",
+    "question_bn": "হলুদে সাবান লাগলে রং লালচে হয় কেন?",
+    "answer_bn": "হলুদে কারকিউমিন নামের রঞ্জক থাকে। সাবানের পানি ক্ষারীয়। ক্ষারে কারকিউমিনের রং বদলে লালচে হয়, তাই হলুদ প্রাকৃতিক নির্দেশক হিসেবে কাজ করে।",
+    "question_banglish": "Holude saban lagle rong lalche hoy keno?",
+    "answer_banglish": "Holude curcumin namer ronjok thake. Sabaner pani khariyo. Khare curcumin-er rong bodle lalche hoy, tai holud prakritik nirdeshok hishebe kaj kore.",
+    "concept": "Natural indicator / প্রাকৃতিক নির্দেশক",
+    "experiment_bn": "হলুদ গোলা পানিতে এক ফোঁটা সাবান-পানি মিশিয়ে রঙের বদল দেখো, তারপর লেবুর রস দিলে আবার বদলায় কিনা লক্ষ্য করো।",
+    "keywords": [
+      "হলুদ",
+      "সাবান",
+      "নির্দেশক",
+      "holud",
+      "turmeric",
+      "indicator"
+    ]
+  },
+  {
+    "id": "GL-032",
+    "topic": "cooking chemistry",
+    "classBand": "9-10",
+    "question_bn": "মাছে লেবুর রস দিলে আঁশটে গন্ধ কমে কেন?",
+    "answer_bn": "মাছের গন্ধের কিছু যৌগ ক্ষারীয় প্রকৃতির। লেবুর সাইট্রিক অ্যাসিড সেগুলোর সঙ্গে বিক্রিয়া করে কম গন্ধযুক্ত যৌগ তৈরি করে। তাই গন্ধ কম অনুভূত হয়।",
+    "question_banglish": "Mache lebur rosh dile ashte gondho kome keno?",
+    "answer_banglish": "Macher gondher kichu jougo khariyo prokritir. Lebur citric acid segulor songe bikriya kore kom gondhojukto jougo toiri kore. Tai gondho kom onubhuto hoy.",
+    "concept": "Acid-base reaction / অ্যাসিড-ক্ষার বিক্রিয়া",
+    "experiment_bn": "",
+    "keywords": [
+      "লেবু",
+      "মাছ",
+      "অ্যাসিড",
+      "lebu",
+      "mach",
+      "acid"
+    ]
+  },
+  {
+    "id": "GL-033",
+    "topic": "paddy science",
+    "classBand": "6-8",
+    "question_bn": "ধানক্ষেতে পানি ধরে রাখা হয় কেন?",
+    "answer_bn": "ধানগাছ আর্দ্র মাটিতে ভালো বাড়ে। জমা পানি অনেক আগাছা দমন করে। পানি মাটির তাপমাত্রা স্থির রাখতেও সাহায্য করে।",
+    "question_banglish": "Dhankhete pani dhore rakha hoy keno?",
+    "answer_banglish": "Dhangach ardro matite bhalo bare. Joma pani onek agacha domon kore. Pani matir tapmatra sthir rakhteo shahajjo kore.",
+    "concept": "Crop water management / ফসলে পানি ব্যবস্থাপনা",
+    "experiment_bn": "দুটি টবে একই বীজ লাগিয়ে একটিতে মাটি আর্দ্র ও অন্যটিতে শুকনো রেখে চারার বৃদ্ধি তুলনা করো।",
+    "keywords": [
+      "ধান",
+      "ক্ষেত",
+      "পানি",
+      "dhan",
+      "paddy"
+    ]
+  },
+  {
+    "id": "GL-034",
+    "topic": "fertiliser",
+    "classBand": "9-10",
+    "question_bn": "ইউরিয়া সার দিলে ধানের পাতা সবুজ হয় কেন?",
+    "answer_bn": "ইউরিয়ায় নাইট্রোজেন থাকে। নাইট্রোজেন ক্লোরোফিল তৈরিতে লাগে। ক্লোরোফিল বাড়লে পাতা গাঢ় সবুজ হয় এবং সালোকসংশ্লেষণ বাড়তে পারে। অতিরিক্ত সার ক্ষতিকর হতে পারে।",
+    "question_banglish": "Urea sar dile dhaner pata shobuj hoy keno?",
+    "answer_banglish": "Urea-te nitrogen thake. Nitrogen chlorophyll toirite lage. Chlorophyll barle pata garho shobuj hoy ebong saloksongshleshon barte pare. Otirikto sar khotikor hote pare.",
+    "concept": "Nitrogen and chlorophyll / নাইট্রোজেন ও ক্লোরোফিল",
+    "experiment_bn": "",
+    "keywords": [
+      "ইউরিয়া",
+      "সার",
+      "ধান",
+      "urea",
+      "sar",
+      "nitrogen"
+    ]
+  },
+  {
+    "id": "GL-035",
+    "topic": "water condensation",
+    "classBand": "6-8",
+    "question_bn": "ঠান্ডা গ্লাসের বাইরে পানির ফোঁটা জমে কেন?",
+    "answer_bn": "বাতাসে অদৃশ্য জলীয় বাষ্প থাকে। ঠান্ডা গ্লাসের গায়ে সেই বাষ্প ঠান্ডা হয়ে ঘনীভূত হয়। ফোঁটাগুলো গ্লাসের ভেতর থেকে বের হয় না, বাতাস থেকেই আসে।",
+    "question_banglish": "Thanda glass-er baire panir phota jome keno?",
+    "answer_banglish": "Batashe odrissho joliyo bashpo thake. Thanda glass-er gaye sei bashpo thanda hoye ghonibhuto hoy. Photagulo glass-er bhetor theke ber hoy na, batash thekei ashe.",
+    "concept": "Condensation / ঘনীভবন",
+    "experiment_bn": "শুকনো গ্লাসে বরফ-পানি রেখে বাইরের গায়ে ফোঁটা জমা দেখো এবং মুছে আবার জমে কিনা লক্ষ্য করো।",
+    "keywords": [
+      "ঘনীভবন",
+      "ঠান্ডা গ্লাস",
+      "condensation",
+      "thanda glass"
+    ]
+  },
+  {
+    "id": "GL-036",
+    "topic": "dew",
+    "classBand": "6-8",
+    "question_bn": "শীতের সকালে ঘাসে শিশির পড়ে কেন?",
+    "answer_bn": "রাতে ঘাস ও মাটি ঠান্ডা হয়ে যায়। কাছের বাতাসের জলীয় বাষ্প ঠান্ডা পৃষ্ঠে ঘনীভূত হয়। সেই ছোট ফোঁটাগুলোই শিশির।",
+    "question_banglish": "Shiter shokale ghashe shishir pore keno?",
+    "answer_banglish": "Rate ghas o mati thanda hoye jay. Kacher batasher joliyo bashpo thanda pristhe ghonibhuto hoy. Sei chhoto photaguloi shishir.",
+    "concept": "Dew and condensation / শিশির ও ঘনীভবন",
+    "experiment_bn": "সন্ধ্যায় বাইরে একটি পরিষ্কার ধাতব প্লেট রেখে সকালে তাতে শিশির জমেছে কিনা দেখো।",
+    "keywords": [
+      "শিশির",
+      "ঘাস",
+      "shishir",
+      "dew"
+    ]
+  },
+  {
+    "id": "GL-037",
+    "topic": "ice salt",
+    "classBand": "9-10",
+    "question_bn": "বরফে লবণ দিলে আরও ঠান্ডা হয় কেন?",
+    "answer_bn": "লবণ বরফের গলনাঙ্ক কমিয়ে দেয়। বরফ গলতে চারপাশ থেকে তাপ শোষণ করে। তাই লবণ-বরফের মিশ্রণ ০°C-এর নিচেও নামতে পারে।",
+    "question_banglish": "Borofe lobon dile aro thanda hoy keno?",
+    "answer_banglish": "Lobon borofer golonanko komiye dey. Borof golte charpash theke tap shoshon kore. Tai lobon-borofer mishron 0 degree-r nicheo namte pare.",
+    "concept": "Freezing point depression / হিমাঙ্ক অবনমন",
+    "experiment_bn": "দুটি গ্লাসে বরফ রেখে একটিতে লবণ মেশাও, থার্মোমিটার থাকলে তাপমাত্রা তুলনা করো। লবণ-বরফ খালি হাতে বেশিক্ষণ ধরবে না।",
+    "keywords": [
+      "বরফ",
+      "লবণ",
+      "ঠান্ডা",
+      "borof lobon",
+      "ice salt"
+    ]
+  },
+  {
+    "id": "GL-038",
+    "topic": "heat",
+    "classBand": "6-8",
+    "question_bn": "গরম চায়ে ফুঁ দিলে ঠান্ডা হয় কেন?",
+    "answer_bn": "চায়ের পৃষ্ঠ থেকে পানি বাষ্পীভূত হয়। ফুঁ দিলে বাষ্প সরে গিয়ে বাষ্পীভবন বাড়ে। বাষ্পীভবনে তাপ বেরিয়ে চা ঠান্ডা হয়।",
+    "question_banglish": "Gorom chaye phu dile thanda hoy keno?",
+    "answer_banglish": "Chayer pristho theke pani bashpibhuto hoy. Phu dile bashpo shore giye bashpibhabon bare. Bashpibhabone tap beriye cha thanda hoy.",
+    "concept": "Evaporative cooling / বাষ্পীভবনে শীতলীকরণ",
+    "experiment_bn": "দুটি কাপে বড়দের দেওয়া কুসুম গরম পানি রেখে একটিতে ফুঁ দিয়ে কোনটি আগে ঠান্ডা হয় দেখো।",
+    "keywords": [
+      "চা",
+      "ফুঁ",
+      "বাষ্পীভবন",
+      "cha",
+      "evaporation"
+    ]
+  },
+  {
+    "id": "GL-039",
+    "topic": "heat conduction",
+    "classBand": "6-8",
+    "question_bn": "ধাতব চামচ গরম চায়ে রাখলে হাতল গরম হয় কেন?",
+    "answer_bn": "ধাতু তাপের ভালো পরিবাহী। তাপ চামচের এক প্রান্ত থেকে অন্য প্রান্তে ছড়িয়ে যায়। তাই হাতলও গরম লাগে, কাঠের চামচে তাপ কম ছড়ায়।",
+    "question_banglish": "Dhatob chamoch gorom chaye rakhle hatol gorom hoy keno?",
+    "answer_banglish": "Dhatu taper bhalo poribahi. Tap chamoch-er ek pranto theke onno prante chhoriye jay. Tai hatolo gorom lage, kather chamoche tap kom chhoray.",
+    "concept": "Heat conduction / তাপ পরিবহন",
+    "experiment_bn": "কুসুম গরম পানির কাপে ধাতব ও কাঠের চামচ রেখে হাতলের উষ্ণতা তুলনা করো। ফুটন্ত পানি ব্যবহার করবে না।",
+    "keywords": [
+      "চামচ",
+      "তাপ পরিবহন",
+      "chamoch",
+      "conduction"
+    ]
+  },
+  {
+    "id": "GL-040",
+    "topic": "clay pot",
+    "classBand": "6-8",
+    "question_bn": "মাটির কলসির পানি ঠান্ডা থাকে কেন?",
+    "answer_bn": "কলসির গায়ে ছোট ছোট ছিদ্র থাকে। সামান্য পানি বাইরে এসে বাষ্পীভূত হয়। বাষ্পীভবন ভেতরের পানি থেকে তাপ নিয়ে পানি ঠান্ডা রাখে।",
+    "question_banglish": "Matir kolshir pani thanda thake keno?",
+    "answer_banglish": "Kolshir gaye chhoto chhoto chhidro thake. Shamanno pani baire eshe bashpibhuto hoy. Bashpibhabon bhetorer pani theke tap niye pani thanda rakhe.",
+    "concept": "Evaporative cooling / বাষ্পীভবনে শীতলীকরণ",
+    "experiment_bn": "মাটির পাত্র ও প্লাস্টিকের বোতলে একই পানি রেখে কয়েক ঘণ্টা পর উষ্ণতা তুলনা করো।",
+    "keywords": [
+      "কলসি",
+      "মাটির পাত্র",
+      "kolshi",
+      "clay pot"
+    ]
+  },
+  {
+    "id": "GL-041",
+    "topic": "light mirror",
+    "classBand": "6-8",
+    "question_bn": "আয়নায় নিজের ছবি দেখি কীভাবে?",
+    "answer_bn": "মুখ থেকে আলো আয়নায় পড়ে। মসৃণ আয়না আলোকে নিয়মিতভাবে প্রতিফলিত করে চোখে পাঠায়। তাই আয়নার পেছনে প্রতিবিম্ব আছে বলে মনে হয়।",
+    "question_banglish": "Aynay nijer chhobi dekhi kibhabe?",
+    "answer_banglish": "Mukh theke alo aynay pore. Mosrin ayna aloke niyomitobhabe protifolito kore chokhe pathay. Tai aynar pechhone protibimbo ache bole mone hoy.",
+    "concept": "Reflection / আলোর প্রতিফলন",
+    "experiment_bn": "আয়নার সামনে একটি পেনসিল ধরে দূরত্ব বদলে প্রতিবিম্বের অবস্থান লক্ষ্য করো।",
+    "keywords": [
+      "আয়না",
+      "প্রতিফলন",
+      "ayna",
+      "mirror",
+      "reflection"
+    ]
+  },
+  {
+    "id": "GL-042",
+    "topic": "rainbow",
+    "classBand": "9-10",
+    "question_bn": "রংধনুতে সাত রং দেখা যায় কেন?",
+    "answer_bn": "সূর্যের সাদা আলো বৃষ্টির ফোঁটায় ঢুকে প্রতিসরিত হয়। ফোঁটার ভেতরে প্রতিফলিত হয়ে বের হওয়ার সময় প্রতিটি রং আলাদা কোণে ছড়িয়ে পড়ে। এতে আকাশে রঙের ধনুক দেখা যায়।",
+    "question_banglish": "Rongdhonute shat rong dekha jay keno?",
+    "answer_banglish": "Surjer shada alo brishtir photay dhuke protisorito hoy. Photar bhetore protifolito hoye ber howar shomoy protiti rong alada kone chhoriye pore. Ete akashe ronger dhonuk dekha jay.",
+    "concept": "Dispersion / আলোর বিচ্ছুরণ",
+    "experiment_bn": "রোদ পেছনে রেখে পানির স্প্রে সামনে ছিটিয়ে ছোট রংধনু দেখার চেষ্টা করো। সূর্যের দিকে তাকাবে না।",
+    "keywords": [
+      "রংধনু",
+      "আলো",
+      "rongdhonu",
+      "rainbow"
+    ]
+  },
+  {
+    "id": "GL-043",
+    "topic": "sound pitch",
+    "classBand": "9-10",
+    "question_bn": "ছোট ঢোলের শব্দ চিকন, বড় ঢোলের শব্দ ভারী কেন?",
+    "answer_bn": "ছোট পর্দা দ্রুত কাঁপে, তাই কম্পাঙ্ক বেশি ও সুর চিকন হয়। বড় পর্দা ধীরে কাঁপে, কম্পাঙ্ক কম ও সুর ভারী হয়। কম্পাঙ্কই সুরের চিকন-ভারী ঠিক করে।",
+    "question_banglish": "Chhoto dholer shobdo chikon, boro dholer shobdo bhari keno?",
+    "answer_banglish": "Chhoto porda druto kape, tai kompaanko beshi o sur chikon hoy. Boro porda dhire kape, kompaanko kom o sur bhari hoy. Kompaankoi surer chikon-bhari thik kore.",
+    "concept": "Frequency and pitch / কম্পাঙ্ক ও সুর",
+    "experiment_bn": "রাবার ব্যান্ড ছোট ও লম্বা করে টেনে শব্দের পার্থক্য শোনো।",
+    "keywords": [
+      "ঢোল",
+      "শব্দ",
+      "কম্পাঙ্ক",
+      "dhol",
+      "pitch",
+      "frequency"
+    ]
+  },
+  {
+    "id": "GL-044",
+    "topic": "pulley",
+    "classBand": "6-8",
+    "question_bn": "কপিকল দিয়ে বালতি তুলতে সুবিধা হয় কেন?",
+    "answer_bn": "কপিকল বলের দিক বদলে দেয়, তাই নিচে টানলেই বালতি ওপরে ওঠে। নিচে টানার সময় শরীরের ওজনও সাহায্য করতে পারে। একটিমাত্র স্থির কপিকলে প্রয়োজনীয় বল প্রায় ওজনের সমানই থাকে।",
+    "question_banglish": "Kopikol diye balti tulte subidha hoy keno?",
+    "answer_banglish": "Kopikol boler dik bodle dey, tai niche tanlei balti opore othe. Niche tanar shomoy shorirer ojon-o shahajjo korte pare. Ektimatra sthir kopikole proyojoniyo bol pray ojoner somani thake.",
+    "concept": "Pulley / কপিকল",
+    "experiment_bn": "সুতো একটি মসৃণ গোল বস্তুর ওপর দিয়ে ছোট খেলনা বেঁধে টেনে দিক বদল লক্ষ্য করো। ভারী জিনিস তুলবে না।",
+    "keywords": [
+      "কপিকল",
+      "বালতি",
+      "kopikol",
+      "pulley"
+    ]
+  },
+  {
+    "id": "GL-045",
+    "topic": "lever",
+    "classBand": "6-8",
+    "question_bn": "ঢেঁকি বা সি-সতে হালকা মানুষ ভারী মানুষকে তুলতে পারে কীভাবে?",
+    "answer_bn": "ঢেঁকি ও সি-স লিভারের উদাহরণ, মাঝখানে আলম্ব থাকে। আলম্ব থেকে দূরে বসলে একই বলের ঘূর্ণন প্রভাব বাড়ে। তাই হালকা মানুষ দূরে বসে ভারী দিক তুলতে পারে।",
+    "question_banglish": "Dheki ba see-saw-te halka manush bhari manushke tulte pare kibhabe?",
+    "answer_banglish": "Dheki o see-saw lever-er udahoron, majhkhane alombo thake. Alombo theke dure boshle eki boler ghurnon probhab bare. Tai halka manush dure boshe bhari dik tulte pare.",
+    "concept": "Lever / লিভার",
+    "experiment_bn": "স্কেলের মাঝে পেনসিল রেখে দুই পাশে কয়েন বসিয়ে দূরত্ব বদলে ভারসাম্য দেখো।",
+    "keywords": [
+      "ঢেঁকি",
+      "লিভার",
+      "dheki",
+      "lever",
+      "seesaw"
+    ]
+  },
+  {
+    "id": "GL-046",
+    "topic": "inclined plane",
+    "classBand": "6-8",
+    "question_bn": "ভ্যানে মাল তুলতে ঢালু তক্তা ব্যবহার করা হয় কেন?",
+    "answer_bn": "ঢালু তলে মাল ধীরে ধীরে ওপরে ঠেলা যায়। একবারে পুরো ওজন তুলতে হয় না। দূরত্ব বেশি হলেও প্রয়োজনীয় বল কম লাগে।",
+    "question_banglish": "Van-e mal tulte dhalu tokta bebohar kora hoy keno?",
+    "answer_banglish": "Dhalu tole mal dhire dhire opore thela jay. Ekbare puro ojon tulte hoy na. Durotto beshi holeo proyojoniyo bol kom lage.",
+    "concept": "Inclined plane / আনত তল",
+    "experiment_bn": "বই দিয়ে ঢাল বানিয়ে খেলনা গাড়ি ঠেলে ওঠাও, ঢাল কম-বেশি করে বলের পার্থক্য অনুভব করো।",
+    "keywords": [
+      "ঢালু তল",
+      "তক্তা",
+      "dhalu",
+      "inclined plane"
+    ]
+  },
+  {
+    "id": "GL-047",
+    "topic": "wheel",
+    "classBand": "6-8",
+    "question_bn": "চাকা থাকলে ঠেলাগাড়ি টানা সহজ কেন?",
+    "answer_bn": "চাকা গড়িয়ে চলে বলে পিছলানো ঘর্ষণের বদলে গড়ানো ঘর্ষণ হয়, যা অনেক কম। তাই কম বলে গাড়ি এগোয়। চাকার অক্ষে তেল দিলে ঘর্ষণ আরও কমে।",
+    "question_banglish": "Chaka thakle thelagari tana shohoj keno?",
+    "answer_banglish": "Chaka goriye chole bole pichhlano ghorshoner bodle gorano ghorshon hoy, ja onek kom. Tai kom bole gari egoy. Chakar okkhe tel dile ghorshon aro kome.",
+    "concept": "Wheel and rolling friction / চাকা ও গড়ানো ঘর্ষণ",
+    "experiment_bn": "একটি বই প্রথমে টেবিলে টানো, পরে পেনসিলের ওপর রেখে ঠেলো; কোনটিতে কম বল লাগে দেখো।",
+    "keywords": [
+      "চাকা",
+      "ঠেলাগাড়ি",
+      "chaka",
+      "wheel"
+    ]
+  },
+  {
+    "id": "GL-048",
+    "topic": "soap hygiene",
+    "classBand": "6-8",
+    "question_bn": "সাবান দিয়ে হাত ধুলে জীবাণু কমে কেন?",
+    "answer_bn": "সাবান হাতের তেল ও ময়লা ভেঙে আলগা করে দেয়। অনেক জীবাণু সেই ময়লার সঙ্গে পানিতে ধুয়ে যায়। ঘষে ধুলে পরিষ্কার বেশি হয়।",
+    "question_banglish": "Saban diye hat dhule jibanu kome keno?",
+    "answer_banglish": "Saban hater tel o moyla bhenge alga kore dey. Onek jibanu sei moylar songe panite dhuye jay. Ghoshe dhule porishkar beshi hoy.",
+    "concept": "Hygiene / স্বাস্থ্যবিধি",
+    "experiment_bn": "হাতে সামান্য হলুদ গুঁড়া লাগিয়ে শুধু পানিতে ও সাবান দিয়ে ধুয়ে পার্থক্য দেখো।",
+    "keywords": [
+      "সাবান",
+      "হাত ধোয়া",
+      "জীবাণু",
+      "saban",
+      "handwash"
+    ]
+  },
+  {
+    "id": "GL-049",
+    "topic": "boiled water",
+    "classBand": "6-8",
+    "question_bn": "পানি ফুটিয়ে খেলে নিরাপদ হয় কেন?",
+    "answer_bn": "ফুটন্ত পানির তাপ অনেক জীবাণু ধ্বংস করে। তাই পানিবাহিত রোগের ঝুঁকি কমে। ফুটানোর পর ঢেকে ঠান্ডা করে পরিষ্কার পাত্রে রাখতে হয়।",
+    "question_banglish": "Pani futiye khele nirapod hoy keno?",
+    "answer_banglish": "Futonto panir tap onek jibanu dhongsho kore. Tai panibahito roger jhuki kome. Futanor por dheke thanda kore porishkar patre rakhte hoy.",
+    "concept": "Boiling and microbes / ফুটানো ও জীবাণু",
+    "experiment_bn": "",
+    "keywords": [
+      "ফুটানো পানি",
+      "জীবাণু",
+      "boiled water",
+      "pani"
+    ]
+  },
+  {
+    "id": "GL-050",
+    "topic": "mosquito",
+    "classBand": "6-8",
+    "question_bn": "জমা পানিতে মশা বাড়ে কেন?",
+    "answer_bn": "মশা স্থির পানিতে ডিম পাড়ে এবং লার্ভা পানিতেই বড় হয়। জমা পানি ফেলে দিলে মশার বংশবৃদ্ধি কমে। এতে ডেঙ্গুর ঝুঁকিও কমে।",
+    "question_banglish": "Joma panite mosha bare keno?",
+    "answer_banglish": "Mosha sthir panite dim pare ebong larva panitei boro hoy. Joma pani fele dile moshar bongshobriddhi kome. Ete dengue-er jhukio kome.",
+    "concept": "Mosquito life cycle / মশার জীবনচক্র",
+    "experiment_bn": "বাসার আশপাশে জমা পানি আছে কিনা বড়দের সঙ্গে খুঁজে পাত্র উল্টে রাখো।",
+    "keywords": [
+      "মশা",
+      "জমা পানি",
+      "ডেঙ্গু",
+      "mosha",
+      "mosquito",
+      "dengue"
+    ]
+  },
+  {
+    "id": "GL-051",
+    "topic": "ORS",
+    "classBand": "9-10",
+    "question_bn": "ডায়রিয়ায় খাবার স্যালাইন কাজ করে কেন?",
+    "answer_bn": "ডায়রিয়ায় শরীর থেকে পানি ও লবণ বেরিয়ে যায়। খাবার স্যালাইনে লবণ ও গ্লুকোজ থাকে। গ্লুকোজ অন্ত্রে লবণ ও পানি শোষণে সাহায্য করে, ফলে পানিশূন্যতা কমে।",
+    "question_banglish": "Diarrhoea-te khabar saline kaj kore keno?",
+    "answer_banglish": "Diarrhoea-te shorir theke pani o lobon beriye jay. Khabar saline-e lobon o glucose thake. Glucose ontre lobon o pani shoshone shahajjo kore, fole panishunnota kome.",
+    "concept": "ORS and absorption / খাবার স্যালাইন ও শোষণ",
+    "experiment_bn": "",
+    "keywords": [
+      "খাবার স্যালাইন",
+      "ডায়রিয়া",
+      "saline",
+      "ORS"
+    ]
+  },
+  {
+    "id": "GL-052",
+    "topic": "photosynthesis",
+    "classBand": "6-8",
+    "question_bn": "গাছের পাতা রোদে খাবার তৈরি করে কীভাবে?",
+    "answer_bn": "পাতার ক্লোরোফিল সূর্যালোক ধরে। পানি ও বাতাসের কার্বন ডাই-অক্সাইড ব্যবহার করে গাছ শর্করা তৈরি করে। এই সালোকসংশ্লেষণে অক্সিজেনও বের হয়।",
+    "question_banglish": "Gacher pata rode khabar toiri kore kibhabe?",
+    "answer_banglish": "Patar chlorophyll surjalok dhore. Pani o batasher carbon dioxide bebohar kore gach shorkora toiri kore. Ei saloksongshleshone oxygen-o ber hoy.",
+    "concept": "Photosynthesis / সালোকসংশ্লেষণ",
+    "experiment_bn": "একটি পাতার অংশ কালো কাগজে ঢেকে কয়েকদিন পর রঙের পার্থক্য দেখো, গাছের ক্ষতি করবে না।",
+    "keywords": [
+      "গাছ",
+      "পাতা",
+      "সালোকসংশ্লেষণ",
+      "photosynthesis",
+      "pata"
+    ]
+  },
+  {
+    "id": "GL-053",
+    "topic": "germination",
+    "classBand": "6-8",
+    "question_bn": "বীজ অঙ্কুরিত হতে কী কী লাগে?",
+    "answer_bn": "পানি বীজকে নরম ও সক্রিয় করে। বাতাসের অক্সিজেন শ্বসনের জন্য লাগে। উপযুক্ত উষ্ণতায় চারা বের হয়, শুরুর অঙ্কুরোদ্গমে আলো জরুরি নয়।",
+    "question_banglish": "Bij onkurito hote ki ki lage?",
+    "answer_banglish": "Pani bijke norom o shokriyo kore. Batasher oxygen shoshoner jonno lage. Upojokto ushnotay chara ber hoy, shurur onkurodgome alo joruri noy.",
+    "concept": "Germination / অঙ্কুরোদ্গম",
+    "experiment_bn": "ভেজা তুলায় কয়েকটি ডালের বীজ রেখে প্রতিদিন অঙ্কুরের বদল লেখো।",
+    "keywords": [
+      "বীজ",
+      "অঙ্কুর",
+      "bij",
+      "germination"
+    ]
+  },
+  {
+    "id": "GL-054",
+    "topic": "static electricity",
+    "classBand": "6-8",
+    "question_bn": "বেলুন চুলে ঘষলে দেয়ালে লেগে থাকে কেন?",
+    "answer_bn": "ঘষায় বেলুনে স্থির তড়িৎ আধান জমে। আধানযুক্ত বেলুন দেয়ালের বিপরীত আধানকে আকর্ষণ করে। সেই আকর্ষণে বেলুন কিছুক্ষণ লেগে থাকে।",
+    "question_banglish": "Balloon chule ghoshle deyale lege thake keno?",
+    "answer_banglish": "Ghoshay balloon-e sthir torit adhan jome. Adhanjukto balloon deyaler biporit adhanke akorshon kore. Sei akorshone balloon kichukkhon lege thake.",
+    "concept": "Static electricity / স্থির তড়িৎ",
+    "experiment_bn": "বেলুন শুকনো চুলে ঘষে দেয়ালে লাগিয়ে কতক্ষণ থাকে দেখো।",
+    "keywords": [
+      "বেলুন",
+      "স্থির তড়িৎ",
+      "balloon",
+      "static electricity"
+    ]
+  },
+  {
+    "id": "GL-055",
+    "topic": "vinegar baking soda",
+    "classBand": "6-8",
+    "question_bn": "ভিনেগারে বেকিং সোডা দিলে বুদবুদ ওঠে কেন?",
+    "answer_bn": "ভিনেগার অ্যাসিড এবং বেকিং সোডা ক্ষারীয়। এদের বিক্রিয়ায় কার্বন ডাই-অক্সাইড গ্যাস তৈরি হয়। গ্যাসের বুদবুদই ফেনা তৈরি করে।",
+    "question_banglish": "Vinegar-e baking soda dile budbud othe keno?",
+    "answer_banglish": "Vinegar acid ebong baking soda khariyo. Eder bikriyay carbon dioxide gas toiri hoy. Gas-er budbudi phena toiri kore.",
+    "concept": "Acid-base and carbon dioxide / অ্যাসিড-ক্ষার ও কার্বন ডাই-অক্সাইড",
+    "experiment_bn": "বড়দের সামনে গ্লাসে অল্প ভিনেগারে এক চিমটি বেকিং সোডা দিয়ে বুদবুদ দেখো। বন্ধ বোতলে এই পরীক্ষা করবে না।",
+    "keywords": [
+      "ভিনেগার",
+      "বেকিং সোডা",
+      "vinegar",
+      "baking soda"
+    ]
+  },
+  {
+    "id": "GL-056",
+    "topic": "rust",
+    "classBand": "6-8",
+    "question_bn": "লোহায় মরচে ধরে কেন, তেল দিলে কমে কেন?",
+    "answer_bn": "লোহা পানি ও অক্সিজেনের সঙ্গে বিক্রিয়া করে মরচে তৈরি করে। তেলের স্তর পানি ও বাতাসকে লোহার গায়ে পৌঁছাতে বাধা দেয়। তাই মরচে ধীরে ধরে।",
+    "question_banglish": "Lohay morche dhore keno, tel dile kome keno?",
+    "answer_banglish": "Loha pani o oxygen-er songe bikriya kore morche toiri kore. Teler stor pani o batashke lohar gaye pouchate badha dey. Tai morche dhire dhore.",
+    "concept": "Rusting / মরচে ধরা",
+    "experiment_bn": "দুটি লোহার পেরেকের একটিতে তেল মেখে দুটিই ভেজা তুলায় রেখে কয়েকদিন পর মরচে তুলনা করো। ধারালো প্রান্তে সাবধান থাকো।",
+    "keywords": [
+      "মরচে",
+      "লোহা",
+      "morche",
+      "rust"
+    ]
+  },
+  {
+    "id": "GL-057",
+    "topic": "density oil",
+    "classBand": "6-8",
+    "question_bn": "তেল পানির ওপরে ভাসে কেন?",
+    "answer_bn": "তেলের ঘনত্ব পানির চেয়ে কম। হালকা তরল ভারী তরলের ওপরে থাকে। তেল ও পানি ভালোভাবে মেশেও না, তাই আলাদা স্তর দেখা যায়।",
+    "question_banglish": "Tel panir opore bhashe keno?",
+    "answer_banglish": "Teler ghonotto panir cheye kom. Halka torol bhari toroler opore thake. Tel o pani bhalobhabe mesheo na, tai alada stor dekha jay.",
+    "concept": "Density / ঘনত্ব",
+    "experiment_bn": "গ্লাসের পানিতে এক চামচ তেল দিয়ে স্তর দেখো, নেড়ে দিলেও আবার আলাদা হয় কিনা লক্ষ্য করো।",
+    "keywords": [
+      "তেল",
+      "পানি",
+      "ঘনত্ব",
+      "tel",
+      "density"
+    ]
+  },
+  {
+    "id": "GL-058",
+    "topic": "air pressure",
+    "classBand": "6-8",
+    "question_bn": "স্ট্র দিয়ে পানি টানা যায় কীভাবে?",
+    "answer_bn": "মুখ দিয়ে স্ট্রের বাতাস টেনে ভেতরের চাপ কমানো হয়। বাইরের বায়ুচাপ পানির পৃষ্ঠে চাপ দিয়ে পানিকে স্ট্রের ভেতরে ঠেলে তোলে। তাই পানি মুখে পৌঁছায়।",
+    "question_banglish": "Straw diye pani tana jay kibhabe?",
+    "answer_banglish": "Mukh diye straw-er batash tene bhetorer chap komano hoy. Bairer bayuchap panir pristhe chap diye panike straw-er bhetore thele tole. Tai pani mukhe pouchay.",
+    "concept": "Air pressure / বায়ুচাপ",
+    "experiment_bn": "স্ট্রের এক প্রান্ত আঙুলে বন্ধ করে পানিতে ডুবিয়ে তুললে পানি আটকে থাকে কিনা দেখো।",
+    "keywords": [
+      "স্ট্র",
+      "বায়ুচাপ",
+      "straw",
+      "air pressure"
+    ]
+  },
+  {
+    "id": "GL-059",
+    "topic": "pendulum",
+    "classBand": "9-10",
+    "question_bn": "লম্বা সুতার দোলক ধীরে দোলে কেন?",
+    "answer_bn": "দোলকের পর্যায়কাল মূলত সুতার দৈর্ঘ্যের ওপর নির্ভর করে। দৈর্ঘ্য বাড়লে একবার দুলতে সময় বেশি লাগে। তাই লম্বা দোলক ধীরে দোলে, ছোট দোলক দ্রুত দোলে।",
+    "question_banglish": "Lomba sutar dolok dhire dole keno?",
+    "answer_banglish": "Doloker porjaykal muloto sutar doirgher opor nirbhor kore. Doirgho barle ekbar dulte shomoy beshi lage. Tai lomba dolok dhire dole, chhoto dolok druto dole.",
+    "concept": "Pendulum period / দোলকের পর্যায়কাল",
+    "experiment_bn": "সুতায় ছোট ভার বেঁধে দুটি আলাদা দৈর্ঘ্যে ১০ বার দুলতে কত সময় লাগে মাপো।",
+    "keywords": [
+      "দোলক",
+      "সুতা",
+      "dolok",
+      "pendulum"
+    ]
+  },
+  {
+    "id": "GL-060",
+    "topic": "soil",
+    "classBand": "6-8",
+    "question_bn": "এঁটেল মাটিতে ধান ভালো হয়, বেলে মাটিতে কম কেন?",
+    "answer_bn": "এঁটেল মাটি পানি ও পুষ্টি ধরে রাখে। বেলে মাটি দিয়ে পানি দ্রুত নিচে চলে যায়। ধানের জন্য পানি ধরে রাখা মাটি সুবিধাজনক।",
+    "question_banglish": "Etel matite dhan bhalo hoy, bele matite kom keno?",
+    "answer_banglish": "Etel mati pani o pushti dhore rakhe. Bele mati diye pani druto niche chole jay. Dhaner jonno pani dhore rakha mati subidhajonok.",
+    "concept": "Soil water retention / মাটির পানি ধারণ",
+    "experiment_bn": "দুটি কাপে এঁটেল ও বেলে মাটি রেখে সমান পানি ঢেলে কোনটি দিয়ে আগে পানি ঝরে দেখো।",
+    "keywords": [
+      "মাটি",
+      "ধান",
+      "এঁটেল",
+      "mati",
+      "soil"
+    ]
+  },
+  {
+    "id": "GL-061",
+    "topic": "river char",
+    "classBand": "6-8",
+    "question_bn": "নদীতে চর জাগে কীভাবে?",
+    "answer_bn": "স্রোত বালি ও পলি বয়ে আনে। স্রোত ধীর হলে বালি-পলি তলায় বসে যায়। অনেকদিন জমতে জমতে তা পানির ওপরে উঠে চর তৈরি করে।",
+    "question_banglish": "Nodite chor jage kibhabe?",
+    "answer_banglish": "Srot bali o poli boye ane. Srot dhir hole bali-poli tolay boshe jay. Onekdin jomte jomte ta panir opore uthe chor toiri kore.",
+    "concept": "Deposition / পলি সঞ্চয়",
+    "experiment_bn": "গ্লাসের পানিতে বালি মিশিয়ে নেড়ে রেখে দাও, বালি তলায় বসে স্তর তৈরি করে কিনা দেখো।",
+    "keywords": [
+      "চর",
+      "পলি",
+      "নদী",
+      "chor",
+      "deposition"
+    ]
+  },
+  {
+    "id": "GL-062",
+    "topic": "sandal friction",
+    "classBand": "6-8",
+    "question_bn": "খাঁজকাটা স্যান্ডেলে পিছলানো কম কেন?",
+    "answer_bn": "খাঁজ মাটিকে ভালোভাবে আঁকড়ে ধরে এবং পানি সরে যেতে সাহায্য করে। এতে ঘর্ষণ বাড়ে। ঘর্ষণ বেশি হলে পা সহজে পিছলায় না।",
+    "question_banglish": "Khajkata sandal-e pichhlano kom keno?",
+    "answer_banglish": "Khaj matike bhalobhabe akre dhore ebong pani shore jete shahajjo kore. Ete ghorshon bare. Ghorshon beshi hole pa shohoje pichhlay na.",
+    "concept": "Friction and grip / ঘর্ষণ ও আঁকড়",
+    "experiment_bn": "মসৃণ ও খাঁজকাটা তলার জুতা হালকা ঢালু বোর্ডে রেখে কোনটি আগে পিছলায় দেখো।",
+    "keywords": [
+      "স্যান্ডেল",
+      "ঘর্ষণ",
+      "sandal",
+      "friction"
+    ]
+  },
+  {
+    "id": "GL-063",
+    "topic": "heat clothes",
+    "classBand": "6-8",
+    "question_bn": "রোদে কালো জামা সাদা জামার চেয়ে গরম লাগে কেন?",
+    "answer_bn": "কালো রং সূর্যালোক বেশি শোষণ করে। সাদা রং বেশি আলো প্রতিফলিত করে। বেশি শোষণ মানে বেশি তাপ, তাই কালো জামা গরম লাগে।",
+    "question_banglish": "Rode kalo jama shada jamar cheye gorom lage keno?",
+    "answer_banglish": "Kalo rong surjalok beshi shoshon kore. Shada rong beshi alo protifolito kore. Beshi shoshon mane beshi tap, tai kalo jama gorom lage.",
+    "concept": "Radiation absorption / বিকিরণ শোষণ",
+    "experiment_bn": "কালো ও সাদা কাগজ রোদে রেখে কিছুক্ষণ পর হাত দিয়ে উষ্ণতা তুলনা করো।",
+    "keywords": [
+      "কালো জামা",
+      "রোদ",
+      "kalo jama",
+      "heat"
+    ]
+  },
+  {
+    "id": "GL-064",
+    "topic": "gas expansion",
+    "classBand": "9-10",
+    "question_bn": "কুসুম গরম পানির ওপর বেলুন ফুলে ওঠে কেন?",
+    "answer_bn": "বোতলের বাতাস গরম হয়ে প্রসারিত হয়। প্রসারিত বাতাস বেলুনে ঢুকে সেটি ফুলিয়ে দেয়। ঠান্ডা হলে বাতাস সংকুচিত হয়ে বেলুন চুপসে যায়।",
+    "question_banglish": "Kushum gorom panir opor balloon fule othe keno?",
+    "answer_banglish": "Botoler batash gorom hoye prosarito hoy. Prosarito batash balloon-e dhuke seti fuliye dey. Thanda hole batash songkuchito hoye balloon chupse jay.",
+    "concept": "Thermal expansion of gas / গ্যাসের তাপীয় প্রসারণ",
+    "experiment_bn": "বড়দের সাহায্যে খালি বোতলের মুখে বেলুন লাগিয়ে বোতলটি কুসুম গরম পানির বাটিতে রাখো। ফুটন্ত পানি ব্যবহার করবে না।",
+    "keywords": [
+      "বেলুন",
+      "গ্যাস",
+      "প্রসারণ",
+      "balloon",
+      "expansion"
+    ]
+  },
+  {
+    "id": "GL-065",
+    "topic": "fan electricity",
+    "classBand": "9-10",
+    "question_bn": "ফ্যানের স্পিড কমালে বিদ্যুৎ খরচ কমে কি?",
+    "answer_bn": "স্পিড কমালে ফ্যানের মোটর ধীরে ঘোরে এবং সাধারণত কম বিদ্যুৎ ব্যবহার করে। আধুনিক বিএলডিসি ফ্যান কম স্পিডে আরও সাশ্রয়ী হয়। প্রয়োজন অনুযায়ী স্পিড রাখলে বিদ্যুৎ বাঁচে।",
+    "question_banglish": "Fan-er speed komale biddut khoroch kome ki?",
+    "answer_banglish": "Speed komale fan-er motor dhire ghore ebong shadharonoto kom biddut bebohar kore. Adhunik BLDC fan kom speed-e aro sashroyi hoy. Proyojon onujayi speed rakhle biddut bache.",
+    "concept": "Electric power saving / বিদ্যুৎ সাশ্রয়",
+    "experiment_bn": "",
+    "keywords": [
+      "ফ্যান",
+      "বিদ্যুৎ সাশ্রয়",
+      "fan",
+      "electricity saving"
+    ]
+  }
+]

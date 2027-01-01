@@ -1,0 +1,1846 @@
+[
+  {
+    "id": "BL-001",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "ভিন্ন হর যোগ",
+    "problem_bn": "1/2 + 1/3 এর মান বের করো।",
+    "problem_banglish": "1/2 + 1/3 er man ber koro.",
+    "correctSteps": [
+      "1/2 + 1/3 = 3/6 + 2/6",
+      "= 5/6"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "1/2 + 1/3 = 2/5",
+        "why_bn": "লব আর হর আলাদা করে যোগ করা যায় না, কারণ অংশগুলোর আকার সমান নয়।",
+        "hint_bn": "আগে দুটি ভগ্নাংশের হর সমান করো।"
+      }
+    ],
+    "finalAnswer": "5/6",
+    "keywords": [
+      "ভগ্নাংশ",
+      "যোগ",
+      "fraction",
+      "jog",
+      "hor"
+    ]
+  },
+  {
+    "id": "BL-002",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "ভিন্ন হর বিয়োগ",
+    "problem_bn": "3/4 - 1/6 এর মান বের করো।",
+    "problem_banglish": "3/4 - 1/6 er man ber koro.",
+    "correctSteps": [
+      "3/4 - 1/6 = 9/12 - 2/12",
+      "= 7/12"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "3/4 - 1/6 = 2/2",
+        "why_bn": "লব থেকে লব আর হর থেকে হর বিয়োগ করা ভুল।",
+        "hint_bn": "লসাগু 12 নিয়ে হর সমান করো।"
+      }
+    ],
+    "finalAnswer": "7/12",
+    "keywords": [
+      "ভগ্নাংশ",
+      "বিয়োগ",
+      "fraction",
+      "biyog"
+    ]
+  },
+  {
+    "id": "BL-003",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "ভগ্নাংশ গুণ",
+    "problem_bn": "2/3 × 9/10 এর মান বের করো।",
+    "problem_banglish": "2/3 * 9/10 er man ber koro.",
+    "correctSteps": [
+      "2/3 * 9/10 = 18/30",
+      "18/30 = 3/5"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "2/3 * 9/10 = 11/13",
+        "why_bn": "গুণে লব-হর যোগ হয় না, লবের সঙ্গে লব আর হরের সঙ্গে হর গুণ হয়।",
+        "hint_bn": "উপরে উপরে, নিচে নিচে গুণ করো।"
+      }
+    ],
+    "finalAnswer": "3/5",
+    "keywords": [
+      "ভগ্নাংশ",
+      "গুণ",
+      "fraction",
+      "gun"
+    ]
+  },
+  {
+    "id": "BL-004",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "ভগ্নাংশ ভাগ",
+    "problem_bn": "5/6 ÷ 10/3 এর মান বের করো।",
+    "problem_banglish": "5/6 vag 10/3 er man ber koro.",
+    "correctSteps": [
+      "5/6 / (10/3) = 5/6 * 3/10",
+      "= 15/60",
+      "15/60 = 1/4"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "5/6 / (10/3) = 5/6 * 10/3",
+        "why_bn": "ভাগে দ্বিতীয় ভগ্নাংশটি উল্টে গুণ করতে হয়, একই রেখে নয়।",
+        "hint_bn": "10/3 কে উল্টে লেখো।"
+      }
+    ],
+    "finalAnswer": "1/4",
+    "keywords": [
+      "ভগ্নাংশ",
+      "ভাগ",
+      "fraction",
+      "vag",
+      "ulta"
+    ]
+  },
+  {
+    "id": "BL-005",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "মিশ্র ভগ্নাংশ যোগ",
+    "problem_bn": "1 1/2 + 2 1/3 এর মান বের করো।",
+    "problem_banglish": "1 1/2 + 2 1/3 er man ber koro.",
+    "correctSteps": [
+      "1 1/2 + 2 1/3 = 3/2 + 7/3",
+      "3/2 + 7/3 = 9/6 + 14/6",
+      "= 23/6",
+      "23/6 = 3 5/6"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "1 1/2 + 2 1/3 = 3 2/5",
+        "why_bn": "ভগ্নাংশ অংশে হর সমান না করে যোগ করা ভুল।",
+        "hint_bn": "আগে অপ্রকৃত ভগ্নাংশ বানাও।"
+      }
+    ],
+    "finalAnswer": "3 5/6",
+    "keywords": [
+      "মিশ্র ভগ্নাংশ",
+      "যোগ",
+      "mixed fraction",
+      "jog"
+    ]
+  },
+  {
+    "id": "BL-006",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "কোনো সংখ্যার অংশ",
+    "problem_bn": "35-এর 4/5 অংশ কত?",
+    "problem_banglish": "35 er 4/5 ongsho koto?",
+    "correctSteps": [
+      "35 * 4/5 = 7 * 4",
+      "= 28"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "35 * 4/5 = 35 * 5/4",
+        "why_bn": "অংশ বের করতে ভগ্নাংশ উল্টানো হয় না।",
+        "hint_bn": "35 কে 5 দিয়ে ভাগ করে 4 দিয়ে গুণ করো।"
+      }
+    ],
+    "finalAnswer": "28",
+    "keywords": [
+      "অংশ",
+      "ভগ্নাংশ",
+      "ongsho",
+      "fraction"
+    ]
+  },
+  {
+    "id": "BL-007",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "সরল করা",
+    "problem_bn": "18/24 কে লঘিষ্ঠ আকারে লেখো।",
+    "problem_banglish": "18/24 ke loghistho akare lekho.",
+    "correctSteps": [
+      "18/24 = (18/6)/(24/6)",
+      "= 3/4"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "18/24 = 9/24",
+        "why_bn": "শুধু লবকে ভাগ করলে মান বদলে যায়, লব-হর দুটোকেই একই সংখ্যা দিয়ে ভাগ করতে হয়।",
+        "hint_bn": "18 ও 24-এর সাধারণ গুণনীয়ক খোঁজো।"
+      }
+    ],
+    "finalAnswer": "3/4",
+    "keywords": [
+      "সরল",
+      "লঘিষ্ঠ",
+      "simplify",
+      "sorol"
+    ]
+  },
+  {
+    "id": "BL-008",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "সম হর বিয়োগ",
+    "problem_bn": "7/8 - 3/8 এর মান বের করো।",
+    "problem_banglish": "7/8 - 3/8 er man ber koro.",
+    "correctSteps": [
+      "7/8 - 3/8 = 4/8",
+      "4/8 = 1/2"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "7/8 - 3/8 = 4/0",
+        "why_bn": "হর বিয়োগ হয় না, হর একই থাকে।",
+        "hint_bn": "শুধু লব বিয়োগ করো।"
+      }
+    ],
+    "finalAnswer": "1/2",
+    "keywords": [
+      "ভগ্নাংশ",
+      "বিয়োগ",
+      "fraction",
+      "biyog"
+    ]
+  },
+  {
+    "id": "BL-009",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "দশমাংশের সঙ্গে যোগ",
+    "problem_bn": "2/5 + 3/10 এর মান বের করো।",
+    "problem_banglish": "2/5 + 3/10 er man ber koro.",
+    "correctSteps": [
+      "2/5 + 3/10 = 4/10 + 3/10",
+      "= 7/10"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "2/5 + 3/10 = 5/15",
+        "why_bn": "হর সমান না করে লব যোগ করা ভুল।",
+        "hint_bn": "2/5 কে দশমাংশে বদলাও।"
+      }
+    ],
+    "finalAnswer": "7/10",
+    "keywords": [
+      "ভগ্নাংশ",
+      "যোগ",
+      "fraction",
+      "jog"
+    ]
+  },
+  {
+    "id": "BL-010",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "পূর্ণ সংখ্যা দিয়ে ভাগ",
+    "problem_bn": "3/7 ÷ 3 এর মান বের করো।",
+    "problem_banglish": "3/7 vag 3 er man ber koro.",
+    "correctSteps": [
+      "3/7 / 3 = 3/7 * 1/3",
+      "= 3/21",
+      "3/21 = 1/7"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "3/7 / 3 = 1/7 * 3",
+        "why_bn": "ভাগকে গুণে বদলালে 3-এর বিপরীত 1/3 নিতে হয়।",
+        "hint_bn": "3 = 3/1 ধরে উল্টে নাও।"
+      }
+    ],
+    "finalAnswer": "1/7",
+    "keywords": [
+      "ভগ্নাংশ",
+      "ভাগ",
+      "fraction",
+      "vag"
+    ]
+  },
+  {
+    "id": "BL-011",
+    "topic": "fractions",
+    "classBand": "9-10",
+    "title_bn": "যোগ ও সরল",
+    "problem_bn": "5/12 + 1/4 এর মান বের করো।",
+    "problem_banglish": "5/12 + 1/4 er man ber koro.",
+    "correctSteps": [
+      "5/12 + 1/4 = 5/12 + 3/12",
+      "= 8/12",
+      "8/12 = 2/3"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "5/12 + 1/4 = 6/16",
+        "why_bn": "হর যোগ করা ভুল, আগে হর সমান করতে হয়।",
+        "hint_bn": "1/4 = 3/12 লেখো।"
+      }
+    ],
+    "finalAnswer": "2/3",
+    "keywords": [
+      "ভগ্নাংশ",
+      "যোগ",
+      "fraction",
+      "jog",
+      "sorol"
+    ]
+  },
+  {
+    "id": "BL-012",
+    "topic": "fractions",
+    "classBand": "6-8",
+    "title_bn": "অপ্রকৃত থেকে মিশ্র",
+    "problem_bn": "9/4 কে মিশ্র ভগ্নাংশে লেখো।",
+    "problem_banglish": "9/4 ke mishro bhognangshe lekho.",
+    "correctSteps": [
+      "9/4 = 8/4 + 1/4",
+      "= 2 + 1/4",
+      "= 2 1/4"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "9/4 = 1 5/4",
+        "why_bn": "ভাগশেষ হরের চেয়ে ছোট হতে হয়, 5/4 এখনো একের বেশি।",
+        "hint_bn": "9-এর মধ্যে 4 কয়বার যায় দেখো।"
+      }
+    ],
+    "finalAnswer": "2 1/4",
+    "keywords": [
+      "মিশ্র ভগ্নাংশ",
+      "অপ্রকৃত",
+      "mixed",
+      "oprokrito"
+    ]
+  },
+  {
+    "id": "BL-013",
+    "topic": "fractions",
+    "classBand": "9-10",
+    "title_bn": "অংশের অংশ",
+    "problem_bn": "1/2-এর 1/3 অংশ কত?",
+    "problem_banglish": "1/2 er 1/3 ongsho koto?",
+    "correctSteps": [
+      "1/3 * 1/2 = 1/(3*2)",
+      "= 1/6"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "1/3 + 1/2 = 5/6",
+        "why_bn": "এর অংশ মানে যোগ নয়, গুণ।",
+        "hint_bn": "দুটি ভগ্নাংশ গুণ করো।"
+      }
+    ],
+    "finalAnswer": "1/6",
+    "keywords": [
+      "অংশের অংশ",
+      "ভগ্নাংশ",
+      "ongsho",
+      "fraction"
+    ]
+  },
+  {
+    "id": "BL-014",
+    "topic": "percentage",
+    "classBand": "6-8",
+    "title_bn": "শতকরা বের করা",
+    "problem_bn": "150-এর 20% কত?",
+    "problem_banglish": "150 er 20% koto?",
+    "correctSteps": [
+      "150 * 20/100 = 150 * 1/5",
+      "= 30"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "150 * 20 = 3000",
+        "why_bn": "শতকরা মানে প্রতি 100-তে, তাই 100 দিয়ে ভাগ বাদ গেছে।",
+        "hint_bn": "20% = 20/100 লেখো।"
+      }
+    ],
+    "finalAnswer": "30",
+    "keywords": [
+      "শতকরা",
+      "shotkora",
+      "percent"
+    ]
+  },
+  {
+    "id": "BL-015",
+    "topic": "percentage",
+    "classBand": "6-8",
+    "title_bn": "শতকরা বৃদ্ধি",
+    "problem_bn": "80 কে 25% বাড়ালে কত হয়?",
+    "problem_banglish": "80 ke 25% barale koto hoy?",
+    "correctSteps": [
+      "80 * 25/100 = 20",
+      "80 + 20 = 100"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "80 + 25 = 105",
+        "why_bn": "25% মানে সরাসরি 25 যোগ নয়, 80-এর 25% বের করতে হয়।",
+        "hint_bn": "আগে বৃদ্ধির পরিমাণ বের করো।"
+      }
+    ],
+    "finalAnswer": "100",
+    "keywords": [
+      "বৃদ্ধি",
+      "শতকরা",
+      "briddhi",
+      "percent"
+    ]
+  },
+  {
+    "id": "BL-016",
+    "topic": "percentage",
+    "classBand": "6-8",
+    "title_bn": "ছাড়ের পর দাম",
+    "problem_bn": "500 টাকার জিনিসে 10% ছাড় দিলে দাম কত?",
+    "problem_banglish": "500 takar jinise 10% chhar dile dam koto?",
+    "correctSteps": [
+      "500 * 10/100 = 50",
+      "500 - 50 = 450"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "500 - 10 = 490",
+        "why_bn": "10% ছাড় মানে 10 টাকা ছাড় নয়।",
+        "hint_bn": "500-এর 10% বের করো।"
+      }
+    ],
+    "finalAnswer": "450",
+    "keywords": [
+      "ছাড়",
+      "শতকরা",
+      "chhar",
+      "discount"
+    ]
+  },
+  {
+    "id": "BL-017",
+    "topic": "percentage",
+    "classBand": "6-8",
+    "title_bn": "কত শতাংশ",
+    "problem_bn": "45, 180-এর কত শতাংশ?",
+    "problem_banglish": "45, 180 er koto shotangsho?",
+    "correctSteps": [
+      "45/180 * 100 = 1/4 * 100",
+      "= 25%"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "180/45 * 100 = 400%",
+        "why_bn": "যার শতাংশ বের করছ সেটা উপরে থাকে, ভাগ উল্টো হয়েছে।",
+        "hint_bn": "45 কে 180 দিয়ে ভাগ করো।"
+      }
+    ],
+    "finalAnswer": "25%",
+    "keywords": [
+      "শতাংশ",
+      "shotangsho",
+      "percent"
+    ]
+  },
+  {
+    "id": "BL-018",
+    "topic": "percentage",
+    "classBand": "9-10",
+    "title_bn": "ভ্যাটসহ দাম",
+    "problem_bn": "200 টাকার ওপর 15% ভ্যাট যোগ হলে মোট কত?",
+    "problem_banglish": "200 takar opor 15% vat jog hole mot koto?",
+    "correctSteps": [
+      "200 * 15/100 = 30",
+      "200 + 30 = 230"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "200 + 15 = 215",
+        "why_bn": "15% মানে 15 টাকা নয়, 200-এর 15%।",
+        "hint_bn": "আগে ভ্যাটের টাকা বের করো।"
+      }
+    ],
+    "finalAnswer": "230",
+    "keywords": [
+      "ভ্যাট",
+      "শতকরা",
+      "vat",
+      "percent"
+    ]
+  },
+  {
+    "id": "BL-019",
+    "topic": "percentage",
+    "classBand": "9-10",
+    "title_bn": "শতকরা হ্রাস",
+    "problem_bn": "কোনো মান 60 থেকে 45 হলে শতকরা হ্রাস কত?",
+    "problem_banglish": "kono man 60 theke 45 hole shotkora hras koto?",
+    "correctSteps": [
+      "60 - 45 = 15",
+      "15/60 * 100 = 25%"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "15/45 * 100 = 33.33%",
+        "why_bn": "হ্রাসের শতকরা সবসময় আগের মানের ওপর হিসাব হয়, নতুন মানের ওপর নয়।",
+        "hint_bn": "ভাগে 60 বসাও।"
+      }
+    ],
+    "finalAnswer": "25%",
+    "keywords": [
+      "হ্রাস",
+      "শতকরা",
+      "hras",
+      "decrease"
+    ]
+  },
+  {
+    "id": "BL-020",
+    "topic": "percentage",
+    "classBand": "9-10",
+    "title_bn": "সরল মুনাফা",
+    "problem_bn": "1000 টাকার বার্ষিক 5% হারে 2 বছরের সরল মুনাফা কত?",
+    "problem_banglish": "1000 takar barshik 5% hare 2 bochhorer sorol munafa koto?",
+    "correctSteps": [
+      "I = 1000 * 5 * 2 / 100",
+      "= 100"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "I = 1000 * 5 / 100 = 50",
+        "why_bn": "এটা এক বছরের মুনাফা, 2 বছর দিয়ে গুণ বাদ গেছে।",
+        "hint_bn": "সময় 2 গুণ করো।"
+      }
+    ],
+    "finalAnswer": "100",
+    "keywords": [
+      "সরল মুনাফা",
+      "munafa",
+      "simple interest"
+    ]
+  },
+  {
+    "id": "BL-021",
+    "topic": "percentage",
+    "classBand": "6-8",
+    "title_bn": "ভগ্নাংশ শতকরা",
+    "problem_bn": "64-এর 12.5% কত?",
+    "problem_banglish": "64 er 12.5% koto?",
+    "correctSteps": [
+      "12.5% = 1/8",
+      "64 * 1/8 = 8"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "64 * 12.5 = 800",
+        "why_bn": "শতকরায় 100 দিয়ে ভাগ করা হয়নি।",
+        "hint_bn": "12.5/100 সরল করো।"
+      }
+    ],
+    "finalAnswer": "8",
+    "keywords": [
+      "শতকরা",
+      "shotkora",
+      "percent"
+    ]
+  },
+  {
+    "id": "BL-022",
+    "topic": "percentage",
+    "classBand": "6-8",
+    "title_bn": "নম্বরের শতাংশ",
+    "problem_bn": "50 নম্বরের পরীক্ষায় 35 পেলে শতাংশ কত?",
+    "problem_banglish": "50 nomber porikkhay 35 pele shotangsho koto?",
+    "correctSteps": [
+      "35/50 = 7/10",
+      "7/10 * 100 = 70%"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "50/35 * 100 = 142.86%",
+        "why_bn": "পাওয়া নম্বর উপরে, মোট নম্বর নিচে থাকে।",
+        "hint_bn": "35/50 লেখো।"
+      }
+    ],
+    "finalAnswer": "70%",
+    "keywords": [
+      "নম্বর",
+      "শতাংশ",
+      "nomber",
+      "percent"
+    ]
+  },
+  {
+    "id": "BL-023",
+    "topic": "percentage",
+    "classBand": "9-10",
+    "title_bn": "লাভের শতকরা",
+    "problem_bn": "400 টাকায় কিনে 460 টাকায় বিক্রি করলে লাভ কত শতাংশ?",
+    "problem_banglish": "400 takay kine 460 takay bikri korle labh koto shotangsho?",
+    "correctSteps": [
+      "460 - 400 = 60",
+      "60/400 * 100 = 15%"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "60/460 * 100 = 13.04%",
+        "why_bn": "লাভের শতকরা ক্রয়মূল্যের ওপর হয়, বিক্রয়মূল্যের ওপর নয়।",
+        "hint_bn": "ভাগে 400 বসাও।"
+      }
+    ],
+    "finalAnswer": "15%",
+    "keywords": [
+      "লাভ",
+      "শতকরা",
+      "labh",
+      "profit"
+    ]
+  },
+  {
+    "id": "BL-024",
+    "topic": "percentage",
+    "classBand": "6-8",
+    "title_bn": "দশমিক থেকে শতকরা",
+    "problem_bn": "0.35 কে শতকরায় প্রকাশ করো।",
+    "problem_banglish": "0.35 ke shotkoray prokash koro.",
+    "correctSteps": [
+      "0.35 * 100 = 35",
+      "= 35%"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "0.35 / 100 = 0.0035%",
+        "why_bn": "শতকরায় নিতে 100 দিয়ে গুণ হয়, ভাগ নয়।",
+        "hint_bn": "দশমিক বিন্দু দুই ঘর ডানে নাও।"
+      }
+    ],
+    "finalAnswer": "35%",
+    "keywords": [
+      "দশমিক",
+      "শতকরা",
+      "doshomik",
+      "percent"
+    ]
+  },
+  {
+    "id": "BL-025",
+    "topic": "algebra",
+    "classBand": "6-8",
+    "title_bn": "সরল সমীকরণ",
+    "problem_bn": "x + 7 = 15 হলে x-এর মান কত?",
+    "problem_banglish": "x + 7 = 15 hole x er man koto?",
+    "correctSteps": [
+      "x + 7 = 15",
+      "x = 15 - 7",
+      "x = 8"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "x = 15 + 7",
+        "why_bn": "পক্ষ বদলালে +7 হয়ে যায় -7, যোগ করা ভুল।",
+        "hint_bn": "7 কে অন্য পক্ষে নাও।"
+      }
+    ],
+    "finalAnswer": "x = 8",
+    "keywords": [
+      "সমীকরণ",
+      "shomikoron",
+      "equation"
+    ]
+  },
+  {
+    "id": "BL-026",
+    "topic": "algebra",
+    "classBand": "6-8",
+    "title_bn": "গুণসহ সমীকরণ",
+    "problem_bn": "3x = 21 হলে x-এর মান কত?",
+    "problem_banglish": "3x = 21 hole x er man koto?",
+    "correctSteps": [
+      "3x = 21",
+      "x = 21/3",
+      "x = 7"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "x = 21 - 3",
+        "why_bn": "3x মানে 3 গুণ x, তাই ভাগ করতে হয়, বিয়োগ নয়।",
+        "hint_bn": "দুই পক্ষকে 3 দিয়ে ভাগ করো।"
+      }
+    ],
+    "finalAnswer": "x = 7",
+    "keywords": [
+      "সমীকরণ",
+      "shomikoron",
+      "equation"
+    ]
+  },
+  {
+    "id": "BL-027",
+    "topic": "algebra",
+    "classBand": "6-8",
+    "title_bn": "দুই ধাপের সমীকরণ",
+    "problem_bn": "2x + 5 = 17 হলে x-এর মান কত?",
+    "problem_banglish": "2x + 5 = 17 hole x er man koto?",
+    "correctSteps": [
+      "2x + 5 = 17",
+      "2x = 17 - 5",
+      "2x = 12",
+      "x = 6"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "2x = 17 + 5",
+        "why_bn": "+5 পক্ষ বদলালে -5 হয়।",
+        "hint_bn": "আগে 5 সরাও।"
+      },
+      {
+        "wrongStep": "x = 12 - 2",
+        "why_bn": "2x থেকে x পেতে ভাগ করতে হয়।",
+        "hint_bn": "12 কে 2 দিয়ে ভাগ করো।"
+      }
+    ],
+    "finalAnswer": "x = 6",
+    "keywords": [
+      "সমীকরণ",
+      "shomikoron",
+      "equation"
+    ]
+  },
+  {
+    "id": "BL-028",
+    "topic": "algebra",
+    "classBand": "9-10",
+    "title_bn": "দুই পক্ষে x",
+    "problem_bn": "5x - 3 = 2x + 9 হলে x-এর মান কত?",
+    "problem_banglish": "5x - 3 = 2x + 9 hole x er man koto?",
+    "correctSteps": [
+      "5x - 2x = 9 + 3",
+      "3x = 12",
+      "x = 4"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "5x + 2x = 9 - 3",
+        "why_bn": "পক্ষ বদলালে চিহ্ন বদলায়, দুটোতেই ভুল হয়েছে।",
+        "hint_bn": "2x বামে, -3 ডানে নাও।"
+      }
+    ],
+    "finalAnswer": "x = 4",
+    "keywords": [
+      "সমীকরণ",
+      "shomikoron",
+      "equation"
+    ]
+  },
+  {
+    "id": "BL-029",
+    "topic": "algebra",
+    "classBand": "6-8",
+    "title_bn": "ভাগসহ সমীকরণ",
+    "problem_bn": "x/4 = 6 হলে x-এর মান কত?",
+    "problem_banglish": "x/4 = 6 hole x er man koto?",
+    "correctSteps": [
+      "x/4 = 6",
+      "x = 6 * 4",
+      "x = 24"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "x = 6/4",
+        "why_bn": "ভাগের বিপরীত গুণ, আবার ভাগ করা ভুল।",
+        "hint_bn": "দুই পক্ষকে 4 দিয়ে গুণ করো।"
+      }
+    ],
+    "finalAnswer": "x = 24",
+    "keywords": [
+      "সমীকরণ",
+      "shomikoron",
+      "equation"
+    ]
+  },
+  {
+    "id": "BL-030",
+    "topic": "algebra",
+    "classBand": "6-8",
+    "title_bn": "বন্ধনী খোলা",
+    "problem_bn": "3(x + 4) বিস্তার করো।",
+    "problem_banglish": "3(x + 4) bistar koro.",
+    "correctSteps": [
+      "3(x + 4) = 3*x + 3*4",
+      "= 3x + 12"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "3(x + 4) = 3x + 4",
+        "why_bn": "বাইরের 3 বন্ধনীর দুটি পদের সঙ্গেই গুণ হয়, শুধু প্রথমটির সঙ্গে নয়।",
+        "hint_bn": "4-এর সঙ্গেও 3 গুণ করো।"
+      }
+    ],
+    "finalAnswer": "3x + 12",
+    "keywords": [
+      "বন্ধনী",
+      "বিস্তার",
+      "bondhoni",
+      "expand"
+    ]
+  },
+  {
+    "id": "BL-031",
+    "topic": "algebra",
+    "classBand": "9-10",
+    "title_bn": "উৎপাদকে বিশ্লেষণ",
+    "problem_bn": "x^2 + 5x + 6 কে উৎপাদকে বিশ্লেষণ করো।",
+    "problem_banglish": "x^2 + 5x + 6 ke utpadoke bishleshon koro.",
+    "correctSteps": [
+      "x^2 + 5x + 6 = x^2 + 2x + 3x + 6",
+      "= x(x + 2) + 3(x + 2)",
+      "= (x + 2)(x + 3)"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "(x + 1)(x + 6)",
+        "why_bn": "1 আর 6 গুণে 6 হলেও যোগে 7 হয়, 5 নয়।",
+        "hint_bn": "যোগ 5 আর গুণ 6 এমন দুটি সংখ্যা খোঁজো।"
+      }
+    ],
+    "finalAnswer": "(x + 2)(x + 3)",
+    "keywords": [
+      "উৎপাদক",
+      "utpadok",
+      "factor"
+    ]
+  },
+  {
+    "id": "BL-032",
+    "topic": "algebra",
+    "classBand": "9-10",
+    "title_bn": "বর্গের সমীকরণ",
+    "problem_bn": "x^2 = 49 হলে x-এর মান কত?",
+    "problem_banglish": "x^2 = 49 hole x er man koto?",
+    "correctSteps": [
+      "x^2 = 49",
+      "x = 7 or x = -7"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "x = 7",
+        "why_bn": "শুধু ধনাত্মক মান নেওয়া ভুল, (-7)^2-ও 49 হয়।",
+        "hint_bn": "ঋণাত্মক মানটাও ভাবো।"
+      }
+    ],
+    "finalAnswer": "x = 7 or x = -7",
+    "keywords": [
+      "বর্গ",
+      "সমীকরণ",
+      "borgo",
+      "equation"
+    ]
+  },
+  {
+    "id": "BL-033",
+    "topic": "algebra",
+    "classBand": "6-8",
+    "title_bn": "বন্ধনীসহ সমীকরণ",
+    "problem_bn": "2(x - 3) = 10 হলে x-এর মান কত?",
+    "problem_banglish": "2(x - 3) = 10 hole x er man koto?",
+    "correctSteps": [
+      "2(x - 3) = 10",
+      "x - 3 = 5",
+      "x = 8"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "2x - 3 = 10",
+        "why_bn": "বন্ধনী খুললে 2 দিয়ে -3-কেও গুণ করতে হয়।",
+        "hint_bn": "আগে দুই পক্ষকে 2 দিয়ে ভাগ করো।"
+      }
+    ],
+    "finalAnswer": "x = 8",
+    "keywords": [
+      "সমীকরণ",
+      "বন্ধনী",
+      "shomikoron",
+      "equation"
+    ]
+  },
+  {
+    "id": "BL-034",
+    "topic": "algebra",
+    "classBand": "6-8",
+    "title_bn": "মান বসানো",
+    "problem_bn": "a = 4, b = 5 হলে 2a + 3b-এর মান কত?",
+    "problem_banglish": "a = 4, b = 5 hole 2a + 3b er man koto?",
+    "correctSteps": [
+      "2a + 3b = 2*4 + 3*5",
+      "= 8 + 15",
+      "= 23"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "2a + 3b = 5ab",
+        "why_bn": "ভিন্ন চলকের পদ একসঙ্গে মেশানো যায় না।",
+        "hint_bn": "আলাদা আলাদা মান বসাও।"
+      }
+    ],
+    "finalAnswer": "23",
+    "keywords": [
+      "মান বসানো",
+      "man bosano",
+      "evaluate"
+    ]
+  },
+  {
+    "id": "BL-035",
+    "topic": "algebra",
+    "classBand": "6-8",
+    "title_bn": "সদৃশ পদ",
+    "problem_bn": "4x + 3x - 2 সরল করো।",
+    "problem_banglish": "4x + 3x - 2 sorol koro.",
+    "correctSteps": [
+      "4x + 3x = 7x",
+      "7x - 2 = 7x - 2"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "4x + 3x - 2 = 5x",
+        "why_bn": "-2-এর সঙ্গে x নেই, তাই x-এর পদে মেশানো যায় না।",
+        "hint_bn": "শুধু x-ওয়ালা পদ যোগ করো।"
+      }
+    ],
+    "finalAnswer": "7x - 2",
+    "keywords": [
+      "সদৃশ পদ",
+      "সরল",
+      "sodrisho",
+      "simplify"
+    ]
+  },
+  {
+    "id": "BL-036",
+    "topic": "algebra",
+    "classBand": "6-8",
+    "title_bn": "বিয়োগসহ সমীকরণ",
+    "problem_bn": "7 - x = 3 হলে x-এর মান কত?",
+    "problem_banglish": "7 - x = 3 hole x er man koto?",
+    "correctSteps": [
+      "7 - x = 3",
+      "-x = 3 - 7",
+      "-x = -4",
+      "x = 4"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "x = 3 - 7",
+        "why_bn": "-x আর x এক নয়, চিহ্ন বদলাতে ভুল হয়েছে।",
+        "hint_bn": "আগে -x বের করো।"
+      }
+    ],
+    "finalAnswer": "x = 4",
+    "keywords": [
+      "সমীকরণ",
+      "shomikoron",
+      "equation"
+    ]
+  },
+  {
+    "id": "BL-037",
+    "topic": "algebra",
+    "classBand": "9-10",
+    "title_bn": "অসমতা",
+    "problem_bn": "x + 3 > 10 হলে x-এর শর্ত লেখো।",
+    "problem_banglish": "x + 3 > 10 hole x er shorto lekho.",
+    "correctSteps": [
+      "x + 3 > 10",
+      "x > 10 - 3",
+      "x > 7"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "x > 13",
+        "why_bn": "পক্ষ বদলালে +3 হয়ে যায় -3।",
+        "hint_bn": "3 কে অন্য পক্ষে নাও।"
+      }
+    ],
+    "finalAnswer": "x > 7",
+    "keywords": [
+      "অসমতা",
+      "oshomota",
+      "inequality"
+    ]
+  },
+  {
+    "id": "BL-038",
+    "topic": "algebra",
+    "classBand": "9-10",
+    "title_bn": "সহসমীকরণ",
+    "problem_bn": "x + y = 10 এবং x - y = 2 হলে x ও y বের করো।",
+    "problem_banglish": "x + y = 10 ebong x - y = 2 hole x o y ber koro.",
+    "correctSteps": [
+      "(x + y) + (x - y) = 10 + 2",
+      "2x = 12",
+      "x = 6",
+      "6 + y = 10",
+      "y = 4"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "2x = 10 - 2",
+        "why_bn": "দুটি সমীকরণ যোগ করলে ডান পক্ষও যোগ হয়।",
+        "hint_bn": "ডান পক্ষে 10 + 2 লেখো।"
+      }
+    ],
+    "finalAnswer": "x = 6, y = 4",
+    "keywords": [
+      "সহসমীকরণ",
+      "shohoshomikoron",
+      "simultaneous"
+    ]
+  },
+  {
+    "id": "BL-039",
+    "topic": "algebra",
+    "classBand": "9-10",
+    "title_bn": "বর্গের সূত্র",
+    "problem_bn": "(x + 2)^2 বিস্তার করো।",
+    "problem_banglish": "(x + 2)^2 bistar koro.",
+    "correctSteps": [
+      "(x + 2)^2 = x^2 + 2*x*2 + 2^2",
+      "= x^2 + 4x + 4"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "(x + 2)^2 = x^2 + 4",
+        "why_bn": "মাঝের পদ 2*x*2 বাদ গেছে, বর্গ প্রতিটি পদে আলাদা হয় না।",
+        "hint_bn": "(a+b)^2 সূত্রের মাঝের পদ লেখো।"
+      }
+    ],
+    "finalAnswer": "x^2 + 4x + 4",
+    "keywords": [
+      "সূত্র",
+      "বর্গ",
+      "sutro",
+      "identity"
+    ]
+  },
+  {
+    "id": "BL-040",
+    "topic": "geometry",
+    "classBand": "6-8",
+    "title_bn": "আয়তের পরিসীমা",
+    "problem_bn": "দৈর্ঘ্য 8 সেমি ও প্রস্থ 5 সেমি আয়তের পরিসীমা কত?",
+    "problem_banglish": "doirgho 8 cm o prostho 5 cm ayoter porisima koto?",
+    "correctSteps": [
+      "P = 2*(8 + 5)",
+      "= 2*13",
+      "= 26 cm"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "P = 8 + 5 = 13 cm",
+        "why_bn": "পরিসীমায় চারটি বাহুই যোগ হয়, দুটি নয়।",
+        "hint_bn": "2 দিয়ে গুণ করো।"
+      }
+    ],
+    "finalAnswer": "26 cm",
+    "keywords": [
+      "আয়ত",
+      "পরিসীমা",
+      "ayot",
+      "perimeter"
+    ]
+  },
+  {
+    "id": "BL-041",
+    "topic": "geometry",
+    "classBand": "6-8",
+    "title_bn": "ত্রিভুজের ক্ষেত্রফল",
+    "problem_bn": "ভূমি 10 সেমি ও উচ্চতা 6 সেমি ত্রিভুজের ক্ষেত্রফল কত?",
+    "problem_banglish": "bhumi 10 cm o ucchota 6 cm tribhujer khettrofol koto?",
+    "correctSteps": [
+      "A = (1/2)*10*6",
+      "= 30 cm^2"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "A = 10*6 = 60 cm^2",
+        "why_bn": "ত্রিভুজের ক্ষেত্রফলে অর্ধেক নিতে হয়।",
+        "hint_bn": "1/2 গুণ করো।"
+      }
+    ],
+    "finalAnswer": "30 cm^2",
+    "keywords": [
+      "ত্রিভুজ",
+      "ক্ষেত্রফল",
+      "tribhuj",
+      "area"
+    ]
+  },
+  {
+    "id": "BL-042",
+    "topic": "geometry",
+    "classBand": "6-8",
+    "title_bn": "বর্গের ক্ষেত্রফল",
+    "problem_bn": "বাহু 9 সেমি বর্গের ক্ষেত্রফল কত?",
+    "problem_banglish": "bahu 9 cm borger khettrofol koto?",
+    "correctSteps": [
+      "A = 9*9",
+      "= 81 cm^2"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "A = 9*4 = 36 cm^2",
+        "why_bn": "এটা পরিসীমা, ক্ষেত্রফল নয়।",
+        "hint_bn": "বাহুকে বাহু দিয়ে গুণ করো।"
+      }
+    ],
+    "finalAnswer": "81 cm^2",
+    "keywords": [
+      "বর্গ",
+      "ক্ষেত্রফল",
+      "borgo",
+      "area"
+    ]
+  },
+  {
+    "id": "BL-043",
+    "topic": "geometry",
+    "classBand": "9-10",
+    "title_bn": "বৃত্তের পরিধি",
+    "problem_bn": "ব্যাসার্ধ 7 সেমি বৃত্তের পরিধি কত? (pi = 22/7)",
+    "problem_banglish": "byasardho 7 cm britter poridhi koto? pi = 22/7",
+    "correctSteps": [
+      "C = 2*(22/7)*7",
+      "= 44 cm"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "C = (22/7)*7 = 22 cm",
+        "why_bn": "পরিধির সূত্রে 2 গুণ থাকে, বাদ গেছে।",
+        "hint_bn": "2*pi*r লেখো।"
+      }
+    ],
+    "finalAnswer": "44 cm",
+    "keywords": [
+      "বৃত্ত",
+      "পরিধি",
+      "britto",
+      "circumference"
+    ]
+  },
+  {
+    "id": "BL-044",
+    "topic": "geometry",
+    "classBand": "9-10",
+    "title_bn": "বৃত্তের ক্ষেত্রফল",
+    "problem_bn": "ব্যাসার্ধ 7 সেমি বৃত্তের ক্ষেত্রফল কত? (pi = 22/7)",
+    "problem_banglish": "byasardho 7 cm britter khettrofol koto? pi = 22/7",
+    "correctSteps": [
+      "A = (22/7)*7*7",
+      "= 22*7",
+      "= 154 cm^2"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "A = 2*(22/7)*7 = 44 cm^2",
+        "why_bn": "এটা পরিধির সূত্র, ক্ষেত্রফলে r^2 থাকে।",
+        "hint_bn": "pi*r^2 লেখো।"
+      }
+    ],
+    "finalAnswer": "154 cm^2",
+    "keywords": [
+      "বৃত্ত",
+      "ক্ষেত্রফল",
+      "britto",
+      "area"
+    ]
+  },
+  {
+    "id": "BL-045",
+    "topic": "geometry",
+    "classBand": "6-8",
+    "title_bn": "ত্রিভুজের কোণ",
+    "problem_bn": "ত্রিভুজের দুটি কোণ 50° ও 60° হলে তৃতীয় কোণ কত?",
+    "problem_banglish": "tribhujer duti kon 50 o 60 degree hole tritiyo kon koto?",
+    "correctSteps": [
+      "50 + 60 = 110",
+      "180 - 110 = 70",
+      "= 70 degrees"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "90 - 110 = -20 degrees",
+        "why_bn": "ত্রিভুজের তিন কোণের যোগফল 180°, 90° নয়।",
+        "hint_bn": "180 থেকে বিয়োগ করো।"
+      }
+    ],
+    "finalAnswer": "70 degrees",
+    "keywords": [
+      "ত্রিভুজ",
+      "কোণ",
+      "tribhuj",
+      "angle"
+    ]
+  },
+  {
+    "id": "BL-046",
+    "topic": "geometry",
+    "classBand": "9-10",
+    "title_bn": "পিথাগোরাস",
+    "problem_bn": "সমকোণী ত্রিভুজের লম্ব 3 ও ভূমি 4 হলে অতিভুজ কত?",
+    "problem_banglish": "shomokoni tribhujer lombo 3 o bhumi 4 hole otibhuj koto?",
+    "correctSteps": [
+      "h^2 = 3^2 + 4^2",
+      "h^2 = 9 + 16",
+      "h^2 = 25",
+      "h = 5"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "h = 3 + 4 = 7",
+        "why_bn": "অতিভুজ বাহু দুটির যোগফল নয়, বর্গের যোগফলের বর্গমূল।",
+        "hint_bn": "আগে বর্গ করো।"
+      }
+    ],
+    "finalAnswer": "5",
+    "keywords": [
+      "পিথাগোরাস",
+      "অতিভুজ",
+      "pythagoras",
+      "hypotenuse"
+    ]
+  },
+  {
+    "id": "BL-047",
+    "topic": "geometry",
+    "classBand": "6-8",
+    "title_bn": "আয়তের ক্ষেত্রফল",
+    "problem_bn": "দৈর্ঘ্য 12 সেমি ও প্রস্থ 7 সেমি আয়তের ক্ষেত্রফল কত?",
+    "problem_banglish": "doirgho 12 cm o prostho 7 cm ayoter khettrofol koto?",
+    "correctSteps": [
+      "A = 12*7",
+      "= 84 cm^2"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "A = 2*(12 + 7) = 38 cm^2",
+        "why_bn": "এটা পরিসীমা, ক্ষেত্রফল নয়।",
+        "hint_bn": "দৈর্ঘ্য × প্রস্থ করো।"
+      }
+    ],
+    "finalAnswer": "84 cm^2",
+    "keywords": [
+      "আয়ত",
+      "ক্ষেত্রফল",
+      "ayot",
+      "area"
+    ]
+  },
+  {
+    "id": "BL-048",
+    "topic": "geometry",
+    "classBand": "9-10",
+    "title_bn": "সামান্তরিকের ক্ষেত্রফল",
+    "problem_bn": "ভূমি 9 সেমি ও উচ্চতা 4 সেমি সামান্তরিকের ক্ষেত্রফল কত?",
+    "problem_banglish": "bhumi 9 cm o ucchota 4 cm samantoriker khettrofol koto?",
+    "correctSteps": [
+      "A = 9*4",
+      "= 36 cm^2"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "A = (1/2)*9*4 = 18 cm^2",
+        "why_bn": "অর্ধেক ত্রিভুজের জন্য, সামান্তরিকে নয়।",
+        "hint_bn": "ভূমি × উচ্চতা করো।"
+      }
+    ],
+    "finalAnswer": "36 cm^2",
+    "keywords": [
+      "সামান্তরিক",
+      "ক্ষেত্রফল",
+      "samantarik",
+      "area"
+    ]
+  },
+  {
+    "id": "BL-049",
+    "topic": "geometry",
+    "classBand": "9-10",
+    "title_bn": "ঘনকের আয়তন",
+    "problem_bn": "ধার 5 সেমি ঘনকের আয়তন কত?",
+    "problem_banglish": "dhar 5 cm ghonoker ayoton koto?",
+    "correctSteps": [
+      "V = 5*5*5",
+      "= 125 cm^3"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "V = 5*5 = 25 cm^3",
+        "why_bn": "আয়তনে তিনটি মাত্রা গুণ হয়, দুটি নয়।",
+        "hint_bn": "আরেকবার 5 গুণ করো।"
+      }
+    ],
+    "finalAnswer": "125 cm^3",
+    "keywords": [
+      "ঘনক",
+      "আয়তন",
+      "ghonok",
+      "volume"
+    ]
+  },
+  {
+    "id": "BL-050",
+    "topic": "geometry",
+    "classBand": "6-8",
+    "title_bn": "সম্পূরক কোণ",
+    "problem_bn": "110° কোণের সম্পূরক কোণ কত?",
+    "problem_banglish": "110 degree koner shompurok kon koto?",
+    "correctSteps": [
+      "180 - 110 = 70",
+      "= 70 degrees"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "90 - 110 = -20 degrees",
+        "why_bn": "সম্পূরক কোণের যোগফল 180°, পূরক কোণের 90°।",
+        "hint_bn": "180 থেকে বিয়োগ করো।"
+      }
+    ],
+    "finalAnswer": "70 degrees",
+    "keywords": [
+      "সম্পূরক",
+      "কোণ",
+      "shompurok",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "BL-051",
+    "topic": "ratio",
+    "classBand": "6-8",
+    "title_bn": "অনুপাত সরল",
+    "problem_bn": "12 : 18 অনুপাতটি সরল করো।",
+    "problem_banglish": "12 : 18 onupatti sorol koro.",
+    "correctSteps": [
+      "12:18 = (12/6):(18/6)",
+      "= 2:3"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "12:18 = 6:18",
+        "why_bn": "শুধু এক পাশ ভাগ করলে অনুপাত বদলে যায়।",
+        "hint_bn": "দুই পাশকেই 6 দিয়ে ভাগ করো।"
+      }
+    ],
+    "finalAnswer": "2:3",
+    "keywords": [
+      "অনুপাত",
+      "সরল",
+      "onupat",
+      "ratio"
+    ]
+  },
+  {
+    "id": "BL-052",
+    "topic": "ratio",
+    "classBand": "6-8",
+    "title_bn": "অনুপাতে ভাগ",
+    "problem_bn": "300 টাকা 2 : 3 অনুপাতে ভাগ করলে প্রত্যেকে কত পাবে?",
+    "problem_banglish": "300 taka 2 : 3 onupate bhag korle protteke koto pabe?",
+    "correctSteps": [
+      "2 + 3 = 5",
+      "300/5 = 60",
+      "2*60 = 120",
+      "3*60 = 180"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "300/2 = 150, 300/3 = 100",
+        "why_bn": "অনুপাতের ভাগ মোট অংশ দিয়ে হয়, আলাদা আলাদা নয়।",
+        "hint_bn": "আগে 2+3 অংশ বের করো।"
+      }
+    ],
+    "finalAnswer": "120, 180",
+    "keywords": [
+      "অনুপাত",
+      "ভাগ",
+      "onupat",
+      "ratio"
+    ]
+  },
+  {
+    "id": "BL-053",
+    "topic": "ratio",
+    "classBand": "9-10",
+    "title_bn": "সমানুপাত",
+    "problem_bn": "x/6 = 4/8 হলে x-এর মান কত?",
+    "problem_banglish": "x/6 = 4/8 hole x er man koto?",
+    "correctSteps": [
+      "x/6 = 4/8",
+      "8x = 24",
+      "x = 3"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "x = 4 + 2 = 6",
+        "why_bn": "সমানুপাতে যোগ-বিয়োগের মিল নয়, আড়াআড়ি গুণ হয়।",
+        "hint_bn": "ক্রস গুণ করো।"
+      }
+    ],
+    "finalAnswer": "x = 3",
+    "keywords": [
+      "সমানুপাত",
+      "shomanupat",
+      "proportion"
+    ]
+  },
+  {
+    "id": "BL-054",
+    "topic": "ratio",
+    "classBand": "6-8",
+    "title_bn": "অনুপাত থেকে সংখ্যা",
+    "problem_bn": "ক্লাসে ছেলে : মেয়ে = 3 : 4 এবং মোট শিক্ষার্থী 35 জন হলে মেয়ে কতজন?",
+    "problem_banglish": "class e chhele : meye = 3 : 4 ebong mot 35 jon hole meye kotojon?",
+    "correctSteps": [
+      "3 + 4 = 7",
+      "35/7 = 5",
+      "4*5 = 20"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "35 - 4 = 31",
+        "why_bn": "অনুপাতের 4 সরাসরি মেয়ের সংখ্যা নয়।",
+        "hint_bn": "এক অংশের মান বের করো।"
+      }
+    ],
+    "finalAnswer": "20",
+    "keywords": [
+      "অনুপাত",
+      "onupat",
+      "ratio"
+    ]
+  },
+  {
+    "id": "BL-055",
+    "topic": "ratio",
+    "classBand": "9-10",
+    "title_bn": "মিশ্রণের অনুপাত",
+    "problem_bn": "দুটি উপাদান 2 : 5 অনুপাতে মোট 70 গ্রাম মেশালে বড় উপাদান কত গ্রাম?",
+    "problem_banglish": "duti upadhan 2 : 5 onupate mot 70 gram meshale boro upadhan koto gram?",
+    "correctSteps": [
+      "2 + 5 = 7",
+      "70/7 = 10",
+      "5*10 = 50"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "70 * 5/2 = 175",
+        "why_bn": "মোটের অংশ বের করতে হর হয় মোট অংশ 7, শুধু 2 নয়।",
+        "hint_bn": "5/7 অংশ নাও।"
+      }
+    ],
+    "finalAnswer": "50",
+    "keywords": [
+      "মিশ্রণ",
+      "অনুপাত",
+      "mishron",
+      "ratio"
+    ]
+  },
+  {
+    "id": "BL-056",
+    "topic": "ratio",
+    "classBand": "6-8",
+    "title_bn": "একক দাম",
+    "problem_bn": "5টি কলমের দাম 100 টাকা হলে 1টির দাম কত?",
+    "problem_banglish": "5ti kolom er dam 100 taka hole 1tir dam koto?",
+    "correctSteps": [
+      "100/5 = (5*20)/5",
+      "= 20"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "100 - 5 = 95",
+        "why_bn": "একক দামে ভাগ হয়, বিয়োগ নয়।",
+        "hint_bn": "মোট দামকে সংখ্যা দিয়ে ভাগ করো।"
+      }
+    ],
+    "finalAnswer": "20",
+    "keywords": [
+      "একক দাম",
+      "ekok dam",
+      "unit rate"
+    ]
+  },
+  {
+    "id": "BL-057",
+    "topic": "ratio",
+    "classBand": "9-10",
+    "title_bn": "স্কেল",
+    "problem_bn": "মানচিত্রের স্কেল 1 : 100 হলে মানচিত্রে 3 সেমি আসলে কত মিটার?",
+    "problem_banglish": "manchitrer scale 1 : 100 hole manchitre 3 cm asole koto meter?",
+    "correctSteps": [
+      "3*100 = 300 cm",
+      "300 cm = 3 m"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "3/100 = 0.03 m",
+        "why_bn": "স্কেলে আসল দূরত্ব বড় হয়, তাই গুণ হবে।",
+        "hint_bn": "3 কে 100 দিয়ে গুণ করো।"
+      }
+    ],
+    "finalAnswer": "3 m",
+    "keywords": [
+      "স্কেল",
+      "মানচিত্র",
+      "scale",
+      "map"
+    ]
+  },
+  {
+    "id": "BL-058",
+    "topic": "ratio",
+    "classBand": "6-8",
+    "title_bn": "সমতুল অনুপাত",
+    "problem_bn": "3/4 = x/20 হলে x-এর মান কত?",
+    "problem_banglish": "3/4 = x/20 hole x er man koto?",
+    "correctSteps": [
+      "4 * 5 = 20",
+      "x = 3*5",
+      "x = 15"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "x = 3 + 16 = 19",
+        "why_bn": "হরে যত যোগ হয়েছে লবেও তত যোগ হয় না, গুণ হয়।",
+        "hint_bn": "হর কত গুণ বেড়েছে দেখো।"
+      }
+    ],
+    "finalAnswer": "x = 15",
+    "keywords": [
+      "অনুপাত",
+      "onupat",
+      "equivalent ratio"
+    ]
+  },
+  {
+    "id": "BL-059",
+    "topic": "integers",
+    "classBand": "6-8",
+    "title_bn": "ঋণাত্মক যোগ",
+    "problem_bn": "-5 + 8 এর মান বের করো।",
+    "problem_banglish": "-5 + 8 er man ber koro.",
+    "correctSteps": [
+      "-5 + 8 = 8 - 5",
+      "= 3"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "-5 + 8 = -13",
+        "why_bn": "চিহ্ন ভিন্ন হলে বিয়োগ হয় এবং বড় সংখ্যার চিহ্ন থাকে।",
+        "hint_bn": "8 থেকে 5 বিয়োগ করো।"
+      }
+    ],
+    "finalAnswer": "3",
+    "keywords": [
+      "ঋণাত্মক",
+      "যোগ",
+      "rinattok",
+      "integers"
+    ]
+  },
+  {
+    "id": "BL-060",
+    "topic": "integers",
+    "classBand": "6-8",
+    "title_bn": "ঋণাত্মক বিয়োগ",
+    "problem_bn": "-7 - 4 এর মান বের করো।",
+    "problem_banglish": "-7 - 4 er man ber koro.",
+    "correctSteps": [
+      "-7 - 4 = -(7 + 4)",
+      "= -11"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "-7 - 4 = -3",
+        "why_bn": "আরও 4 কমলে সংখ্যা আরও ঋণাত্মক হয়, শূন্যের দিকে যায় না।",
+        "hint_bn": "সংখ্যারেখায় বামে যাও।"
+      }
+    ],
+    "finalAnswer": "-11",
+    "keywords": [
+      "ঋণাত্মক",
+      "বিয়োগ",
+      "rinattok",
+      "integers"
+    ]
+  },
+  {
+    "id": "BL-061",
+    "topic": "integers",
+    "classBand": "6-8",
+    "title_bn": "ঋণাত্মক গুণ",
+    "problem_bn": "(-3) × (-6) এর মান বের করো।",
+    "problem_banglish": "(-3) * (-6) er man ber koro.",
+    "correctSteps": [
+      "3*6 = 18",
+      "(-3)*(-6) = 18"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "(-3)*(-6) = -18",
+        "why_bn": "দুটি ঋণাত্মক সংখ্যার গুণফল ধনাত্মক হয়।",
+        "hint_bn": "চিহ্নের নিয়ম মনে করো: মাইনাসে মাইনাসে প্লাস।"
+      }
+    ],
+    "finalAnswer": "18",
+    "keywords": [
+      "ঋণাত্মক",
+      "গুণ",
+      "rinattok",
+      "integers"
+    ]
+  },
+  {
+    "id": "BL-062",
+    "topic": "integers",
+    "classBand": "6-8",
+    "title_bn": "ঋণাত্মক ভাগ",
+    "problem_bn": "(-20) ÷ 5 এর মান বের করো।",
+    "problem_banglish": "(-20) vag 5 er man ber koro.",
+    "correctSteps": [
+      "20/5 = 4",
+      "(-20)/5 = -4"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "(-20)/5 = 4",
+        "why_bn": "চিহ্ন ভিন্ন হলে ভাগফল ঋণাত্মক হয়।",
+        "hint_bn": "আগে চিহ্ন ঠিক করো।"
+      }
+    ],
+    "finalAnswer": "-4",
+    "keywords": [
+      "ঋণাত্মক",
+      "ভাগ",
+      "rinattok",
+      "integers"
+    ]
+  },
+  {
+    "id": "BL-063",
+    "topic": "integers",
+    "classBand": "6-8",
+    "title_bn": "ঋণাত্মক বিয়োগ করা",
+    "problem_bn": "5 - (-3) এর মান বের করো।",
+    "problem_banglish": "5 - (-3) er man ber koro.",
+    "correctSteps": [
+      "5 - (-3) = 5 + 3",
+      "= 8"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "5 - (-3) = 2",
+        "why_bn": "ঋণাত্মক সংখ্যা বিয়োগ করা মানে যোগ করা।",
+        "hint_bn": "মাইনাস মাইনাস প্লাস করো।"
+      }
+    ],
+    "finalAnswer": "8",
+    "keywords": [
+      "ঋণাত্মক",
+      "বিয়োগ",
+      "rinattok",
+      "integers"
+    ]
+  },
+  {
+    "id": "BL-064",
+    "topic": "integers",
+    "classBand": "6-8",
+    "title_bn": "সবচেয়ে ছোট সংখ্যা",
+    "problem_bn": "-4, 0, -9, 2 এর মধ্যে সবচেয়ে ছোট সংখ্যা কোনটি?",
+    "problem_banglish": "-4, 0, -9, 2 er moddhe shobcheye chhoto shongkhya konti?",
+    "correctSteps": [
+      "-9 < -4 < 0 < 2",
+      "smallest = -9"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "smallest = 2",
+        "why_bn": "2 সবচেয়ে বড়, ছোট নয়।",
+        "hint_bn": "সংখ্যারেখায় সবচেয়ে বামেরটি খোঁজো।"
+      },
+      {
+        "wrongStep": "smallest = -4",
+        "why_bn": "-9, -4-এর চেয়েও বামে, তাই আরও ছোট।",
+        "hint_bn": "-9 আর -4 তুলনা করো।"
+      }
+    ],
+    "finalAnswer": "-9",
+    "keywords": [
+      "সংখ্যারেখা",
+      "ঋণাত্মক",
+      "shongkhyarekha",
+      "integers"
+    ]
+  },
+  {
+    "id": "BL-065",
+    "topic": "integers",
+    "classBand": "9-10",
+    "title_bn": "ঋণাত্মকের ঘাত",
+    "problem_bn": "(-2)^3 এর মান বের করো।",
+    "problem_banglish": "(-2)^3 er man ber koro.",
+    "correctSteps": [
+      "(-2)^3 = (-2)*(-2)*(-2)",
+      "= 4*(-2)",
+      "= -8"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "(-2)^3 = 8",
+        "why_bn": "বেজোড় ঘাতে ঋণাত্মক চিহ্ন থেকে যায়।",
+        "hint_bn": "তিনবার গুণ করে দেখো।"
+      }
+    ],
+    "finalAnswer": "-8",
+    "keywords": [
+      "ঘাত",
+      "ঋণাত্মক",
+      "ghat",
+      "power"
+    ]
+  },
+  {
+    "id": "BL-066",
+    "topic": "integers",
+    "classBand": "9-10",
+    "title_bn": "পরম মান",
+    "problem_bn": "|-15| + 3 এর মান বের করো।",
+    "problem_banglish": "|-15| + 3 er man ber koro.",
+    "correctSteps": [
+      "|-15| = 15",
+      "15 + 3 = 18"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "|-15| + 3 = -12",
+        "why_bn": "পরম মান সবসময় ধনাত্মক বা শূন্য হয়, ঋণাত্মক নয়।",
+        "hint_bn": "|-15| কে 15 লেখো।"
+      }
+    ],
+    "finalAnswer": "18",
+    "keywords": [
+      "পরম মান",
+      "porom man",
+      "absolute value"
+    ]
+  },
+  {
+    "id": "BL-067",
+    "topic": "arithmetic",
+    "classBand": "6-8",
+    "title_bn": "ক্রম অনুযায়ী হিসাব",
+    "problem_bn": "2 + 3 × 4 এর মান বের করো।",
+    "problem_banglish": "2 + 3 * 4 er man ber koro.",
+    "correctSteps": [
+      "2 + 3*4 = 2 + 12",
+      "= 14"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "2 + 3*4 = 5*4 = 20",
+        "why_bn": "যোগের আগে গুণ করতে হয়।",
+        "hint_bn": "আগে 3×4 করো।"
+      }
+    ],
+    "finalAnswer": "14",
+    "keywords": [
+      "ক্রম",
+      "গুণ আগে",
+      "krom",
+      "order of operations"
+    ]
+  },
+  {
+    "id": "BL-068",
+    "topic": "arithmetic",
+    "classBand": "6-8",
+    "title_bn": "বন্ধনী আগে",
+    "problem_bn": "(2 + 3) × 4 এর মান বের করো।",
+    "problem_banglish": "(2 + 3) * 4 er man ber koro.",
+    "correctSteps": [
+      "(2 + 3)*4 = 5*4",
+      "= 20"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "(2 + 3)*4 = 2 + 12 = 14",
+        "why_bn": "বন্ধনীর ভেতরের হিসাব সবার আগে হয়।",
+        "hint_bn": "আগে 2+3 করো।"
+      }
+    ],
+    "finalAnswer": "20",
+    "keywords": [
+      "বন্ধনী",
+      "bondhoni",
+      "brackets"
+    ]
+  },
+  {
+    "id": "BL-069",
+    "topic": "arithmetic",
+    "classBand": "6-8",
+    "title_bn": "বর্গমূল",
+    "problem_bn": "144-এর বর্গমূল কত?",
+    "problem_banglish": "144 er borgomul koto?",
+    "correctSteps": [
+      "12*12 = 144",
+      "sqrt(144) = 12"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "sqrt(144) = 72",
+        "why_bn": "বর্গমূল মানে অর্ধেক নয়, কোন সংখ্যার বর্গ 144 তা খুঁজতে হয়।",
+        "hint_bn": "12×12 যাচাই করো।"
+      }
+    ],
+    "finalAnswer": "12",
+    "keywords": [
+      "বর্গমূল",
+      "borgomul",
+      "square root"
+    ]
+  },
+  {
+    "id": "BL-070",
+    "topic": "arithmetic",
+    "classBand": "9-10",
+    "title_bn": "বর্গের বিয়োগ",
+    "problem_bn": "5^2 - 3^2 এর মান বের করো।",
+    "problem_banglish": "5^2 - 3^2 er man ber koro.",
+    "correctSteps": [
+      "5^2 - 3^2 = 25 - 9",
+      "= 16"
+    ],
+    "mistakes": [
+      {
+        "wrongStep": "5^2 - 3^2 = (5 - 3)^2 = 4",
+        "why_bn": "বর্গের বিয়োগ আর বিয়োগের বর্গ এক নয়।",
+        "hint_bn": "আলাদা আলাদা বর্গ করো।"
+      }
+    ],
+    "finalAnswer": "16",
+    "keywords": [
+      "বর্গ",
+      "borgo",
+      "square"
+    ]
+  }
+]

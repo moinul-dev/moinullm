@@ -1,8 +1,10 @@
 # Vorniq
 
-**The Bangla-first study model: ask in Banglish, get answers in your language — with Bhuler Lab (find my mistake) and Ghorer Lab (home experiments). Built for Bangladesh's curriculum, usable worldwide.**
+**Offline Bangla tutor for Class 6–10 Math + Science: Bhuler Lab finds your first wrong step and hints before revealing the solution; Ghorer Lab teaches science through everyday Bangladesh life. Works offline on cheap phones after first load. Live: https://vorniq.moinulstudio.xyz/demo**
 
-A tiny Bangla language model trained **from scratch** by Moinul Islam — with honest numbers.
+Tutor answers come from a verified content bank (`site/content/`: 70 Bhuler Lab mistake scenarios, 65 Ghorer Lab science items, 20 concept cards) plus rule-based math (`site/tutor.js`) — never from the tiny model. Unknown questions get an honest refusal, not an invented answer. Tests: `node tests/tutor.test.mjs`.
+
+Underneath sits a tiny Bangla language model trained **from scratch** by Moinul Islam — with honest numbers (13.58M parameters, held-out QA 70/168, proof-of-concept; kept as an experimental "Model Lab", not the tutor's answer source).
 
 - **~13.6M parameters** decoder-only transformer (5 layers, d_model 384, 6 heads, context 256, tied embeddings), written from scratch in PyTorch (`model.py`).
 - **Data:** a bounded slice of Bangla Wikipedia (`wikimedia/wikipedia`, config `20231101.bn`), cleaned and deduplicated (`prepare_data.py`). Bangla Wikipedia content is licensed **CC BY-SA 4.0**; attribution to the Bangla Wikipedia contributors (bn.wikipedia.org). Exact article/token counts are in `data/stats.json` and on the demo site.
